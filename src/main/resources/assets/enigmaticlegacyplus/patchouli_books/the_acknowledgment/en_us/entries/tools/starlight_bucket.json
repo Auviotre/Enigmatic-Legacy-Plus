@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.starlight_bucket.name",
+  "icon": "enigmaticlegacyplus:starlight_bucket",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/tools/starlight_bucket",
+  "priority": false,
+  "sortnum": 2085,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.starlight_bucket.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:starlight_bucket",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.starlight_bucket.page.2"
+    }
+  ]
+}

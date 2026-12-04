@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.spellstone_table.name",
+  "icon": "enigmaticlegacyplus:spellstone_table",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/decorations/spellstone_table",
+  "priority": false,
+  "sortnum": 8085,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellstone_table.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:spellstone_table",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.spellstone_table.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellstone_table.page.3"
+    }
+  ]
+}

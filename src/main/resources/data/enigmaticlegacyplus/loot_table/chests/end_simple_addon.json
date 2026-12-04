@@ -53,14 +53,14 @@
                             "add": false,
                             "count": {
                                 "type": "minecraft:uniform",
-                                "max": 2.0,
+                                "max": 3.0,
                                 "min": 1.0
                             },
                             "function": "minecraft:set_count"
                         }
                     ],
                     "name": "enigmaticlegacyplus:starlight_particle",
-                    "weight": 10
+                    "weight": 15
                 },
                 {
                     "type": "minecraft:item",
@@ -128,7 +128,7 @@
                 },
                 {
                     "type": "minecraft:empty",
-                    "weight": 120
+                    "weight": 125
                 }
             ],
             "rolls": 1.0

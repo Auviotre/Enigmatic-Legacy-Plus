@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.wormhole_potion.name",
+  "icon": "enigmaticlegacyplus:wormhole_potion",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:book/brewing/wormhole_potion",
+  "priority": false,
+  "sortnum": 6020,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.wormhole_potion.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing",
+      "result": "enigmaticlegacyplus:wormhole_potion",
+      "index": 0,
+      "heading": "book.enigmaticlegacy.entry.wormhole_potion.heading.1",
+      "text": "book.enigmaticlegacy.entry.wormhole_potion.page.2"
+    }
+  ]
+}

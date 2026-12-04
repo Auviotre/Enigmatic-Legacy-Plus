@@ -1,0 +1,25 @@
+{
+  "name": "book.enigmaticlegacy.entry.violence_scroll.name",
+  "icon": "enigmaticlegacyplus:violence_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/violence_scroll",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.violence_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:violence_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.violence_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.violence_scroll.page.3"
+    }
+  ]
+}

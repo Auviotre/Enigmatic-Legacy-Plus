@@ -1,0 +1,829 @@
+{
+  "book.enigmaticlegacy.landing_text": "在你手中，在你面前，这本书好似一口深井，伟大之知皆聚于此。一些世间最为深邃的奥秘，连带着对这些谜团的严谨研究以及详细分类，皆蕴藏于其中。<br2/>于尘世旅行不息，书中内容亦会逐渐自见。路中见知虽载于书页之中，却仍需你常读常新。",
+
+
+  "book.enigmaticlegacy.category.world.name": "世界",
+  "book.enigmaticlegacy.category.world.desc": "有些人选择盲目地搜寻他们遇到的任何事物，只为了寻找宝藏，而将其他一切抛诸脑后。这并非全无道理，只是这样的行为与只会在夜中盲目寻求血液的怪物有何区别？…有时，如果你观察再细致一些就能发现，那遗迹以及逝去岁月留下的踪迹正在向你静静诉说着许多事情：那是一段悠久的历史，诞生于你冒险之前的故事。",
+
+  "book.enigmaticlegacy.entry.first_glance.name": "初见",
+  "book.enigmaticlegacy.entry.first_glance.page.1": "当你第一次踏上这片土地时，你内心仍是满怀疑惑：到底是什么驱使着你背井离乡，来到此处？而且是……又一次。这个世界其实并不是你造访的第一个世界。但这次，好像和之前的经历都截然不同。<br2/>深极之底，幽暗之角，某物呼唤着你，它的所在之处可能从未被类人的存在发现过。",
+  "book.enigmaticlegacy.entry.first_glance.page.2": "某些东西在逼迫着你，逼迫你不断地跟随着那些蛛丝马迹，然后抽丝剥茧，揭露这片土地上的种种谜团。逼迫的窒息感难免使你心生些许恐惧，但你却无法抵抗那真相的诱惑。<br2/>面对这些未知之物，也就是面对着诸多的挑战。然而无论是怎样的挑战，你都不会心生退意。<br2/>你会不断追寻着那答案，无论代价几何。",
+
+  "book.enigmaticlegacy.entry.soul_loss.name": "灵魂损失",
+  "book.enigmaticlegacy.entry.soul_loss.heading.1": "水晶",
+  "book.enigmaticlegacy.entry.soul_loss.page.1": "每次死亡都有其代价，但除此之外，还有一个更重要的问题，这个问题比丢失物品和等级要严重得多。<br2/>每次你在世界中死亡，你的一部分灵魂就会离你而去，徘徊于你的死亡地点。它并不会长时间保持虚无状态，相反，它会迅速地在物理现实中显示出自身——这就是灵魂水晶。",
+  "book.enigmaticlegacy.entry.soul_loss.page.2": "好在，成为如此这般的现实形态，使得它较之原先更为坚韧了。<br2/>灵魂水晶会飘浮于半空中，无法被破坏且不与任何施加于其上的力发生反应，似乎只有那些比半神位阶更高的自然方可破坏灵魂水晶。那些希望自己可以占有或破坏你的灵魂水晶的其他半神，",
+  "book.enigmaticlegacy.entry.soul_loss.page.3": "只是在做白日梦罢了。<br2/>你每失去一小块灵魂，你的生命力便会随之减弱。虚弱侵袭，死亡也就更易到来。但是，若你走到你的灵魂水晶旁边，它会朝向你飞来，被囚禁于晶体内的遗失灵魂之碎片，也会立即从中脱离，复归于你，并与你身上的灵魂水乳交融，回复如初。<br2/>好在，即便是在最糟糕的情况下。你也不会完全丧失掉你的生命力。灵魂越稀薄，",
+  "book.enigmaticlegacy.entry.soul_loss.page.4": "就越是难以被撕裂。<br2/>不夸张地说，你是没有办法丢失掉所有灵魂碎片的，死再多次也是如此——但是，死亡次数过多会使你变得极端脆弱，任何的损伤都是致命的威胁。",
+
+
+
+  "book.enigmaticlegacy.category.materials.name": "资源与材料",
+  "book.enigmaticlegacy.category.materials.desc": "凡俗间的材料与资源丰富多样，你对其中的种种皆已烂熟于心。但，如果你继续深入探寻其中的道理，你便能发现更多的事物，这些事物甚至从未映入过你的眼帘<br2/>考虑到你还在不断探寻着新材料，并尝试锻造出更好地工具与盔甲，因而我会将部分新材料的特性标识出来，这应该对你来说颇有益处。",
+
+  "book.enigmaticlegacy.entry.earth_heart.name": "大地之心",
+  "book.enigmaticlegacy.entry.earth_heart.heading.1": "心",
+  "book.enigmaticlegacy.entry.earth_heart.heading.2": "碎片",
+  "book.enigmaticlegacy.entry.earth_heart.page.1": "与海洋之心的存在类似——也就是那个与覆盖主世界的无尽海洋相关的东西——大地之心诞生于岩底深处，其内蕴含了一些大地的原生能量。<br2/>它可以在主世界地表以下极深处找到，就在那地牢的房间与走廊之中静静等候着，逸失于沉闷窒息的黑暗之中，被人遗忘。",
+  "book.enigmaticlegacy.entry.earth_heart.page.2": "这个心脏拥有的元素之力与储存在术石中的相似，不同的是，它并不发源于原初之混沌，原初混沌谱写出了大千世界的开端。大地之心乃是很久之后才诞生的，在地壳中经历了沧海桑田方凝结而出。",
+  "book.enigmaticlegacy.entry.earth_heart.page.3": "大地之心万古凝结而出的形体并不适合佩戴，想要自由地引导存储在其中未精炼的能量也相当困难，但是如果你使用得当，它可以充当需要此类强大能量的遗物的核心。",
+
+  "book.enigmaticlegacy.entry.spellcore.name": "术石碎片",
+  "book.enigmaticlegacy.entry.spellcore.heading.1": "碎片",
+  "book.enigmaticlegacy.entry.spellcore.heading.2": "核心",
+  "book.enigmaticlegacy.entry.spellcore.page.1": "当你见识过形态各异的各类术石之后，你还是不免产生好奇，想去探究术石本身到底是怎样的一种存在。直到你在某处遗迹的角落，发现了这些属于术石的残影。<br2/>不出意外的，也许是几块碎片，也许是一块镶嵌在石块中的宝珠。",
+  "book.enigmaticlegacy.entry.spellcore.page.2": "疑问在你心中萦绕：这映着奇怪色泽的残片，竟然是那些术石的碎片？<br2/>无可否认的是，这些残片拥有不俗的质地，也具有一定的魔法适性，相信成为术石的素材之外，这些碎片还能用作一些其他的用途。",
+  "book.enigmaticlegacy.entry.spellcore.page.3": "你感受到这其中蕴含着神秘的气息。作为术石的核心，在环境的影响之下，术质核心会改造自己的外观，变幻为更适合该环境的形态。<br2/>以此类推，可以尝试让核心之间相互影响，做出能够随时变化的术石道具。",
+  "book.enigmaticlegacy.entry.spellcore.page.4": "",
+
+  "book.enigmaticlegacy.entry.infernal_cinder.name": "狱火余烬",
+  "book.enigmaticlegacy.entry.infernal_cinder.heading.1": "余烬",
+  "book.enigmaticlegacy.entry.infernal_cinder.page.1": "地狱的烈焰，在下界各处留下了如此的灰烬。余烬依旧张扬着它的怒焰，寻求着宣泄之处。<br2/>你可以利用余烬来做许多造物，不过显而易见的，它们都略显极端，充满个性，如果不能很好的把握，还是不要轻易尝试。",
+  "book.enigmaticlegacy.entry.infernal_cinder.page.2": "同时，余烬与诅咒之力的相性极为不错，若你同时携带了诅咒，可以大胆的来做尝试，它不会亏待你的。",
+
+  "book.enigmaticlegacy.entry.ichor_droplet.name": "灵液滴",
+  "book.enigmaticlegacy.entry.ichor_droplet.heading.1": "灵液",
+  "book.enigmaticlegacy.entry.ichor_droplet.page.1": "对于这所谓的“众神之血”，你终于发现一种能够稳定获取的来源，那便是去狩猎漂浮在下界中的尖叫不断的恶魂。<br2/>诅咒之力激发了恶魂血泪之中意外残留的些微“神性”，才能够让灵液这一物质重新显现在众人眼前。",
+  "book.enigmaticlegacy.entry.ichor_droplet.page.2": "不过，请勿思考这些“神性”到底来自何处，那早已是古旧时代的秘密。对于现在的你而言，只需要思考如何去利用开发这一意外产物，比如说酿造一些极端化的药水。",
+
+  "book.enigmaticlegacy.entry.etherium.name": "以太",
+  "book.enigmaticlegacy.entry.etherium.page.1": "名字听起来虚无缥缈，但本身却又相当坚固。<br2/>那些传言居然是真的，甚至更甚，他们并没有夸大事实。确实如早先偶然发现的那些零散传说所说，以太的具有很多奇妙的特性。它具有很高的熔点，下界合金般的抗火和抗熔岩能力，还具有更高的耐久。<br2/>除此之外，这种金属的内部",
+  "book.enigmaticlegacy.entry.etherium.page.2": "充满了脉动的能量，你脑中思绪迸发，恨不得将其制作为你能想到的所有工具和装备，试试效果究竟如何。<br2/>贤主遇良才，这种金属对于形态塑造的适应性相当强，无论是什么形状都能轻松适应。<br2/>这个世界很快就会见证你新锻造的以太工具的威力。",
+  "book.enigmaticlegacy.entry.etherium.page.3": "",
+
+  "book.enigmaticlegacy.entry.astral_dust.name": "星尘",
+  "book.enigmaticlegacy.entry.astral_dust.heading.1": "Za Dusto",
+  "book.enigmaticlegacy.entry.astral_dust.page.1": "隐藏在末地城的房间里，这种难以捉摸的物质具有迷人的特性。所有元素之力似乎都混合在其中，以某种方式使自己保持相对稳定。星尘在世界初始时，是混乱无常的，随着时间推移冷却下来，使你可以看到他的美丽瞬间。",
+  "book.enigmaticlegacy.entry.astral_dust.page.2": "它拥有强大的的奥术力量，但是需要经过一番谨慎的处理与细致的塑型，才能从它的混沌之中生发秩序，使其潜在的使用价值变为现实。随着时间的流逝，你肯定会发现它有非常多的用处。",
+
+  "book.enigmaticlegacy.entry.ender_rod.name": "末影棍",
+  "book.enigmaticlegacy.entry.ender_rod.page.1": "向烈焰棒注入星尘的力量，你将可以制作该物品。<br2/>它将来会有更多作用，但目前主要功能是将其作为锻造以太工具的手柄基座，因为普通的木材已经无法满足需求了。",
+  "book.enigmaticlegacy.entry.ender_rod.page.2": " ",
+
+  "book.enigmaticlegacy.entry.starlight.name": "星光",
+  "book.enigmaticlegacy.entry.starlight.page.1": "当你在末地闲逛之时，可以留意留意那些在空中划过的轨迹。这些来自漆黑深空的金属粒，质地坚硬的同时，形状也却极为规则。虽然其本身作为材料的相形一般，但在成为组合材料这一方面有着不错的潜力。",
+  "book.enigmaticlegacy.entry.starlight.page.2": "将其与以太结合，能够制作出更加强大的合金锭，在保有以太能量共鸣特性的同时，获得了更高的强度与全新的特性。",
+
+  "book.enigmaticlegacy.entry.cosmic_heart.name": "寰宇之心",
+  "book.enigmaticlegacy.entry.cosmic_heart.page.1": "精心挑选蕴藏其它维度力量的神秘原料，你将能够改变海洋之心的尘世本质，将其转变为不同的东西……它将蕴含超凡的力量。<br2/>寰宇之力现在就在你的手中。",
+  "book.enigmaticlegacy.entry.cosmic_heart.page.2": "随着时间流逝，你将知晓它会助你达成怎样的难以想象的壮举，它足以扭曲现实的能量会创造出怎样绝妙的神器。<br2/>但有一件事毋庸置疑——世界将在其持有者脚下颤栗。",
+
+  "book.enigmaticlegacy.entry.twisted_heart.name": "扭曲之心",
+  "book.enigmaticlegacy.entry.twisted_heart.page.1": "……因此，是你选择了这一命运。你肯定已经知道，在此漫漫长途中，这种选择会给你造成多少痛苦和遗憾，但是你依然选择了这条路。但是，你究竟知不知道你这样选择的缘由？<br2/>无论如何，你已经没有退路，只有前进，才能利用你现在所受的诅咒之力。",
+  "book.enigmaticlegacy.entry.twisted_heart.page.2": "希望这项任务不会像它看上去那样复杂，当然，若是忽略掉原料获取这一环节的话。之所以这么说，是因为诅咒本身正在积极寻求新方法将腐化蔓延到你周围的世界，它们只需要你的一点小小的帮助。",
+  "book.enigmaticlegacy.entry.twisted_heart.page.3": "一旦你得到了“大地之心”，你就会发现它能够与戒指的黑暗力量共鸣，心内的纯净能量会因此搏动加快。这种影响力度较弱，不足以立即污染大地之心，因此使其无法用于常规制作。",
+  "book.enigmaticlegacy.entry.twisted_heart.page.4": "但是，通过一些精心选择的魔法原料以及少量的半神之力，你可以加强心与你所承受的诅咒之间的联系，从而使前者腐化并转变为完全不同的物品。<br2/>扭曲之心就是这种邪恶仪式的产物，这一工艺品乃是强大诅咒的具象化，比大地之心所包含的东西更黑暗，更强大。",
+
+  "book.enigmaticlegacy.entry.evil_essence.name": "邪恶精髓",
+  "book.enigmaticlegacy.entry.evil_essence.heading.1": "精髓",
+  "book.enigmaticlegacy.entry.evil_essence.page.1": "下界之星乃是凋灵物理身体的核心，而这一物质则是它那不朽灵魂的外显物，其物理构成乃是一些纯粹的能量。粗看上去，这团能量只是一些细小的碎块，但当你把它放在手中时，你却能感受到其中的无穷潜能。",
+  "book.enigmaticlegacy.entry.evil_essence.page.2": "当你接近时，他会因为想要附在你身上而表现的扭曲起来。也许你可以允许它这样做？不，那将是一个愚蠢的决定。",
+  "book.enigmaticlegacy.entry.evil_essence.page.3": "但有一件事毋庸置疑：这一物质内含的黑暗与扭曲之力难以估量，而你恰好又能操纵这种力量。你肯定能找到某种方法来利用它。",
+
+  "book.enigmaticlegacy.entry.pure_heart.name": "纯净之心",
+  "book.enigmaticlegacy.entry.pure_heart.page.1": "有了不同的材料，你或许能够尝试一下不同于扭曲之心的制作途径。隐藏的暗黑污染和微弱的神性所结合，诞生了这表面鲜亮的诡异造物。<br2/>不同于另一类物品，纯净之心及其造物通常会给予保护和帮助，而非侵略性的力量。所以，比较是毫无意义的，你更应该将注意力放在如何去利用它们。",
+  "book.enigmaticlegacy.entry.pure_heart.page.2": "但虽说是充满神性的造物，却需要依附在诅咒的力量之上，实在是过于讽刺。所以在利用这些物品时，也请你同样去注意隐藏在背后的隐患。",
+
+  "book.enigmaticlegacy.entry.sacred_crystal.name": "神圣灵晶",
+  "book.enigmaticlegacy.entry.sacred_crystal.heading.1": "灵晶",
+  "book.enigmaticlegacy.entry.sacred_crystal.page.1": "撕裂那些看似神圣的造物，夺取那些纯化晶灵的核心。晶莹的水晶之中涌动着不同以往的力量，纯粹而神圣，但你体内的诅咒似乎并没有排斥它。<br2/>纯化晶灵诡异的抗性与回复效果，在此物之中得到了完好的继承，可以用它来制作一些以防御为主题的物品。",
+  "book.enigmaticlegacy.entry.sacred_crystal.page.2": "不过令人感兴趣的还是诅咒与此间所蕴含之力的关系。能否与之抗衡，能否将其扭转，能否取而代之……",
+
+  "book.enigmaticlegacy.entry.abyssal_heart.name": "深渊之心",
+  "book.enigmaticlegacy.entry.abyssal_heart.heading.1": "心脏",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.1": "当这个超凡脱俗的可憎之物第一次落入你的手中时，难以言表的复杂情感充斥着你的大脑：恐怖、兴奋、钦佩、厌恶……它的独眼凝视着你，其意图无法理解。但一旦最初的情绪浪潮退去，你便断定它对你不构成威胁。",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.2": "然而，你仍不知它为何物，来自何处。也许你难以忍受的存在，以及不顾七咒生存下去的努力被某种不可名状的邪恶存在注意到了。通过你这可憎的存在，祂将自己传送到这个世界中。",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.3": "也许这只是一个意外，现实自身的漏洞使它侥幸出现在这个世界。也许是你病态的思想在某次梦魇般的狂热中构想出了这种恐怖，随着它逐渐成长，诅咒的腐化力量已设法使它在尘世显现。<br2/>也许最好永远不要知道——因为某些真相远超人类想象的尽头，令人惶恐不安。",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.4": "无论如何，你现在是它的合法拥有者。用不了多久，你就会发现它无法想象的暴力的、恐怖的用途……世界强加于你的苦难，必将十倍奉还。",
+
+
+
+  "book.enigmaticlegacy.category.tools.name": "工具和武器",
+  "book.enigmaticlegacy.category.tools.desc": "在无手头工具的情况下，哪怕是半神，也休想轻松地释放出自己体内那创生与毁灭之力。<br2/>剑实际上与其他工具并无二异——它同样有着自己的目的因，在沉默中遵循着自己的使命。只是，恰巧，它的目的是为了给敌人放血罢了。",
+
+  "book.enigmaticlegacy.entry.spellstone_sword.name": "术质共鸣者",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.1": "术石的材料，应该可以做成武器的吧……<br2/>核心、残片与紫水晶——如此简单的构成，铸成了这柄从一开始就不平衡的短剑。它握在手中足够坚硬，却始终不肯成为一件称手的兵器，仿佛它被造出来，本就不是为了挥砍。<br2/>但显然，这把剑没有那么简单。剑中的核心在寻求共",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.2": "鸣，它在祈求一种变化。将术石交给它，术石会被它吞下，只留下一枚余烬般的核心——那便是共鸣的残响，也是下一次共鸣的薪柴。以余烬再次触碰剑身，共鸣便会攀升；剑锋会逐渐更快、更狠，直到某一天，它从被吞",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.3": "下的术石中，长出一种独属于那枚术石的力量。<br2/>不妨试试将各种术石与它碰撞。每一次共鸣都是一次改变，而它到底会变成什么，取决于你的意愿。",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.4": "",
+
+  "book.enigmaticlegacy.entry.infernal_spear.name": "狱烈刺矛",
+  "book.enigmaticlegacy.entry.infernal_spear.page.1": "结合下界的各种精华材料，从投矛升级而来的可以手持持续作战的坚硬武器。<br2/>当手持这把武器时，你能感受到更多的烈焰巨力效果可以凝聚在你的身上，并且这把武器本身也能更好的体现烈焰巨力的效果，将武器本身变得更为致命。<br2/>当凝聚足够多烈焰巨力后，你也可以选择将其释放，化",
+  "book.enigmaticlegacy.entry.infernal_spear.page.2": "作猛烈的烈焰冲击，贯穿前方的敌人。<br2/>此外，这把武器还能将目标身上的火焰转化为自身的烈焰巨力效果，所以请制造出更多让敌人着火的机会。",
+  "book.enigmaticlegacy.entry.infernal_spear.page.3": "",
+
+  "book.enigmaticlegacy.entry.execution_axe.name": "行刑者之斧",
+  "book.enigmaticlegacy.entry.execution_axe.page.1": "那些凋灵骷髅往往相当令人头疼。你对他们那可怜存在唯一感兴趣的重要理由就是他们的头骨，这些头骨在奥术技艺中恰好比骷髅本身珍贵和有用得多。<br2/>然而，想要它们乖乖地双手奉上自己的头骨实在是不可能，哪怕你再好言好语也不行。<br2/>而且尽管你已经练习了很多",
+  "book.enigmaticlegacy.entry.execution_axe.page.2": "次，将凋灵骷髅那脆弱的头骨从它那一文不值的身躯上分离，操作起来还是困难重重，一不谨慎，头骨就大碎八块，空欢喜一场。就因为它们可不会静静地站在那里让你精准地挥出一刀，仿佛故意要激怒你似的。",
+  "book.enigmaticlegacy.entry.execution_axe.page.3": "这把斧头就是专门锻造来帮你完成这项棘手工作的。它融合了下界最优质的金属，并注入了其黑暗扭曲的本性，渴望撕裂敌人的脖颈，将他们的头颅抛向空中。<br2/>除了骷髅之外，它几乎能斩首任何可以被斩首的生物，哪怕你以前完全做不到。<br2/>这把武器内在的嗜血渴望，即使撇开其特殊的斩首能力不谈，也可能派上用场，因为它能打出比下界合金剑更快、更具毁灭性的打击。",
+  "book.enigmaticlegacy.entry.execution_axe.page.4": "",
+
+  "book.enigmaticlegacy.entry.ichor_spear.name": "灵液标枪",
+  "book.enigmaticlegacy.entry.ichor_spear.page.1": "你应该明白，高贵的灵液始终是不同于一般的存在，特别是当它滴落在盔甲上滋滋作响时。<br2/>小心地将灵液涂抹在性质稳定的金质矛头上，外加其他作为催化剂的物件，简单的投矛就制作完成了。将它刺入敌人的盔甲之中，刺激的灵液便会将他们的护甲腐蚀，弱化他们的防御。",
+  "book.enigmaticlegacy.entry.ichor_spear.page.2": "但是有一个比较致命的问题——标枪是一次性的。这也只能通过它简单易得的特性来弥补这一缺点了。",
+
+  "book.enigmaticlegacy.entry.overgrowth.name": "繁盛",
+  "book.enigmaticlegacy.entry.overgrowth.page.1": "那枚从丛林神庙深处取出的术石，被藤蔓与树叶重新束成了弓的形状。术石没有把生命力铸进弓身，而是借给了缠绕它的藤蔓——于是这张弓有了两种姿态：一种把箭矢化作根须，缠住血肉与砖墙，在你掠过空气时替你缝合伤口；一种把箭矢化作花苞，在不断的绽放之中将目标置于迷惘与危险之中。<br2/>它从不满足于只做一张弓。",
+  "book.enigmaticlegacy.entry.overgrowth.page.2": "你可以把弦绷得更久，让花苞更沉、绽放更烈；但绷到极限的藤蔓不会只缠住敌人，它也会缠住你，缠住你身边的一切——仿佛在提醒，越是渴望繁盛，越要先学会被束缚。",
+  "book.enigmaticlegacy.entry.overgrowth.page.3": "",
+
+  "book.enigmaticlegacy.entry.etherium_sword.name": "以太阔剑",
+  "book.enigmaticlegacy.entry.etherium_sword.heading.1": "共鸣",
+  "book.enigmaticlegacy.entry.etherium_sword.page.1": "尽管外表庞大，这件工具实际上比普通的的剑还要稍微容易操控一些。当然，仅对你而言——你的敌人可不会觉得承受这种武器的打击，像你挥出它们那样轻松。<br2/>以太阔剑的性能位于其他两种以太武器之间，它不像镰刀那么轻巧敏捷，但也没锤那么笨重，它在处于两者的完美平衡之上：伤害不俗，冷却合理，即使对有防护的",
+  "book.enigmaticlegacy.entry.etherium_sword.page.2": "敌人也能造成极大的伤害。<br2/>在共鸣之后，这把剑能够将周身的以太能量汇聚到自己身上，尝试吸收外来的打击，成为众多以太工具之中攻防一体的存在，能让你在战斗之中更加得心应手。",
+  "book.enigmaticlegacy.entry.etherium_sword.page.3": "类似其他以太工具，阔剑有着令人惊异的耐久，远远超越任何常见的武器。",
+  "book.enigmaticlegacy.entry.etherium_sword.page.4": "",
+
+  "book.enigmaticlegacy.entry.etherium_hammer.name": "以太重锤",
+  "book.enigmaticlegacy.entry.etherium_hammer.heading.1": "共鸣",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.1": "以太重锤作为工具，将镐、斧和锹集于一身——它能像对应的以太工具一样轻松地凿穿岩石、砍伐木材和挖掘泥土，而无需你将它们作为单独的工具携带。但同时，沉重的质量让其在消灭敌人这一方面也不遑多让。<br2/>以太重锤能挖掘 3x3 区域内的方块，让你以前所未有的轻松在地壳中开辟巨大的隧道。你还可以方便地选择抑",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.2": "制它的力量，从而在需要时能够逐个处理方块。<br2/>作为武器，它造成大量伤害，也能更有效地对付敌人的盾牌（如果他们有此物）。唯一的缺点是它极其沉重，虽然这让你每次攻击",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.3": "都能造成更大伤害，但你也需要在每次挥砍前花更长时间休息，从上一击中恢复，才能再次全力攻击。<br2/>在共鸣之后，重锤每次挥动都将带动附近的以太能量，使其能够造成强大的范围性打击。<br2/>与任何其他以太工具一样，",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.4": "以太重锤也极其耐用。",
+
+  "book.enigmaticlegacy.entry.etherium_scythe.name": "以太镰刀",
+  "book.enigmaticlegacy.entry.etherium_scythe.heading.1": "共鸣",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.1": "镰刀虽被设计为和平的工具，却也成为世上最精美的武器之一。这一把也不例外——尽管难以精通，它能帮你像收割自己播种的作物一样轻松收割敌人的灵魂。<br2/>以太镰刀能够以挖掘位置为中心，收获 3x3x3 区域内的农作物、植物、树叶和草；它也可以作为锄头的强化版本，能够轻松耕种 3x3 的区域。",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.2": "你可以根据需求抑制这些能力，使其仅影响单个方块。<br2/>作为武器，它位于以太重锤的另一端。它的刀刃薄而锋利，尽管它无法在单次攻击中造成显著的伤害，但你可以用它快速地进行挥击，操",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.3": "控起来相当轻松。所以你可以用它来快速扫除大多数敢于挡路的生物。<br2/>而在共鸣之后，以太镰刀提升了自己的本职能力，能够在收获之后直接补种，省去不必要的麻烦。<br2/>以太镰刀就像其他以太工具一样，具有超高的耐久。",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.4": "",
+
+  "book.enigmaticlegacy.entry.dragon_breath_bow.name": "龙息",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.1": "龙息仅仅只能用于酿造吗？你也许思考过这个问题。回忆起末影龙用致命的龙息来灼烧你的盔甲与皮肤，你也很想让来其他人尝尝这个滋味。还有那个挂在末地船仅能拿来装饰的诡异龙头…<br2/>故在种种原因的驱使下，这把由魔法注入的弓诞生了。<br2/>这把弓能够射出龙息箭而不需要任何弹药，但需要稍长",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.2": "一点的蓄力时间。当龙息箭击中时便会化为范围龙息，并尝试去以它的方式挽留或追逐每个经过的人。<br2/>不过有一点要注意，这把弓仅仅只是让你能够利用龙息的力量，并不能让你快乐且",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.3": "愚蠢地在龙息中遨游。<br2/>你或许会觉得这把弓过于平庸，所以我们进一步地开发它的潜能。<br2/>鉴于龙息在酿造中的作用，你决定尝试让药水在这把弓上发挥作用。倒在弓表面上的药水都渐渐被吸收，融入了幻化的箭矢之中，不过容量终究是有限的。<br2/>而且如果有你不中意的效果，用水就可以清除了。",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.4": "",
+
+  "book.enigmaticlegacy.entry.starlight_bucket.name": "星光桶",
+  "book.enigmaticlegacy.entry.starlight_bucket.page.1": "一个神秘的桶，在与其他液体之间完成一次接触之后，便可以将其无限产出。<br2/>或许会产生好奇，在桶内的流动星辰之下到底会是什么，但就算把手伸入其中，你也感受不到任何东西，除了那与外形不一致的巨大内部空间。",
+  "book.enigmaticlegacy.entry.starlight_bucket.page.2": "可惜的是，能与星光桶产生联系的液体极为有限，大多是那种随处可见的一般液体。",
+
+  "book.enigmaticlegacy.entry.infernal_shield.name": "烈焰之傲壁垒",
+  "book.enigmaticlegacy.entry.infernal_shield.page.1": "这面盾牌由最坚硬的材料锻造而成，并注入了与你灵魂绑定的诅咒力量。它让你好似行走的要塞。<br2/>针对普通盾牌的传统方法，如穿透弩射出的箭矢或者斧头，完全对这面盾牌无效。它可以在你举起后立即保护你。那些胆敢靠近并伤害你的生物将为他们愚蠢的行为付出代价——他们将被这面盾牌蕴藏的地狱烈焰焚毁。",
+  "book.enigmaticlegacy.entry.infernal_shield.page.2": "最为重要的是，敌人每次无效的攻击都会增强你的力量，使你能够毫不留情地进行猛烈报复。<br2/>但如此强大的防御需要付出极度危险的代价。若你未能在你和攻击者之间牢牢握住",
+  "book.enigmaticlegacy.entry.infernal_shield.page.3": "这面盾牌，使得他们的攻击无视你的防御击中了你——你的血肉以及骄傲将被无情地粉碎。<br2/>另一件值得了解的事是它耐久极高，但并不是无限。恢复它耐久的方法之一是使用黑曜石在铁砧上修复，或是使用经验修补附魔。骄傲地运用它帮助你的战斗。但要时刻提醒自己，自负是阴险狡诈的杀手。",
+  "book.enigmaticlegacy.entry.infernal_shield.page.4": "",
+
+  "book.enigmaticlegacy.entry.ender_slayer.name": "末影之屠",
+  "book.enigmaticlegacy.entry.ender_slayer.page.1": "自从装备七咒之戒以来，你学到的最深刻的教训就起源于不再容忍你存在的末影人。从那时起，他们就一直纠缠着你——他们尖叫，带来恐怖。无论是在星空下的夜晚下，在地下的盐浸洞穴里，在那令人窒息的黑暗之中，他们早已被不可磨灭的的毁灭欲望控制，竭尽所能抹除你的存在。<br2/>不久，你认识到同他们恢复",
+  "book.enigmaticlegacy.entry.ender_slayer.page.2": "中立关系简直是痴心妄想，并放弃了实现这一目的的一切尝试。如若这就是尽头，你也许最好屈服于这样的命运。忍受他们梦魇般的猛攻不过是你日常生活的一环。你会像忍受其他诅咒一样逐渐习惯这一苦难。",
+  "book.enigmaticlegacy.entry.ender_slayer.page.3": "如果只是这样那倒也罢了……然而现如今末地召唤你迎接它的挑战，穿过它的土地，夺取它的宝藏。末影人已经成为你前所未有的障碍。因为此维度完全被他们的种族占领，仅仅是活着进入这一维度都似乎是一项超出了你半神力量极限的壮举。<br2/>也许，是时候放弃了，放弃你克服这个挑战以及利用诅咒深藏的堕落的希望。但仍有一线生机。凭借这把剑，以及你纯粹的意志力，你仍然能够胜利。",
+  "book.enigmaticlegacy.entry.ender_slayer.page.4": "如果和平无法实现……那么唯有战争可选",
+  "book.enigmaticlegacy.entry.ender_slayer.page.5": "",
+
+  "book.enigmaticlegacy.entry.evil_dagger.name": "刻咒者",
+  "book.enigmaticlegacy.entry.evil_dagger.page.1": "由极恶锭所打造一把神秘武器，无尽的恶念聚集在刀尖，贪婪地等待着那灵魂享宴。<br2/>正如它的名字一般，刻咒者能够将独特的诅咒烙印在你的灵魂之上，一旦这个不可去除的诅咒开始生效，恶念的牢笼将会束缚你的行动，一口一口地噬咬你的灵魂，直到他们满足为止。",
+  "book.enigmaticlegacy.entry.evil_dagger.page.2": "对于那些生命力卓越的个体，贪婪地本性便使得它们索取的更多。当到心满意足之时，它们便会开始撕扯灵魂，从里面倾泻而出，似乎想把这无用的容器彻底摧毁。",
+  "book.enigmaticlegacy.entry.evil_dagger.page.3": "此外，它们不会再看上已经被享用过的容器，所以这个诅咒有一个致命的弱点，那就是一次性的。",
+
+  "book.enigmaticlegacy.entry.the_twist.name": "倒转之启",
+  "book.enigmaticlegacy.entry.the_twist.page.1": "知识就是力量。从字面上看，这本书确实如此。<br2/>凋灵之魂的邪恶精髓允许你扭曲并腐化了你现在所看的页面的知识容器的物理表现。效果不会对其内容产生太大的影响，“倒转之启” 与 “启示之证” 的用途几乎一样，目的是让你了解有关这个世界上伟大的知识和谜团，只不过被包裹在不同的封面而已。",
+  "book.enigmaticlegacy.entry.the_twist.page.2": "真正的倒转在于，这本新的书较之原先更注重于战斗，而不是学术。用它来攻击时可以造成较高的伤害和击退，再加上它的高攻击速度，可以给敌人带来一连串毁灭性打击。",
+  "book.enigmaticlegacy.entry.the_twist.page.3": "注入了来自凋灵的邪恶精髓的力量，这本书可以获取七咒之戒的力量，允许你将其作为武器时克服第二诅咒的影响，用其攻击时将始终造成全额伤害。<br2/>而且，此精髓会非常渴望摄取强大的灵魂，燃烧并撕裂对方，这些强大的灵魂不仅包括半神们，甚至包括凋灵自己。",
+  "book.enigmaticlegacy.entry.the_twist.page.4": "",
+
+  "book.enigmaticlegacy.entry.the_bless.name": "恩惠之典",
+  "book.enigmaticlegacy.entry.the_bless.page.1": "这是依旧是一本知识之书，作为倒转之启一体两面的存在。<br2/>同样是利用邪恶精髓，灵液的纯化效应则将这本书变化的更倾向于保守一面，增加你在频繁受击中存活的可能性，并让你免疫永燃火焰的侵害。这便是恩惠之一。",
+  "book.enigmaticlegacy.entry.the_bless.page.2": "当然这本书不止于此，启示之证的焚化之力也在此处得到了进一步的强化，去除焚烧者一切的福音，给予焚烧者更为猛烈的痛击。",
+
+  "book.enigmaticlegacy.entry.the_infinitum.name": "无止之言",
+  "book.enigmaticlegacy.entry.the_infinitum.page.1": "禁忌之书已然降生。它以黑暗为食，血肉为封，恐怖为文。<br2/>与它为伴，你将摧毁威胁你的人，嘲笑你的人，厌恶你背负的诅咒，视你为待宰的羔羊，尽毕生之力妄想抹除你存在的人。<br2/>它乃不可焚毁之巨著，不可忘却之知识，不可否定之真相。",
+  "book.enigmaticlegacy.entry.the_infinitum.page.2": "你将揭示这个世界一直试图全力掩埋抹去的真相，并将之篆刻在永恒的石碑上。<br2/>你将给他们一个永世难忘的教训。",
+  "book.enigmaticlegacy.entry.the_infinitum.page.3": " ",
+
+  "book.enigmaticlegacy.entry.annihilating_sword.name": "寂灭之决",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.1": "有些武器许诺胜利。而这一把，只许诺终结。<br2/>它的铸成，无关锻造的技艺。需五度屠龙，却只取一枚深渊之心——那是龙与诅咒共同凝结的残响。<br2/>握上剑柄的那一刻，你会明白：它从不急于饮血，但也不畏惧战斗。它可以选择等待，挡下迎面而来的每一次交锋，为反击做足准备；也",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.2": "可以选择突进，在蓄势之下展现它独有的暴烈，置目标于死地。而当寂灭满盈，最终落下的，不再是攻击——是一个早已写就的结局。<br2/>此剑只能为你所有。",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.3": "",
+
+
+  "book.enigmaticlegacy.category.armor.name": "盔甲",
+  "book.enigmaticlegacy.category.armor.desc": "尽管这个世界处处皆是美景，但在那至暗的角落中却也伏匿着众多危险。那些旅行者们若是没有准备一些保护应对的法子，那他们只会被这些危险吃干抹净，毫无生还的可能。<br2/>许多传奇工匠穷其一生于盔甲锻造，他们试图锻造出完美的盔甲。而你，毫无疑问，你会超越他们。",
+
+  "book.enigmaticlegacy.entry.etherium_armor.name": "以太护甲",
+  "book.enigmaticlegacy.entry.etherium_armor.heading.1": "盔甲套装",
+  "book.enigmaticlegacy.entry.etherium_armor.page.1": "想必你很快就猜到了，以太的力量能打造终极护甲。以太护甲也许并不是真正的终极装备，但到目前为止，它已经超越了你可以创造或已经拥有的一切护甲。<br2/>它最显著的特性之一是：当你将其穿戴在身上时，护甲本身会变得完全隐形，而且穿在身上远比由普通金属锻造的护甲轻便。",
+  "book.enigmaticlegacy.entry.etherium_armor.page.2": "除非有什么试图与你或那副护甲产生交互，否则你甚至完全可能忘记自己还穿着它——对于穿戴者而言，它的重量就是如此难以察觉。<br2/>然而，这种轻便并不意味着在提供防御方面会变差。它具有极高的防御力，甚至可以取代下界合金护甲。不仅",
+  "book.enigmaticlegacy.entry.etherium_armor.page.3": "如此，它还具有超乎想象的耐久——即使是最猛烈的打击也几乎无法在其表面留下划痕。<br2/>不仅如此，各个护甲部件之间似乎会产生共鸣，尝试释放其内在的能量。<br2/>如果你同时穿戴所有四件护甲，共鸣将会达到巅峰，最终化为一面由纯粹能量编织而成的强大护盾，保护其你免受大部分弹射物的伤害，显著削弱敌人的攻击，并试图击退他们。",
+  "book.enigmaticlegacy.entry.etherium_armor.page.4": "但是这种护盾需要大量能量来维持。所以只有在你重伤时，它才会激活护盾。而当你能够在无保护措施下应对即将到来的威胁时，护盾便会消散，以太会缓慢补充其内在能量直到再次需要。<br2/>这面护盾与凋零召唤出的那面护盾颇为相似。这暗示着以太之力在起源与本质上存在某种关联，但你似乎还没有足够的线索来拼凑出这个故事的全貌。<br2/>以下页面描述了如何锻造。",
+  "book.enigmaticlegacy.entry.etherium_armor.page.5": "",
+  "book.enigmaticlegacy.entry.etherium_armor.page.6": "",
+
+
+
+  "book.enigmaticlegacy.category.accessories.name": "饰物",
+  "book.enigmaticlegacy.category.accessories.desc": "许多物品虽然可以穿戴在身上，但乍看之下并无明显作用。<br2/>尽管如此，你仍可以自行制作，或是发现一些注入了强大魔法的物品。这些东西形态各异：戒指、护身符、抑或者是其他的形态。这些小玩意佩戴起来相当便利，并不会像沉重的盔甲或剑那样给佩戴者带来过多负担。",
+
+  "book.enigmaticlegacy.entry.spelltuner.name": "术质调谐器",
+  "book.enigmaticlegacy.entry.spelltuner.page.1": "将核心封存在紫水晶之中，让术石核心的能量在其中律动，再以水晶的谐振做放大，将律动传递至更遥远、更核心的地方。<br2/>将调谐器轻轻敲击其他术石，调谐器就会获得术石的一小部分力量，虽然效果一般，但能在更多术石之间做出选择，聊胜于无。<br2/>另外，持续的能量波动也能",
+  "book.enigmaticlegacy.entry.spelltuner.page.2": "让你更好的感知到散落在世界各处的术石，还能调整术石内部的能量运转，让其能更快地释放能力。<br2/>也祝你好运，能够找到你心仪的术石。",
+  "book.enigmaticlegacy.entry.spelltuner.page.3": "",
+
+  "book.enigmaticlegacy.entry.iron_ring.name": "铁指环",
+  "book.enigmaticlegacy.entry.iron_ring.page.1": "这件小东西的设计极为简单，哪怕是最最蹩脚的工匠都能打造出来，更别提像您这样的半神了。<br2/>戒指的作用不多，因为锻造它的素材仅是一些凡铁。它或许没办法帮你逃脱被斩首的厄运，但也许某天，它能护住你的手指不被切断……或许吧。",
+
+  "book.enigmaticlegacy.entry.golden_ring.name": "精美戒指",
+  "book.enigmaticlegacy.entry.golden_ring.page.1": "需要更多工艺和更多的珍贵黄金，您可以将平凡的戒指重新锻造为更加光彩和更奇特的形式。<br2/>该配件的唯一显着特性，除了闪闪发亮和金色外，它对猪灵的作用就像穿金护甲一样，当看到你手指上的戒指时，他们会更加尊重您，进入他们的视野就不会试图杀死你。",
+  "book.enigmaticlegacy.entry.golden_ring.page.2": "",
+
+  "book.enigmaticlegacy.entry.miner_ring.name": "采掘者之戒",
+  "book.enigmaticlegacy.entry.miner_ring.page.1": "利用平庸的铜材料，为你的平凡戒指加装一个熔炼功能，让你在无趣的挖矿生活中，多一段不一般的体验。<br2/>这枚戒指能够让你会更加便捷的烧制挖矿途中获取的矿物，但是介于戒指的开发空间，导致燃料的利用率不高，还请了解。<br2/>也注意不要将一些物品随意放在身边导致意外烧制。",
+  "book.enigmaticlegacy.entry.miner_ring.page.2": "",
+
+  "book.enigmaticlegacy.entry.magnet_ring.name": "磁力之戒",
+  "book.enigmaticlegacy.entry.magnet_ring.page.1": "尽管设计简单，但是磁力之戒已经拥有了一些奥术力量。<br2/>也许不是一个无法抗拒的东西，但仍然很有用，无论您周围的地面上有什么东西，这枚戒指都会将它带到您身边，为您省去走动和拾取的工作。",
+  "book.enigmaticlegacy.entry.magnet_ring.page.2": "它的一个显着特性是，您试图扔掉的物品会拒绝离开您，立即尝试重新收入背包，除非您自愿抑制戒指的力量。",
+
+  "book.enigmaticlegacy.entry.quartz_ring.name": "魔法石英戒指",
+  "book.enigmaticlegacy.entry.quartz_ring.page.1": "在地狱之中发现石英这一材料时，你望着那些奔腾的热浪与熔岩，摸着石英坚硬的质地，你对于它在地狱的广泛分布感到诧异。同时对于新材料的入手，你觉得凭着你的手艺似乎可以做出更强大的防御戒指。<br2/>但是单纯地发掘的物理防御能力，对于戒指来说早已达到了极限，所以能否开发一点其他用途？",
+  "book.enigmaticlegacy.entry.quartz_ring.page.2": "因此，配方之中加入了青金石这一附魔材料，加强了戒指的魔法性能，使你在面临魔法侵袭时，增加了一点点反抗的能力。聊胜于无吧。",
+
+  "book.enigmaticlegacy.entry.ender_ring.name": "末影之戒",
+  "book.enigmaticlegacy.entry.ender_ring.page.1": "末影箱是非常实用的东西，它使您可以在任意距离和维度内访问自己的私人物品。与你随身携带的物品不同，当末影箱的物理外壳被破坏时，位于箱内的物品不会受到威胁。<br2/>缺点是，你需要随身携带那个巨大的箱子，当您想从其超维空间中拿东西时，需要将其放置，之后再用精致工具将其拆除，除非您愿意将",
+  "book.enigmaticlegacy.entry.ender_ring.page.2": "其粉碎成黑曜石碎片，然后再仔细地将其融合在一起。<br2/>末影之戒正是为解决这个问题而设计的，它使您能够撕裂空间结构，仅用意志力就可以接触到您的末影箱中的物品。",
+  "book.enigmaticlegacy.entry.ender_ring.page.3": "只是当您松开裂痕时，别忘了拉出您的手。",
+
+  "book.enigmaticlegacy.entry.dislocation_ring.name": "错位之戒",
+  "book.enigmaticlegacy.entry.dislocation_ring.page.1": "期待已久的磁力之戒升级版，错位之戒在各个方面都比它好。<br2/>注入了一些来自末地的神秘力量后，它的作用范围变为其前身的两倍，并且它的原理不再是不是将物品吸引到你身上，而是……将你吸引到物品上。受影响的物品的行为就像您正站在它们旁边一样。",
+  "book.enigmaticlegacy.entry.dislocation_ring.page.2": "这枚戒指还继承了它前身的特性，除非抑制它的力量，否则它不会让你扔掉物品。",
+
+  "book.enigmaticlegacy.entry.infernal_ring.name": "淬炼之戒",
+  "book.enigmaticlegacy.entry.infernal_ring.page.1": "将戒指置于下界的烈火中淬炼，将获得这个更有攻击性的戒指。<br2/>这枚戒指可以更好的保留你身上的烈焰巨力效果，在战斗中维持较高的攻击力提升。",
+  "book.enigmaticlegacy.entry.infernal_ring.page.2": "此外这枚戒指还能在完全健康时会有效抵御第一次伤害，让你有足够的机会来进行反击。",
+
+  "book.enigmaticlegacy.entry.starlight_ring.name": "辉光之戒",
+  "book.enigmaticlegacy.entry.starlight_ring.page.1": "在末地收集星光粒的效率总是不太稳定，而这枚戒指可以略微提高你在末地可以发现它们的概率。<br2/>与此同时，魔法戒指的基地与星光锭良好的特质使其在物理和魔法上都能有效的抵御伤害。",
+  "book.enigmaticlegacy.entry.starlight_ring.page.2": "而信标的注入也可以使一些卷轴的效果不再那么局限性。但这终究是一个假信标，可别指望它真能带来一些额外的效果。",
+
+  "book.enigmaticlegacy.entry.basic_scroll.name": "入门卷轴",
+  "book.enigmaticlegacy.entry.basic_scroll.page.1": "以这普通的卷轴作为基地，用墨水与羽毛在其上写下符文，再利用一点点材料灌注魔力，一个简单的奥数卷轴就这么完成了。<br2/>当然各式各样的卷轴数不胜数，这里只能给出一些基本的卷轴，为你前期的生存提供一些助力。",
+  "book.enigmaticlegacy.entry.basic_scroll.page.2": "这个卷轴旨在让你更好地存活下去。当围坐在篝火旁时缓慢回复状态，或者在危急时刻让你能尽快地脱险。",
+  "book.enigmaticlegacy.entry.basic_scroll.page.3": "这个卷轴旨在让你更好地发现宝藏。灵活穿梭在各种遗迹之中，通过能力观察隐藏在墙壁之后的宝藏。",
+  "book.enigmaticlegacy.entry.basic_scroll.page.4": "这个卷轴旨在让你更好地猎杀怪物。在漫漫的生存之路上不断击杀怪物，从琳琅满目击杀列表中获取更强的力量。",
+
+  "book.enigmaticlegacy.entry.xp_scroll.name": "永恒智慧卷轴",
+  "book.enigmaticlegacy.entry.xp_scroll.page.1": "这种被称为经验的空灵物质处理起来麻烦又困难。尽管您自身具有无限量吸收的能力，但是您不具备有效地分配它的能力。<br2/>当你吸收和保留得越多，执行附魔之类的操作消耗就越多，有时造成严重的浪费。更令人烦恼的是，一旦您的身体被撕裂，大部分经验都会消失，只留下了一小部分。",
+  "book.enigmaticlegacy.entry.xp_scroll.page.2": "但如果您将手放在这幅宏伟的卷轴上，这种挫败感将消散。它可以快速吸收并其保存您的经验，直到您想要将其索回。<br2/>永恒智慧卷轴可以精确控制来回转移的数量，因此，您",
+  "book.enigmaticlegacy.entry.xp_scroll.page.3": "可以根据需求有效的管理自己的宝贵经验，因为存储在卷轴中的经验不会计入您自己的总数。<br2/>只需查看一眼，您就可以方便地估算出一段时间内产生了多少经验。<br2/>当携带它并激活时，此卷轴还可以吸收掉落在您周围较大区域内的任何经验球。",
+  "book.enigmaticlegacy.entry.xp_scroll.page.4": "",
+
+  "book.enigmaticlegacy.entry.escape_scroll.name": "死后召回卷轴",
+  "book.enigmaticlegacy.entry.escape_scroll.page.1": "尽管事实证明，死亡只是像您这种半神的小麻烦，但有时这种麻烦会造成巨大的损失。<br2/>根据死亡的地方，损失可能远高你的付出，由最好的材料锻造的装备，从世界各地收集到的东西，都有可能消失或者难以恢复。<br2/>此卷轴是对这种情况的有力保证。",
+  "book.enigmaticlegacy.entry.escape_scroll.page.2": "它无法保护你免于死亡，但如果你倒下了，它会将你掉落的任何东西带回你的重生点，即便是跨越维度。<br2/>卷轴自身仍将保留在你被杀死的地方，不同于普通的掉落物，它不会燃烧，也不会",
+  "book.enigmaticlegacy.entry.escape_scroll.page.3": "落入导致你灭亡的虚空，也不会因为无人看管而消失。<br2/>只有半神的手，尽管不一定是你的手，才能将其收回。",
+
+  "book.enigmaticlegacy.entry.heaven_scroll.name": "天堂之礼",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.1": "就像其他半神和人类曾经做过的那样，自从旅途开始以来，你就梦想着超越脆弱的身体极限。除了常规能力外，还梦想自由漫游这个世界的天空，就像一个凌驾于所有其他事物之上的神。<br2/>好吧，此卷轴可不允许您漫游所有天空。但是，凭借下界之星的强大力量，它可以做一些事情。",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.2": "当你激活一个信标时，他会出现一条直透天空的光束，在信标的信标的奥术光环内，你会获得易用的悬浮飞行技能。<br2/>可惜，这种光环力量还不够强大，无法持续消耗大量能",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.3": "量来维持你的飞行能力。卷轴会缓慢吸收消耗你的经验，以保持你在空中。<br2/>您非常肯定有一种方法来提高其能量并克服它的局限性，但是在很长一段时间内，你只能用着这个。",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.4": "",
+
+  "book.enigmaticlegacy.entry.fabulous_scroll.name": "造物主的恩赐",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.1": "最终，您的期望得到了证实。通往末地的大门以开启，无限的范围配上优越的力量，您将制作出天堂之礼的改进版本。<br2/>可能无法完全消除其前代的限制，但至少会大大扩展它们的限制范围。<br2/>此卷轴确实允许您在各个世界维度上自由飞行，而无需保持靠近信标。但是，仅凭",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.2": "经验为飞行提供动力非常昂贵，所以不要指望能像靠近信标那样的持续。<br2/>另外，该卷轴能够更有效地消耗信标的力量，如果您停留在范围内，无需消耗任何经验就可以保持所有能力。",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.3": "",
+
+  "book.enigmaticlegacy.entry.mining_charm.name": "猎宝者护符",
+  "book.enigmaticlegacy.entry.mining_charm.page.1": "世界上大多数有价值的金属和矿物都隐藏在地下深处。因此，您经常需要在潮湿，寒冷和黑暗的地下环境中花费无数的时间，挖着漫长的隧道以寻找所需的资源。<br2/>这个饰品可不会使您免于经历它，但至少它可以减少一些黑暗和无聊的时光。<br2/>它赋予了使任何矿工都嫉妒的能力，使您能够以更快的",
+  "book.enigmaticlegacy.entry.mining_charm.page.2": "速度破坏障碍物，在黑暗中像在日光下一样清晰可见，并有着很远的接触距离。<br2/>它也可能会稍微提高你获得宝藏的机会……可能吧，毕竟那只是谣言。",
+  "book.enigmaticlegacy.entry.mining_charm.page.3": "",
+
+  "book.enigmaticlegacy.entry.monster_charm.name": "怪物猎人勋章",
+  "book.enigmaticlegacy.entry.monster_charm.page.1": "有时，那些在黑暗中无脑地徘徊的怪物会变得非常烦人。现在你有能量锻造下界合金了，这种合金做成的刀片即使是经常切硬物也只是轻微损耗。<br2/>但有时候仍然需要多次打击才能分离它们的肉体和灵魂，效果并不理想。怪物猎人勋章是完美的饰品，帮助你在这些频繁的遭遇中为您省下一两次出刀。",
+  "book.enigmaticlegacy.entry.monster_charm.page.2": "生物被杀死时能掉落更多战利品。如果这些生物恰好是怪物，您还可以通过经验的形式吸收它们更多的生命力。<br2/>你应该听说过一些英雄故事，这些英雄曾一生致力于",
+  "book.enigmaticlegacy.entry.monster_charm.page.3": "与怪物战斗，但最终自己变成了怪物。<br2/>但是，看看常见的僵尸，您就可以确定自己永远不会遭受这种命运。你和它之间怎么可能有共同点？",
+  "book.enigmaticlegacy.entry.monster_charm.page.4": "",
+
+  "book.enigmaticlegacy.entry.forger_gem.name": "锻造者的宝石",
+  "book.enigmaticlegacy.entry.forger_gem.page.1": "锻造工具与武器，是增强实力的过程中难以避免的一步，但在登峰造极的那一刻前，总会因为昂贵的造价或是濒临破裂的铁砧而担忧。<br2/>这个饰品则会直接将古老的锻造技巧注入你的双手，能够有效降低铁砧破裂的概率，并能够借助宝石的能量，将造价大幅降低，从而提高了锻造的上限。",
+  "book.enigmaticlegacy.entry.forger_gem.page.2": "此外，技术的提升也让你在锻造时，略微改善造物的性能。<br2/>有时你也能在一些箱子里发现这些作为旧时代遗物的宝石。",
+
+  "book.enigmaticlegacy.entry.insignia.name": "迷人徽章",
+  "book.enigmaticlegacy.entry.insignia.page.1": "乍一看这个饰品似乎毫无用处，它不会增加你的力量、速度或意志。但是。它允许你在其他半神眼中隐藏你的名字，并用你喜欢的昵称代替它。更方便的是，它并不会减少你的饰品槽数量。<br2/>最明显的使用方法是欺骗其他半神，但其潜能有限，它只会影响别人所见的你的名字。此外，拥有或与某些神力有联系的人仍然能够认出",
+  "book.enigmaticlegacy.entry.insignia.page.2": "你的真名。<br2/>它的另外一种用法是让自己与众不同。创造力是无限的，尤其是当你拥有设计师的墨水时。它能够产生的颜色与格式完全能够用与于大幅改变你的名字。",
+  "book.enigmaticlegacy.entry.insignia.page.3": "",
+
+  "book.enigmaticlegacy.entry.hell_blade_charm.name": "地狱刃片护符",
+  "book.enigmaticlegacy.entry.hell_blade_charm.title": "地狱双刃",
+  "book.enigmaticlegacy.entry.hell_blade_charm.page.1": "这枚护符似乎一直在下界的某处期待这你的到来，等着你用自己的鲜血来浇灌它。<br2/>无论是谁，当注意到这枚护符给予的强大力量时，即使它也诚实地表明了代价，都不免会心动而佩戴上它。一般而言，这些佩戴者都以十分愚蠢的死状收尾。",
+  "book.enigmaticlegacy.entry.hell_blade_charm.page.2": "所以，请慎重的佩戴这枚护符，特别是同时承受七咒之人。",
+
+  "book.enigmaticlegacy.entry.ichor_charm.name": "灵液腐蚀",
+  "book.enigmaticlegacy.entry.ichor_charm.page.1": "在某些特定的情况下，灵液腐蚀带来的危害是不可小觑的。这旧日的神之血，为何如今变得如此灼热与危险，已经无法得知了。<br2/>借用下界之中较为温和的材料，铸成这对灵液特化的护符。",
+  "book.enigmaticlegacy.entry.ichor_charm.page.2": "但神之血似乎也用自己的想法，任何其他的负面效果在侵扰之下，都能使得灵液腐蚀效果催生，不过还好自身有对策，可喜可贺。",
+
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.name": "飘渺锻造",
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.page.1": "让以太参与锻造，这是一个极好的想法。<br2/>这个护符不仅能够有效改善锻造成果的各种属性，同时它将以太能量散布到全身的各处装备上，维持着这些器具，使其更难以破损。",
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.page.2": "",
+
+  "book.enigmaticlegacy.entry.majestic_elytra.name": "壮丽鞘翅",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.1": "只需一些烟花火箭，鞘翅就成为了一种出色的交通工具。它可以轻易超越任何马、船以及矿车。但想要长时间使用它需要解决两个关键问题：快速损耗的耐久，以及稳定的烟花火箭供应。<br2/>壮丽鞘翅解决了这两个问题。它具有极高的耐久，且在飞行的过程中，佩戴者可以随时根据自己的",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.2": "想法使用末影与星辰之力推动自己前进，效果与烟花火箭无异。<br2/>这样做会加速其耐久消耗，但可在铁砧上用以太锭修复——这应该不会是太大的问题。",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.3": "除此之外，它还有许多鲜艳的色彩图案，使得没有人会怀疑其非凡的品质。",
+
+  "book.enigmaticlegacy.entry.darkest_scroll.name": "至暗卷轴",
+  "book.enigmaticlegacy.entry.darkest_scroll.page.1": "在危险的堡垒宝藏中发现的那些黑色卷轴看上去有点奇怪。实际上它们注入了某种未知的黑暗魔法，对于七咒之戒的魔力来说，这种感觉很熟悉。<br2/>这种原始而微弱的魔力潜伏在它的容器中，等待着被唤醒和利用。",
+  "book.enigmaticlegacy.entry.darkest_scroll.page.2": "也许至暗卷轴可以作为制作新的，更强大的奥秘卷轴的基础？",
+
+  "book.enigmaticlegacy.entry.night_scroll.name": "暗夜契约卷轴",
+  "book.enigmaticlegacy.entry.night_scroll.page.1": "虽说失眠症对于半神而言不值一提，但那些夜幕中的潜伏者着实令人生厌，不止的撕叫声，上下翻飞的身影。你决定用他们的残体来制作一份卷轴。<br2/>暗夜的力量使幻翼们害怕，于无形间撕扯它们的形体，让它们感受同样的痛苦。",
+  "book.enigmaticlegacy.entry.night_scroll.page.2": "而且这个卷轴允许你在黑暗之中发挥出更多的能力，这样便可在暗夜之中无忧无虑的探索，随心所欲的战斗了。",
+
+  "book.enigmaticlegacy.entry.cursed_scroll.name": "千咒",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.1": "诅咒附魔与常规附魔大体类似，但在细节上有所差异：一旦将它们绑定到物品上，它们就与物品结合为共同体，一损俱损，若想剥除，只能是同归于尽。<br2/>好在，使用的常规附魔技术不会出现这种诅咒，但在探索古代遗迹和地牢时，你可能会遇到带有诅咒的物品。它们效果各异，但它们有一个共同点，即都不是纯然对",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.2": "你有利的：任何带有诅咒的物品，在使用时都会有极为突出的缺点。在正常情况下，它们只是你避之不及的恼人之物。但是，既然你带上“七咒之戒”，你便可以通过多种方式来操纵它们，甚至是从中受益，而这是其他人",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.3": "不可能办到的。<br2/>这一卷轴内蕴含了来自于扭曲之心的浓郁邪恶之力，借助这一卷轴，从诅咒中借力不再是梦。你身着的每件装备上的每个诅咒附魔，都可以增加你的攻击伤害，挖掘速度以及任何形式的生命恢复力。如果只有一或两个诅咒附魔，那总体上的增益微乎其微，难以让人察觉；但你若是不惧怕诅咒缠身的情况，那卷轴则会赋予你令人惊异的力量。",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.4": "能够影响卷轴效果的装备包括盔甲、两手上的物品以及任何可穿戴的东西，例如护身符或者戒指，甚至，如果你已将卷轴佩戴在身上，卷轴上的诅咒也会被计入。",
+
+  "book.enigmaticlegacy.entry.avarice_scroll.name": "无尽贪婪契约",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.1": "这款优雅的卷轴是另一个遗物，利用七咒的无穷力量，满足隐藏在自己的灵魂深处的无尽贪婪。<br2/>它主要作用是使您交易或以物易物时扰乱对方的思维混乱，迷惑交易的真实价格和收益，这对您非常有利。<br2/>猪灵似乎最容易受到种能力的影响，因为他们无法抗拒金子的诱惑。",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.2": "这卷轴不仅可以克服第二诅咒使他们对你中立，因为他们通常是针对那些一身黄金装备的人，而且还使得这些生物进行以物易物的平均收益约为原先的两倍，单次交易中获得的物品数量从正常到三倍不等。",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.3": "村民也会受到这个卷轴的影响，即使不像猪灵一样多，也能从那小小的狂热人那里获得每笔交易固定 35<percent/> 的折扣。<br2/>不仅如此，当你杀死生物时，有轻微的概率将你贪婪梦境中的绿宝石转化为现实，并且 +1 时运等级将帮助您在矿井中获得更多的财富。<br2/>只要不让您的这种贪婪接管您的思想，您就会没事。",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.4": "",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.5": "",
+
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.name": "无知诅咒",
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.page.1": "当你的时期到达一定的阶段后，经验除了拿来替别人使用，似乎不太有用武之地了，但现在，通过诅咒之力，这枚卷轴的性质就发生了巨大的改变。<br2/>贪婪的无知诅咒将卷轴的狩猎范围变得更广，并将获取到的经验的大部分吞噬，留给你的简直微乎其微。<br2/>当然，诅咒带来的恩惠也不",
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.page.2": "容小觑，极大的强化了你的战斗能力。最后也请记住，诅咒始终在等待机会，当你处于最脆弱的状态时，它会带走一切。",
+
+  "book.enigmaticlegacy.entry.thunder_scroll.name": "万钧之护卷轴",
+  "book.enigmaticlegacy.entry.thunder_scroll.page.1": "虽说海洋意志术石能够一定程度上控制雷电的产生，但这终究只是间接控制，不够迅速。<br2/>我们利用神圣之力将共鸣闪电的咒语书写与卷轴之上，以术石为基底，以剑为媒介去释放来自天穹的力量。在战斗的过程中，这个卷轴会驱使你施展横扫攻击，来尽可能地去将闪电的目标扩大，同时电属性的攻击也能",
+  "book.enigmaticlegacy.entry.thunder_scroll.page.2": "让你的攻击更容易穿透护甲的影响，让你能更好的面对高护甲和群体对象。<br2/>另外也请你放心，来自天空的闪电不会轻易劈到他们的主人。",
+
+  "book.enigmaticlegacy.entry.blessing_scroll.name": "奇迹卷轴",
+  "book.enigmaticlegacy.entry.blessing_scroll.page.1": "纯净无瑕的金色，象征着光芒，象征着希望，也象征着奇迹。<br2/>这枚卷轴会伴随着你的幸运值而不断成长，让你能够闪避迎面而来的攻击，如若不及，它也能够有效抵挡伤害。除此之外，这枚卷轴在你的每次攻击时都会带来额外的暴击可能。在某些情况下，足够的暴击率可以带来质变。",
+  "book.enigmaticlegacy.entry.blessing_scroll.page.2": "当然在一般情况下，幸运值的获取似乎并没有那么容易。但愿此物能带来您所愿的奇迹。",
+
+  "book.enigmaticlegacy.entry.berserk_emblem.name": "狂战之印记",
+  "book.enigmaticlegacy.entry.berserk_emblem.page.1": "畏惧死亡并不稀奇，毕竟它是一种生物本能。但是对于那些选择承受诅咒的人，恐惧是不可原谅的弱点。<br2/>借助“扭曲之心”的力量结合全部七个诅咒，你可以锻造这个勋章。它能将对你而言无比糟糕的局势逆转回来：",
+  "book.enigmaticlegacy.entry.berserk_emblem.page.2": "越是接近死亡之边缘，你的愤怒和勇气就会越发充实，在咽下最后一口气之前，无论情况有多么糟糕，你都得拼尽全力，为自己杀出一条血路。",
+
+  "book.enigmaticlegacy.entry.enchanter_pearl.name": "附魔师的宝珠",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.1": "有很多种利用凋灵的力量的方法，这个宝珠就是其中之一，能够打破附魔台的极限。<br2/>首先，它使您可以避免想附魔时因为忘记了带一些青金石，而不得不跑两次到台子旁。<br2/>宝珠从“七咒之戒”内部汲取了力量，将其用作附魔过程的催化剂，替代了青金石。",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.2": "因此，附魔任何物品时获得的附魔数量和力量比普通附魔要高得多。还可以实现以前认为不可能的事情：在附魔台中附魔装备产生独特的宝藏附魔，例如经验修补。",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.3": "缺点是还有机会获得一些诅咒附魔，但通常不会得到，因此后者的能力有点像一把双刃剑。",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.4": "",
+
+  "book.enigmaticlegacy.entry.forger_crystal.name": "无瑕锻造",
+  "book.enigmaticlegacy.entry.forger_crystal.page.1": "在拥有灵晶之后，你便可以将锻造宝石进一步的升级了。<br2/>在升级之后，精湛的锻造技巧使你再也不会损坏铁砧的一分一毫，并且依旧能够借助宝石的能量，大幅降低造价。<br2/>除此之外，该饰品也允许你去打造一些不可破坏的造物，虽然这需要两把相同的",
+  "book.enigmaticlegacy.entry.forger_crystal.page.2": "崭新工具和大量的经验。<br2/>在救赎的共鸣下，这枚宝石还能够利用不可破坏之力，优先使你挣脱于死亡的困境之中。",
+  "book.enigmaticlegacy.entry.forger_crystal.page.3": "",
+
+  "book.enigmaticlegacy.entry.scorched_charm.name": "阳灼护符",
+  "book.enigmaticlegacy.entry.scorched_charm.page.1": "将烈焰的力量提纯而出，除防护之外，我们还需要更多的辅助能力。<br2/>不同于冰霜行者，这枚护符能够让你直接行走于岩浆之上，无需再将岩浆化做其他奇怪的物体，让你能够更方便的穿行在下界之中。",
+  "book.enigmaticlegacy.entry.scorched_charm.page.2": "此外，借助了灵液的力量，这枚护符唤起了部分来自远古的祝福，能让岩浆中的热量成为生命的动力。而祝福本身，似乎被称之为“七阳”。",
+
+  "book.enigmaticlegacy.entry.earth_promise.name": "来自大地的诺言",
+  "book.enigmaticlegacy.entry.earth_promise.page.1": "每当看着手中的大地之心逐渐分化，不知你的内心是否荡漾着兴奋之情？来自大地深处的悲鸣，也不曾成为你弥留耳畔之音。但当寰宇之力与手中的大地之心产生共鸣时，你似乎重新认识到了来自大地的本源力量。<br2/>利用附魔金的魔法可加工性，以精美戒指为基底。",
+  "book.enigmaticlegacy.entry.earth_promise.page.2": "地灵们承诺会给予保护，他们会尝试挡住那些致命的伤害，但黄金材质并不具有那样高的耐受性，因此一定要注意这枚祝福之戒是否处于完备形态。",
+
+  "book.enigmaticlegacy.entry.desolation_ring.name": "荒芜之负",
+  "book.enigmaticlegacy.entry.desolation_ring.page.1": "你无法理解深渊之心那凌驾于现实之上的存在，但你最近发现，利用其能力并不需要理解其本质。在少数同样奇妙可怖、可从深渊之心汲取力量的物品中，这枚戒指现身了——它的不可名状之本质或许比七咒之戒更加可怕。<br2/>它让你免于无休止屠杀因七咒之戒而拒绝像从前那样容忍你存在的生物……它将这些生",
+  "book.enigmaticlegacy.entry.desolation_ring.page.2": "物从你身边抹除。<br2/>然而，扭曲现实是极度危险的。作为代价，世界将冷漠待你。不久你将知道，比起最为可怕但永远存在的威胁，寂静的虚无更加让人难以忍受……",
+  "book.enigmaticlegacy.entry.desolation_ring.page.3": "",
+
+  "book.enigmaticlegacy.entry.dimness_charm.name": "黯淡之证",
+  "book.enigmaticlegacy.entry.dimness_charm.page.1": "你已太久被诅咒环绕，久到“黯淡”不再是一种失去，而是一种筛选。<br2/>此证不赦免诅咒。它只是让诅咒学会与你共处——让深渊的其余造物不再以你残存的“非咒之时”为门槛，将你拒之门外。佩戴它，你便不再是诅咒的囚徒，而是深渊的使者。那些散落在深渊中的一切，都将因这枚黯淡的证物而承认你。",
+  "book.enigmaticlegacy.entry.dimness_charm.page.2": "深渊接纳了你的存在，并向你显露其造物更为强大的力量。<br2/>以此物为凭，似乎得以窥见无尽深渊的一隅——以及其中沉眠的深邃与奥秘。",
+  "book.enigmaticlegacy.entry.dimness_charm.page.3": "",
+
+  "book.enigmaticlegacy.entry.violence_scroll.name": "暴戾之咒",
+  "book.enigmaticlegacy.entry.violence_scroll.page.1": "在无尽的屠戮之中，暴力带来的快感使你流连忘返。此时千咒卷轴向你递出了邀请——携诅咒之力，与深渊一并走向巅峰。<br2/>你对暴戾的渴求在战斗中化作实质。你挥出的每一击都渴望更快、更远，不再留给敌人喘息之机。狂热之咒缠身并向你索取，而战斗本身便是它最丰盛的祭品。伤口的痛楚不会让你退缩，只会",
+  "book.enigmaticlegacy.entry.violence_scroll.page.2": "让怒意积蓄、让反击愈发凶狂。你亦可将它按在其他造物之上，吞噬它们所背负的诅咒——被吞下的每一道诅咒，都成为你手中愈发沉重的暴力。<br2/>作为千咒与噬咒的升格，此",
+  "book.enigmaticlegacy.entry.violence_scroll.page.3": "物依旧保有对诅咒的饥渴。请满足它。它不会亏待你。",
+
+  "book.enigmaticlegacy.entry.chaos_elytra.name": "混沌之傲",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.1": "既然深渊之心在手，为何不将目光投向天空？<br2/>以壮丽鞘翅的工艺为骨，以更邪恶、更具力量的材料为血肉，这双鞘翅得以凌驾苍穹。借以末影与星辰之力撕开长空，去傲视匍匐于大地的生灵。<br2/>而当积蓄的势能倾泻而下，你自天穹坠落之时——混乱与邪恶随你一同降临。冲击以",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.2": "你的意志为锤砧，将所及之处尽数击飞碾碎；而坠落的反噬、背后的侵袭、碰撞的震荡，皆由此物替你挡下。<br2/>从天空到大地，你的降临即是邪恶本身，带给地面以冲击，将一切置以混沌。",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.3": "",
+
+
+
+  "book.enigmaticlegacy.category.relics.name": "遗物",
+  "book.enigmaticlegacy.category.relics.desc": "无穷遗物散布在世界各地，而时代变迁，其中的许多早已被世人遗忘，而另一些则还流传于传说之中……<br2/>而以探险与征服为生的你，恰好对这些东西极为地感兴趣，因为这些东西乃是通向不可思议之力量的钥匙，而且循其引导，在其背后，你似能找到你长久以来追寻的答案。",
+
+  "book.enigmaticlegacy.entry.enigmatic_amulet.name": "神秘护身符",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.heading.1": "护身符",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.1": "当你第一次踏入这个世界，你便发现你的口袋里躺着这样的一个小玩意，一摸就能摸到。它起源何处？它为何归属于你？你对此毫无头绪。<br2/>护符的核心处镶嵌着一块色彩艳丽的石头，它的颜色变换无常，其内部还散发出隐隐光辉。流光四溢，好似活物——如此瑰丽之景象，实是令人大饱眼福。",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.2": "短暂地检测之后，你发现护符的一侧镌刻着些许铭文，铭文显示着一个名字：“<&4><&l><playername>$(clear)”。<br2/>你又鼓捣了一阵，尝试着检测它的整体结构，并看看有没有可能复制一个出来，但直到目前为止，你还没有成功过。好像这个东西完全不属于这个世界，它是被某个",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.3": "远超出你理解范围的神秘力量所锻造，并带到此地的。<br2/>带着它时，你会感到自己比平常稍微强壮了一些。<br2/>但这似乎并不是它唯一有用的性质。如果你的肉体被怪物不幸撕碎，不再能承装你的灵魂，这一护身符便会打开一道通往未知空间的裂隙，并将你原先应该掉在地上的所有物品装入其中，护身符也不例外。<br2/>在你的死亡之处，你会找到",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.4": "一个状若钥匙之物，它可以与裂隙相连接。你称之为“超维容器”。不像那些普通的物品，超维容器似乎完全无法被破坏，且任何外力都无法影响到它，但那些拥有者神性的人是例外，而碰巧，你就拥有一小部分的神性。<br2/>它就只是飘浮着，一动不动，直到你靠近它，并与它交互。<br2/>然后，它就会坠入你的手中并破碎，而那些装在无形空间之中的物品都会被释放 。",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.5": "",
+
+  "book.enigmaticlegacy.entry.enigmatic_eye.name": "莫测之眼",
+  "book.enigmaticlegacy.entry.enigmatic_eye.heading.1": "“眼”",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.1": "在成堆的宝藏和垃圾中，这只眼睛以其超凡脱俗的外观吸引了你。你无法抑制你的好奇心，选择将它从持续了几个世纪甚至几千年的沉睡中唤醒。<br2/>眼的创造者很快就让你知晓了其存在，并意识到你已经踏足此世——祂不再需要眼睛来观察你并与你交谈。自那以后，祂就跟随你的脚步，不时评论你的所见所闻。",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.2": "到目前为止，你们间的交流完全是单向的。因此你难以确定祂是什么，以及何事驱使祂对你的每一步行动都审慎考虑。<br2/>可以肯定的是，祂对你定居的世界并不陌生，并且对你这样的高等存在也一样。<br2/>祂曾踏足这片大地。但祂究",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.3": "竟对过去的历史有何种影响仍是一个谜，就像祂现在位于何处，为何向你言语，对你有何种期望一样。<br2/>现在，你只能期望祂能及时给出你想要的答案。",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.4": "",
+
+  "book.enigmaticlegacy.entry.unholy_grail.name": "不洁圣杯",
+  "book.enigmaticlegacy.entry.unholy_grail.heading.1": "圣杯",
+  "book.enigmaticlegacy.entry.unholy_grail.page.1": "你在一处无名的废墟中发现了这个遗物——你惊讶极了，你可知道不少的关于关于这一遗物的传说。它就这样被随意地遗弃在了一堆垃圾杂物中，平平无奇，无甚特殊之处。<br2/>然而事实证明，它没有出乎你的意料：和传说中描述的一样，它确实一点用处都没有。拿在手中，你可以发现，圣杯里总是装满了水，",
+  "book.enigmaticlegacy.entry.unholy_grail.page.2": "而无论你喝了几口，里面的水总能恢复如初。<br2/>但是这杯子里的水似乎已经被污染了，带着毒素，喝起来也有股灰烬的味道。而喝完之后，要么你会生一场大病，要么你就直接被毒死了，这取决于在你意识到不对劲之前一共喝了多少。",
+  "book.enigmaticlegacy.entry.unholy_grail.page.3": "但作为一个独特的奖杯，留着它也挺不错的。",
+
+  "book.enigmaticlegacy.entry.void_stone.name": "无尽虚空之印章",
+  "book.enigmaticlegacy.entry.void_stone.heading.1": "基石",
+  "book.enigmaticlegacy.entry.void_stone.page.1": "有些人总期盼着有着一种逆天的物品：这个物品有着极为酷炫的名字，以此彰显它的无所不能……好吧，无所不能，除了把你的背包清理得一干二净以外。<br2/>然而，这一物品却将这一功能作为自己主要的，或许可以说是唯一的功能。并且毋庸置疑，它在这件事上可谓是老手行家。这件独特的遗物可以与一样或者几样物品",
+  "book.enigmaticlegacy.entry.void_stone.page.2": "，或方块相互绑定。当这些绑定物出现在了你的物品栏中时，它会将这些东西进行处理，具体处理方式取决于你的选择。只需一个物品作为样本，以及一些简单的操作，就可以清理掉符合样本的所有对象……或者只是处理过量的对象。<br2/>若有额外的需要，你也可以",
+  "book.enigmaticlegacy.entry.void_stone.page.3": "使用更多的基石，进一步满足你的使用需求。<br2/>在实践中，它唯一的缺点是，它不能只是删除列表中的某个单独的对象对应的物品，如果你想用它删掉或者替换某些物品，只能是将列表中的对象全部进行操作，分开来操作是不行的。所以你在操作前得想清楚。<br2/>直到现在，被遗物吸收的物品究竟去往了何方，你仍是不甚知晓。你只知道，这些东西一去不复返，再无找回",
+  "book.enigmaticlegacy.entry.void_stone.page.4": "的可能了……<br2/>好在，直到目前为止，它从未尝试过吸收你的部分身体，而且，基石不太可能与活物发生某种反应。<br2/>然而，每次触摸这枚基石，你心中总会萦绕着一股模糊的焦虑感。",
+
+  "book.enigmaticlegacy.entry.void_tome.name": "虚无之书",
+  "book.enigmaticlegacy.entry.void_tome.heading": "虚无",
+  "book.enigmaticlegacy.entry.void_tome.page.1": "这本异常之书静静地躺在主世界的某个角落之中，等待着渴求知识的人找到它的存在。<br2/>一旦你翻开这本散发着不祥之气的书，你的大脑似乎被接入了一片无止的虚空之中，大量的无形之物涌入你的脑中，冲散一切的知觉，拨弄着每一根神经，似乎在向你轻语那无尽的奥秘…",
+  "book.enigmaticlegacy.entry.void_tome.page.2": "当你回过神来，那本书消失了，留下的只有头内的剧痛，和对奥秘卷轴的崭新认知。",
+
+  "book.enigmaticlegacy.entry.forbidden_fruit.name": "禁忌之果",
+  "book.enigmaticlegacy.entry.forbidden_fruit.heading.1": "果实",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.1": "一种稀有的遗物，可以位于下界堡垒之中，乍一看，这种果实看上去完全没有食欲。它的外观的确不假，不但尝起来有可怕的灰烬和腐烂味，而且气味又油又苦。如果你能忍受这可怕的味道并且吃完整个果，立即产生的效果很可能会杀死你，所以最好先治疗好自己到完全健康状态。<br2/>在立即产生毒影响结束后，",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.2": "长期影响开始发挥作用。你将永远不再感觉到的饥饿，因此将无法食用大多数常规类型的食物。尽管这种效果看似有益，但其代价是永久不饱和，并显着减慢了任何形式的生命恢复。<br2/>待到果实带给你的短时有毒效果消失，它给你附加上的长时效果便显露了出来。你",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.3": "再也不会体验到任何形式的饥饿，也因此无法吃下任何常规的食物。似乎这一效果有很多好处？但是它也是有代价的：不会饿，自然也就不会饱（没有饱和度），并且无论何种形式的生命再生效果，对你的影响都会被大幅削弱。这一效果无法消除，哪怕是死亡也不行，就好像那无法弥补的原罪。记住，使用前请三思。",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.4": "",
+
+  "book.enigmaticlegacy.entry.antique_bag.name": "古旧书袋",
+  "book.enigmaticlegacy.entry.antique_bag.heading": "魔法书袋",
+  "book.enigmaticlegacy.entry.antique_bag.page.1": "这是另一个能在无名废墟中发掘出的神秘遗物。它黯淡的外表中散发着微弱的魔法光芒，就是这样的一个平平无奇的布袋，其内部却有着神秘的魔法空间。<br2/>但这个遗物似乎有着自己的脾气，只有当你放入的是书籍时，它才会勉强接受。",
+  "book.enigmaticlegacy.entry.antique_bag.page.2": "不过神奇的是，每当你存进一本书时，你的脑海中便马上浮现了一些本不属于你的知识。这能够极大的减少负担，还能让一些本身不起效的物品起点作用。",
+
+  "book.enigmaticlegacy.entry.lore_inscriber.name": "写入物品描述",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.0": "描述撰写者",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.1": "界面",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.2": "颜色代码",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.3": "格式代码",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.4": "格式化名称",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.5": "格式化物品描述",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.6": "格式化物品描述",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.7": "格式化物品描述",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.8": "物品描述附着",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.1": "设计师的墨水是编写文本的绝佳工具。它可以让人联想起星光般生动的色彩，并且它刻画的符号永不消退，除非你完全销毁它们所驻留的表面。<br2/>为了真正利用它，你首先需要制作“物品描述片段”，一种特殊的羊皮纸，非常合适用于容纳你的作品。<br2/>这些片段可以单独存储文本",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.2": "，你可以将写在上面的文字转移到几乎任何东西上，使你的原始物品变得更精致。<br2/>以下页面包含更详细的使用说明。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.3": "",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.4": "墨水池允许你打开上述展示的界面。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.5": "将你的“物品描述片段”放到输入槽<&c><&l>(1)$(clear)。然后在上方的本文框<&c><&l>(3)$(clear)内输入你所需的名称和Lore。<br2/>有许多特殊的格式代码会作为隐形文本，但会影响随后所有文字的颜色和格式，或指定你要对某一行文本行的操作。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.6": "如果你想将本文作为物品描述而不是物品名字，则需加上前缀 \"<&5><&l>!$(clear)\" 。每条添加的物品描述都具有增量索引，该索引定义了它相对其他物品描述的位置。初始索引为<&l>0$(clear)。<br2/>如果你要替换指定索引的物品描述，你可以在 \"<&5><&l>!$(clear)\" 后面添加索引。例如，如果你像将添加的物品描述替换掉第三行，格式将会是这样 \"<&5><&l>!2$(clear)\" 。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.7": "如果你要删除最后添加的物品描述，只需输入 \"<&5><&l>-!$(clear)\" 到本文框。如果你想删除指定索引处的物品描述，需要在 \"<&5><&l>-!$(clear)\" 后面添加索引。例如，如果你要删除第五条物品描述，你需要输入 \"<&5><&l>-!4$(clear)\" 。<br2/>当你输入没有格式代码作为前缀时，它将用于重命名该物品。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.8": "颜色和格式代码，不像前缀代码，它可以添加在本文框任何位置，并将其效果应用于所有在其后方的文本。使用颜色代码时，它将之后所有文本的颜色更改为它代表的颜色。如果稍后再加上其他颜色代码，则最后一个颜色代码后方的本文颜色将覆盖之前所有颜色代码的效果；以允许对行中的不同单词或部分文本使用多种颜色。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.9": "最后输入的颜色代码将始终对其后的所有内容生效，直到被另一种颜色代码覆盖为止。<br2/>另一方面，格式代码不会相互覆盖，并且可以与颜色代码叠加在一起。例如，你可以用 \"<&5><&l>&4&l&o$(clear)\" 来制作 <&4><&l><&o>暗红 + 加粗 + 斜体$(clear) 本文效果。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.10": "字体格式一直有效直到应用了任何颜色格式为止;任何在字体格式代码之后应用的颜色代码都会完全清除字体格式。因此，字体格式必须始终在颜色格式之后添加，才能做到将其叠堆在一起。<br2/>以下还有颜色和字体代码的准确描述，可以直观地显示其效果。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.11": "&1 - <&1>Dark Blue$(clear)<br/>&2 - <&2>Dark Green$(clear)<br/>&3 - <&3>Cyan$(clear)<br/>&4 - <&4>Dark Red$(clear)<br/>&5 - <&5>Purple$(clear)<br/>&6 - <&6>Orange$(clear)<br/>&7 - <&7>Light Gray$(clear)<br/>&8 - <&8>Dark Gray$(clear)<br/>&9 - <&9>Light Blue$(clear)<br/>&a - <&a>Lime$(clear)<br/>&b - <&b>Aquamarine$(clear)<br/>&c - <&c>Red$(clear)<br/>&d - <&d>Magenta$(clear)<br/>&e - <&e>Yellow$(clear)<br/>",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.12": "&k - <&k>Obfuscated$(clear)<br/>&l - <&l>Bold$(clear)<br/>&m - <&m>Strikethrough$(clear)<br/>&n - <&n>Underline$(clear)<br/>&o - <&o>Italic$(clear)<br2/>&r - Formatting Reset<br2/> <br2/> <br2/>以下给出了可以通过格式化实现的示例图片。",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.13": "&6&lHellish Breaker",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.14": "!&5Dark and powerful.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.15": "!&5I used to rule &6The World……",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.16": "!&1&lWhy&r &2&ndo&r &3&oI&r &4&mfeel&r &6&kpain",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.17": "当你完整录入“物品描述片段”后，你可以用铁砧中将其与",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.18": "任何物品合并，它将会传输描述和名字到物品中。此操作总是会花费你4  级经验。<br2/>你不必同时定义名称和描述，你可以只定义其中之一。当你附加的碎片上没有自定义名字，原始物品的名字将不会被覆盖；当只有名字时，描述将保存不变。",
+
+  "book.enigmaticlegacy.entry.astral_fruit.name": "天体果实",
+  "book.enigmaticlegacy.entry.astral_fruit.heading.1": "星尘之果",
+  "book.enigmaticlegacy.entry.astral_fruit.page.1": "尽管许多人都在寻找此物，但你似乎是为数不多的发现者之一。事实上，这根本没有那么困难。虽然旅途本身无异于一次壮举，但当你前往末地城打开第一个宝箱时，它就静静的躺在那里，等候你大驾光临。<br2/>它无疑与七咒有关，但你无法想象它为何精准出现在你打开的箱子里，而不是其他地方。",
+  "book.enigmaticlegacy.entry.astral_fruit.page.2": "宿命论一直不是你的信仰，但或许这就是所谓命运？<br2/>无论如何，它味道神圣，并且能让你额外佩戴一枚戒指。",
+  "book.enigmaticlegacy.entry.astral_fruit.page.3": "",
+
+  "book.enigmaticlegacy.entry.ichor_bottle.name": "灵液瓶",
+  "book.enigmaticlegacy.entry.ichor_bottle.heading.1": "瓶装灵液",
+  "book.enigmaticlegacy.entry.ichor_bottle.page.1": "这所谓的“众神之血”究竟从何而来？这个问题没人回答，最好也不要尝试回答。现在你有一瓶可供你使用，你可以饮用它以增强你引导奥术能量的能力，使你能再装备一种珍贵的饰品，以某种方式增强你的能力。",
+  "book.enigmaticlegacy.entry.ichor_bottle.page.2": "这稀奇之物几乎不可能找到。你忍不住思考，它为何最终会落到你的手中的。也许，是你们共有的神性吸引你们聚到一起，或是有某种更强大的力量指引你找到它？",
+
+  "book.enigmaticlegacy.entry.the_necklace.name": "项链",
+  "book.enigmaticlegacy.entry.the_necklace.heading.1": "项链",
+  "book.enigmaticlegacy.entry.the_necklace.page.1": "无光的项链置于世界的某处，只有拥有足够经验的冒险者才能发掘它的存在。<br2/>项链不只是一个简单的饰品，它更像是你与神明之间的某种交流，或者说——就像一场仪式。上交项链所求的一切，让其见闻历练之中的种种，项链便会实现你的愿望，你可以尽情做出你的选择。",
+  "book.enigmaticlegacy.entry.the_necklace.page.2": "神奇的是，项链对于大地之心有着额外的偏好，作为项链了解世界的一面，请你慎重选择你手中的大地之心，请考虑你是为何而来，也请考虑项链本身明亮的本质。",
+  "book.enigmaticlegacy.entry.the_necklace.page.3": "",
+
+  "book.enigmaticlegacy.entry.guardian_heart.name": "守卫者之心",
+  "book.enigmaticlegacy.entry.guardian_heart.heading.1": "心脏",
+  "book.enigmaticlegacy.entry.guardian_heart.page.1": "深海神殿，以及无数在它们内外巡逻的守卫者，是这个世界上未解之谜之一。<br2/>比起它们守护的那片充满水和黑暗的领域，眼前的守卫者们能带来更多的利益。这种遗物似乎是一颗活生生的心脏，你可以从一只远古守卫者身上收割而来，它似乎是古老而强大的守护者变种。",
+  "book.enigmaticlegacy.entry.guardian_heart.page.2": "它们甚至在你潜入海面之下并靠近它们的家之前便已经察觉到你，并且反复诅咒你，使你完全无法破坏方块，从而有效防止你为了进入神殿内部而大挖特挖。<br2/>这种心脏似乎是它们的感官和力量的源泉，没了它，它们也就无法对你施放诅咒了。它与“七咒之戒”的邪恶能",
+  "book.enigmaticlegacy.entry.guardian_heart.page.3": "量共鸣，这就是为什么你能够使它完整而鲜活，犹如它还活着般。<br2/>当你拥有了守卫者之心，普通的守卫者不仅会变为中立状态，还会优先攻击对你存在的威胁，比如怪物们。这种尊重仍然是个迷，也许是守卫者之心的力量比起远古守卫者自己的心脏，能与守卫者产生更大的联系，更大的影响守卫者的思想，你佩戴着的七咒之戒更是加强了这股联系。",
+  "book.enigmaticlegacy.entry.guardian_heart.page.4": "然而，这种假设提出了许多关于这些心脏和守卫者自身的起源的未解之谜。<br2/>心脏的另一个能力是：当你拿着他或者放在快捷栏的时候，看着离你较近的怪物，心脏将会诅咒这个怪物。<br2/>通常情况下，它似乎没有能力产生强大的诅咒，即使是远古守卫者自身也无法用它的力量做更多的事情，而仅仅是拖慢了你的进攻而已。但是七咒之戒会加强心脏的力量，除了轻微的减益，受",
+  "book.enigmaticlegacy.entry.guardian_heart.page.5": "影响的怪物思想将会被操纵，身体将不由自主的攻击其他怪物。<br2/>被操控的怪物周围的怪物也会受诅咒影响，强制忘记自己在做什么，并且转而攻击被操控的怪物。<br2/>要注意的是，当被诅咒的目标完成击杀后将会恢复到正常状态。当被诅咒的怪物死亡后，其余受此影响而强制攻击被控目标的怪物将会恢复到正常的怪物行为，他们很可能试图杀死你。",
+  "book.enigmaticlegacy.entry.guardian_heart.page.6": "如果你所注视的怪物在附近没有其他怪物，则心脏的主动技能将完全失效。<br2/>该技能的冷却时间相当长，所以不要指望它能帮助你你摆脱追逐你的僵尸猪灵队列，尽量保持远距离，当它们忙于内讧的时候，赶紧溜之大吉。",
+  "book.enigmaticlegacy.entry.guardian_heart.page.7": "",
+  "book.enigmaticlegacy.entry.guardian_heart.page.8": "",
+  "book.enigmaticlegacy.entry.guardian_heart.page.9": "",
+
+  "book.enigmaticlegacy.entry.spellstones.name": "术石",
+  "book.enigmaticlegacy.entry.spellstones.page.1": "你可能会发现，术石与的其他大多数遗物不同。<br2/>它们是强大的元素魔法的来源和容器，能够赋予佩戴者超越一般人类的力量。而如今，重新制造术石的方法已经遗失了——术石的起源可以追溯到它创生的瞬间，那时，狂乱的能量被释放出来，而先于能量而存在的、寒冷且黑暗的虚无容纳了这股能量。",
+  "book.enigmaticlegacy.entry.spellstones.page.2": "随即，反应，冲突，消磨，彼此之间不断争斗，最后仅剩下了绝对的混沌。于混沌之中，它们诞生了，它们的形式无比稳固，足够它们从亘古留存至今。而万世流转，直到某天，你来到了此处……<br2/>如今，我们已经无法通过自然生成的方式获得基石了。似乎所有的术石都被远古文明占有，而如今，这些文明早已尘归尘土归土，也只剩下一些残破废墟，而那些遗物则藏于其中。",
+  "book.enigmaticlegacy.entry.spellstones.page.3": "残垣断壁，遗物长眠于其中，它们已被遗失了太久太久。现在，它们正等待着勇敢的探索者找到它们，让它们的力量重现于世间。",
+
+  "book.enigmaticlegacy.entry.golem_heart.name": "魔像之心",
+  "book.enigmaticlegacy.entry.golem_heart.heading.1": "术石",
+  "book.enigmaticlegacy.entry.golem_heart.page.1": "这可能是最常见的术石之一，无论是不计其数的废弃矿井还是各式各样的地牢，在主世界里的几乎任何地方都能找到它。但低估它的力量的人无疑相当愚蠢。<br2/>这块术石与大地的力量相关，它不像其他术石那样，能够帮助持有者以奇特且精巧的方式解决问题，而是帮助它的佩戴者聚精会神，抵御那些外来的蛮力。",
+  "book.enigmaticlegacy.entry.golem_heart.page.2": "它使佩戴者的皮肤像钢铁一样坚韧，可以抵抗高压，切割和穿透，远胜于凡胎肉体。<br2/>当佩戴者没有装备其他盔甲时，魔像之心的作用便会充分发挥出来，佩戴者的皮肤会变得如同盔甲那般。",
+  "book.enigmaticlegacy.entry.golem_heart.page.3": "",
+
+  "book.enigmaticlegacy.entry.blazing_core.name": "烈焰之核",
+  "book.enigmaticlegacy.entry.blazing_core.heading.1": "术石",
+  "book.enigmaticlegacy.entry.blazing_core.page.1": "下界。熊熊燃烧的废土，延伸出暴烈熔流的炽热之海，失落碎裂之灵魂的幽泣回荡其间，任何想要占有和统御这片废土的尝试都化作四处的灰烬。 毫无意外，这一术石乃是火元素本体的具身化之物。<br2/>下界环境酷热难当，而烈焰之核可以为你提供生存于下界所需的一切：火焰和熔岩将对你完全无害，并在一定",
+  "book.enigmaticlegacy.entry.blazing_core.page.2": "程度上，火焰将保护你免受敌人的侵害……好吧，也许并不算是保护，但至少它可以帮助你即刻对敌人施展报复。",
+
+  "book.enigmaticlegacy.entry.ocean_stone.name": "海洋意志",
+  "book.enigmaticlegacy.entry.ocean_stone.heading.1": "术石",
+  "book.enigmaticlegacy.entry.ocean_stone.page.1": "如果想要探索深海，或者居住在无边无际的海洋里，海洋之愿会是最适合你的完美遗物。<br2/>在沉没的废墟中找到它之后，你可能会发现，自己在水中比在陆地上要强大得多：在水下呼吸就和空气里一样容易；游泳比在地表上跑更快；即使在最明亮的日子，在水下也要比在地上看得更清晰；那些深海中仍对",
+  "book.enigmaticlegacy.entry.ocean_stone.page.2": "你持有敌意的生物，会发现它们在面对你时无比孱弱，然后心生惧意。<br2/>假如，你发现自己无比需要液体，而周围并无池塘时……只需牺牲一点经验，就可以让天空为你哭泣。<br2/>好吧，若是能直接拥有一个供自己使用的湖泊，那这个",
+  "book.enigmaticlegacy.entry.ocean_stone.page.3": "功能就没什么用了。但是这一能力所代表的力量，就连神都会为之侧目。",
+
+  "book.enigmaticlegacy.entry.angel_blessing.name": "天使之祝",
+  "book.enigmaticlegacy.entry.angel_blessing.heading.1": "术石",
+  "book.enigmaticlegacy.entry.angel_blessing.page.1": "你可以在古老的神庙废墟中找到这种术石，这些神庙的建造的目的为何，你不甚清楚。但是，相较于神庙，弄清楚“天使之祝”的制作目的则要简单得多。<br2/>它可以为你提供与气元素相关的力量：操纵风，将那些射向你的箭矢吹飞；在摔落时避免双腿摔断；将你推动到凭借肌肉力量无法到达的地方。或者，如果你愿意，",
+  "book.enigmaticlegacy.entry.angel_blessing.page.2": "这些功能甚至可以同一时间全部施放出来。<br2/>它的主动功能在你跳跃时使用效果最好，因为其动量会叠加一起，使你实现真正的长跳或高跳。<br2/>你发现，当它与你紧密相触的时候，一阵轻松和平静之意便会沁入心间，但你并不",
+  "book.enigmaticlegacy.entry.angel_blessing.page.3": "知道这是由什么原因导致的。",
+
+  "book.enigmaticlegacy.entry.eye_of_nebula.name": "星云之眼",
+  "book.enigmaticlegacy.entry.eye_of_nebula.heading.1": "术石",
+  "book.enigmaticlegacy.entry.eye_of_nebula.page.1": "在那瑰诡神秘的末地浮陆中，你可以找到这种术石。这一术石充盈着末影之能量，这种能量与维度本身的特征有关。<br2/>佩戴时，你将拥有与“末影人”类似的能力，能够在瞬间传送到你的所看着的生物背后。有时候，它也会在你受到攻击时把你传送走，如此便可避开攻击。",
+  "book.enigmaticlegacy.entry.eye_of_nebula.page.2": "但是，后一个能力你是无法控制的，它并不是时刻都会对你有利，有时它还会害你。",
+
+  "book.enigmaticlegacy.entry.void_pearl.name": "虚空珍珠",
+  "book.enigmaticlegacy.entry.void_pearl.heading.1": "术石",
+  "book.enigmaticlegacy.entry.void_pearl.page.1": "末地并不只是末地，还有更多的东西蕴藏在其中。在这里，更为黑暗和神秘的事物与你照面：宏伟虚空之上，座座浮岛盘旋飘浮，数量无穷无尽。<br2/>这里似乎被……空无一物，给填满了，真的是这样。并且，不管是出于何种原因，哪怕是空气在那儿都不复存在了；而那些可能愚蠢到徘徊在这些岛屿边缘并掉下去的",
+  "book.enigmaticlegacy.entry.void_pearl.page.2": "生命，他们都湮灭了，在黑暗之虚无中，等待消亡的临近。<br2/>尽管如此，也许虚空并不是全无。这颗宝珠具有与之紧密相关的属性，这些属性与其他任何元素都不对应，就好像虚空本身就是一种元素。",
+  "book.enigmaticlegacy.entry.void_pearl.page.3": "可以肯定，这个术石起源于此，尽管你并不知道如何有东西能够进入到虚空的深处，并且活着回来。",
+
+  "book.enigmaticlegacy.entry.forgotten_ice.name": "忘却冰晶",
+  "book.enigmaticlegacy.entry.forgotten_ice.heading.1": "术石",
+  "book.enigmaticlegacy.entry.forgotten_ice.page.1": "提起术石，那些代表着火焰，虚空等等的名字就会占据人们的脑海，但在遥远的雪原之中，依然有一股力量等待你的发掘。<br2/>这枚术石唤起了冰冻的力量，凝滞的冰气减缓了身边那些快速移动的事物，同时冰霜行者和霜冻的能力也被包含在这枚术石之内。",
+  "book.enigmaticlegacy.entry.forgotten_ice.page.2": "但是霜冻的力量不止于此，这枚术石让你发现存在于冻结生物身上的种种破绽。但同海洋意志一般，你应该认识到火焰依旧致命。",
+
+  "book.enigmaticlegacy.entry.revival_leaf.name": "复苏之叶",
+  "book.enigmaticlegacy.entry.revival_leaf.heading.1": "术石",
+  "book.enigmaticlegacy.entry.revival_leaf.page.1": "同样能在古老的丛林神庙找到的，还有这枚汇聚了自然力量的奇特术石。<br2/>这枚术石能够提供自然元素的力量：增强你的生命力，能够缓慢的恢复你的生命，并能够让你免疫一些轻微的不良效果；合理调节身体机能，让药水效果能够持续更长的时间。此外，它也能从自然中取出致命的那一部分，让你的双手沾满毒素。",
+  "book.enigmaticlegacy.entry.revival_leaf.page.2": "这枚术石也能与作物之间产生共鸣，激活它们的生长潜力，让周围的作物更加卖力成长。<br2/>当然也要注意，除了火焰之外，锋利的箭矢也能轻易的穿刺你。",
+
+  "book.enigmaticlegacy.entry.lost_engine.name": "失落引擎",
+  "book.enigmaticlegacy.entry.lost_engine.heading.1": "术石",
+  "book.enigmaticlegacy.entry.lost_engine.page.1": "当你发现这枚术石时，它仍居于角落之中无言地驱动着。<br2/>这枚古老术石，有着来自旧时代的引擎能源，能够强化你的行动能力和抗性，使你能在蹲下蓄力之后提高近乎四倍，同时能够空中喷气在减少重力影响。虽然让你的脚步更加沉重，但也极大的提高了跳劈伤害。",
+  "book.enigmaticlegacy.entry.lost_engine.page.2": "引擎的律动似乎能够与周围的傀儡产生共鸣，你觉得这很不错，特别是能让潜影贝处于中立。<br2/>如同魔像之心，魔法依旧致命。",
+
+  "book.enigmaticlegacy.entry.illusion_lantern.name": "虚幻冥灯",
+  "book.enigmaticlegacy.entry.illusion_lantern.heading.1": "术石",
+  "book.enigmaticlegacy.entry.illusion_lantern.page.1": "在下界的某个角落，这盏灯闪烁着微弱的光芒，你能感受到无数的怨魂萦绕周围，驱使着你提起这盏冥灯。<br2/>明明有魂火燃烧，却不曾感受到其中的温度，甚至有些寒意在其中，散发着亡灵的气息。所以这枚术石，会让你融入亡灵的环境之中，同时也对亮度更加敏感。",
+  "book.enigmaticlegacy.entry.illusion_lantern.page.2": "虚虚实实的交叠同时也让你对穿透型伤害有更高的抗性，分出虚影附身分摊伤害。但这盏冥灯是否存在，或许这一切只是你的幻想？",
+
+  "book.enigmaticlegacy.entry.etherium_core.name": "以太核心",
+  "book.enigmaticlegacy.entry.etherium_core.page.1": "由于以太的存在过于稀缺，术石与其结合的情况似乎难以发现。但是有了自主合成的能力后，将两者合一便能得到这一专精于物理防御的术石。<br2/>这枚术石能够大大活化身周的以太能量，给予你更强的保护。但不仅于此，术石核心还赋予了护盾新的能力，它会记下你每次收到的伤害，折算、累加，并在下一",
+  "book.enigmaticlegacy.entry.etherium_core.page.2": "次攻击时，将所有力量灌注这一击之中，好好偿还回去。<br2/>此外，不同于其他的术石，纯净的以太力量似乎并没有什么弱点，请放心使用。",
+  "book.enigmaticlegacy.entry.etherium_core.page.3": "",
+
+  "book.enigmaticlegacy.entry.the_cube.name": "非欧立方",
+  "book.enigmaticlegacy.entry.the_cube.page.1": "许多拥有六块强大术石的人都在思考是否可能存在某种方式将它们的力量融合进一件具有前所未有力量的神器之中。许多人都尝试过，但都以失败告终……<br2/>直到现在，你找到了实现这一壮举的可行方法。<br2/>随着宇宙之力在你手掌显现，你能够强迫术石进入违背现实的状态。作为你探索",
+  "book.enigmaticlegacy.entry.the_cube.page.2": "和研究的巅峰之作，它象征着你凌驾于任何踏足三个维度的凡物之上。<br2/>恃其无尽之力，凌驾死亡之上……此物不灭，汝将永存。",
+  "book.enigmaticlegacy.entry.the_cube.page.3": "",
+
+  "book.enigmaticlegacy.entry.ascension_amulet.name": "飞升护符",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.1": "现在，你已知晓你所拥有的神秘护身符并不是独一无二的。实际上这样的物品还赐予了其他时空的半神。它似乎存在着一些变体，具有不同的颜色和力量。究竟是什么决定了你所拥有的护身符的颜色仍是未知，但它确实意味着什么，并以某种方式联系在一起。<br2/>利用寰宇之心的力量，你将使你的护身符转变为具有前",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.2": "所未有力量的高阶存在。你自豪地称其为升格护身符。它将赐予你所有颜色护身符的力量……<br2/>命运裁定汝之起始，汝将塑造命之终末。",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.3": "",
+
+  "book.enigmaticlegacy.entry.redemption_amulet.name": "明耀护符",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.1": "也许你的护身符将来会有更加优秀的选择，但置于当前这种境地下，利用神圣灵晶将其变化是最为合适的选择。<br2/>它舍弃了原本微弱的属性，改变了其中宝石绚丽的颜色，转而化作了金灿灿的光芒并提供了更为有力的幸运与减伤。与此同时，攻击前的蓄力准备不再只为了增加下一击的伤害，而是变成攻",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.2": "守兼备的架势准备，在增加伤害的同时，也蓄力着防御下一次受击。<br2/>若你能激发它的救赎本质，这枚护身符还会帮你抵御一切来源不明伤害。若无其存在，一切皆不可来犯。",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.3": "",
+
+  "book.enigmaticlegacy.entry.eldritch_amulet.name": "蔑视之约",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.1": "虽然升格护身符是完美且纯净的存在，但它仍可进一步增强——以牺牲其纯洁为代价。当然，像你这样的诅咒缠身者为何需要对此感到烦恼呢？<br2/>扭曲至极的血肉混合物——深渊之心——很乐意缠住你的护身符，将其腐化为不可名状的存在。<br2/>曾位于其核心、鲜艳而精美",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.2": "的宝石被光滑的、缟玛瑙般的眼睛取代。它凝视着你和世界，意图不明，令人不安。即使是疯子也拒绝触碰如此可憎之物，你却将其戴在脖颈。<br2/>因为疯人因其错误认知而癫",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.3": "狂，你现在却认识到其本质……<br2/>它比所有无尽深渊的眼睛都更加可怕。",
+
+
+
+  "book.enigmaticlegacy.category.brewing.name": "酿造",
+  "book.enigmaticlegacy.category.brewing.desc": "从远古时代以来，药水便已是人类巫师中的抢手货，而半神们却对药水之力不屑一顾：不断深入地研究药水构成、由原料带来的诸多麻烦事，在半神看来，区区药水之力不值得他们去做这些杂事。<br2/>但是，对于那些并不在意这些杂事的人而言，药水就是他们最为强大的工具：任其使用，效果也不赖。",
+
+  "book.enigmaticlegacy.entry.recall_potion.name": "召回药水",
+  "book.enigmaticlegacy.entry.recall_potion.heading.1": "药水酿造",
+  "book.enigmaticlegacy.entry.recall_potion.page.1": "游历未知的地域总是令人兴奋和惊喜。从这些地域返回家乡，通常会走曾经走过的路线，偶尔抄一下近路。<br2/>但是手头有该药水可以帮助您跳过无聊的回程，饮用它后会立即传送你回家。或者，至少在技术上叫家的地方。<br2/>如果你没有，那么您将传送到这个世界的旅程初始的地",
+  "book.enigmaticlegacy.entry.recall_potion.page.2": "方。尽管您不知道确切的位置在哪里，只知道它在那个地方附近。<br2/>无论您距离目的地多远，即使不在相同的维度上，药水都会生效。",
+  "book.enigmaticlegacy.entry.recall_potion.page.3": "",
+
+  "book.enigmaticlegacy.entry.wormhole_potion.name": "虫洞药水",
+  "book.enigmaticlegacy.entry.wormhole_potion.heading.1": "药水酿造",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.1": "与他人一同在世界中历练，也是一种重要的体验方式。但人们通常会抱有不同的目的，去向不同的去处，此时想在茫茫世界中定位到其他的伙伴，的确是一件难事。<br2/>但是在发酵蛛眼的异变下，原本用于回程的召回药水变成了能够传送到他人的虫洞药水。但是需要留意的是，虫洞药水只会记录下是谁将他们取下酿造台的，所以在",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.2": "与朋友分别之前，别忘了将手中的药水交付到位。",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.3": "",
+
+  "book.enigmaticlegacy.entry.twisted_potion.name": "扭曲恩惠药水",
+  "book.enigmaticlegacy.entry.twisted_potion.heading.1": "药水酿造",
+  "book.enigmaticlegacy.entry.twisted_potion.page.1": "扭曲之心的力量使召回药水的本质发生了变化，让它具有了全新的作用。<br2/>就像你称呼它为扭曲恩惠药水一样，它会把你传送到你上次死亡的地点，让你有机会重新收集遗留在此处的物品以及灵魂水晶。<br2/>然而，你需要小心谨慎，因为上述机会是有代价的——一旦传送完成，你会发现你的",
+  "book.enigmaticlegacy.entry.twisted_potion.page.2": "身体几乎重返接近死亡边缘的时刻。<br2/>不久之后，上次杀死你的生物又会再一次抓住你。",
+  "book.enigmaticlegacy.entry.twisted_potion.page.3": "",
+
+  "book.enigmaticlegacy.entry.bless_potion.name": "纯化药水",
+  "book.enigmaticlegacy.entry.bless_potion.heading.1": "药水酿造",
+  "book.enigmaticlegacy.entry.bless_potion.page.1": "将纯化之心融于蜂蜜之中，获得一份优质的良药，虽然依旧有诅咒在其中躁动。<br2/>该药水会尝试清除你带有的所有负面药水效果，并根据其强度转化出纯化抗性效果。",
+  "book.enigmaticlegacy.entry.bless_potion.page.2": "所以还请不要在没有负面效果时而随意饮用，不然，还是建议你去直接享受蜂蜜的风味吧……",
+
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.name": "悔孽之瓶",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.heading.1": "药水酿造",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.1": "将不详之力与灵液结合，你能感受到下界正在慢慢响应这份力量。<br2/>下界也存在着神秘的守护灵，在生物濒危之时让它们重获新生，并给予它们长久的守护，知道它们回归自己的生存正轨。但在诅咒力量的侵蚀下，守护灵不仅背弃了原有的工作，甚至转向了不应被守护的目标。",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.2": "如今这一切早已不知所踪，但请相信在饮用该药水之后，你会见识那些过去的闪烁，也因为那些金闪闪的未知身影而感到忏悔。",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.3": "",
+
+  "book.enigmaticlegacy.entry.haste_potion.name": "急迫药水",
+  "book.enigmaticlegacy.entry.haste_potion.heading.1": "酿造",
+  "book.enigmaticlegacy.entry.haste_potion.heading.2": "延长效果",
+  "book.enigmaticlegacy.entry.haste_potion.heading.3": "强化效果",
+  "book.enigmaticlegacy.entry.haste_potion.heading.4": "喷溅型版本",
+  "book.enigmaticlegacy.entry.haste_potion.heading.5": "滞留型版本",
+  "book.enigmaticlegacy.entry.haste_potion.page.1": "一种鲜为人知的药水。但他的实际效果是非常有用的，它对于长时间进行采矿的人最为有用，因为它能以更快的速度击碎岩石和泥土。除此之外，在战斗中它也非常有用，它可以让你的连击间隔更短。",
+  "book.enigmaticlegacy.entry.haste_potion.page.2": "酿造它不困难，只需将下界石英混合到粗制的药水中就可以了。",
+  "book.enigmaticlegacy.entry.haste_potion.page.3": "混合一些红石粉可以延长其效果，也可以……",
+  "book.enigmaticlegacy.entry.haste_potion.page.4": "……混合荧石粉增强其效果",
+  "book.enigmaticlegacy.entry.haste_potion.page.5": "或者酿造喷溅型形态……",
+  "book.enigmaticlegacy.entry.haste_potion.page.6": "……或滞留型类型，就像其他任何普通药水一样。",
+
+  "book.enigmaticlegacy.entry.molten_heart_potion.name": "熔火之心药水",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.1": "酿造",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.2": "延长效果",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.3": "喷溅型版本",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.4": "滞留型版本",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.1": "这是抗火药水的升级版。你会在试图投入不常用的成分以获得更强的效果时得到它。它不仅让你完全免疫火焰和熔岩伤害，还能立即熄灭你身上的火焰，大幅增强你在熔岩流中的视野。",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.2": "最终，你会在下界蒸腾的熔岩海中有更加愉快的体验。",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.3": "混合一些红石粉可以延长其效果，",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.4": "或者酿造喷溅型形态……",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.5": "……或滞留型类型，就像其他任何普通药水一样。",
+
+
+  "book.enigmaticlegacy.category.enchantments.name": "附魔",
+  "book.enigmaticlegacy.category.enchantments.desc": "附魔，以其自身而言，是一门伟大的艺术。各个流派的大师都在寻求不同方法进行附魔，而最终——无从得知哪种方式最有效，甚至，对于是否存在最有效的方式，这件事也悬而未决。<br2/>正如其他艺术一样，存在着构成所有附魔学派基础的基石，无论如何你都必须学习它们。",
+
+  "book.enigmaticlegacy.entry.slayer_enchantment.name": "杀手",
+  "book.enigmaticlegacy.entry.slayer_enchantment.heading.1": "附魔",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.1": "另一种可以为你的剑和斧头增加伤害的附魔，他与锋利、亡灵杀手和节肢杀手属于同类别附魔，因此与它们互斥。<br2/>它会为你的武器增加对所有怪物的伤害。每级魔咒增加 1.5 伤害，比起亡灵杀手 +2.5 的伤害要少。但是他依然是非常可靠的选择，因为它的效果句湖覆盖了全部的敌对怪物，而亡灵杀手和节肢杀",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.2": "手仅涵盖了其中的一部分。<br2/>此外，被带有这个魔咒的武器攻击的怪物会被短暂减速。",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.3": "",
+
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.name": "神射手",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.heading.1": "附魔",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.1": "可以附在弩上的附魔，极为有用。<br2/>可以增加弩箭的伤害，效果与弓的力量附魔基本相同。具体而言，神射手的每一等级都会使弩的伤害在基础上增加 <&l>40%%$(clear)",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.2": "神射手只会影响箭矢，例如，它不会增加烟火的伤害。<br2/>此外，它与多重射击和穿透附魔冲突。",
+
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.name": "无尽",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.heading.1": "附魔",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.1": "可以附在弩上的附魔，简单易用。<br2/>效果与弓的无限附魔基本相同。当附魔在弩上时，射击时不会消耗常规箭矢，这样你就不必担心要补充箭矢了。<br2/>",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.2": "只会在常规箭矢上起效，药水箭和烟火不受无尽附魔影响，他们仍会正常消耗。",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.3": "神射手只会影响箭矢，例如，它不会增加烟火的伤害。<br2/>此外，它与多重射击和穿透附魔冲突。",
+
+  "book.enigmaticlegacy.entry.wrath_enchantment.name": "愤怒",
+  "book.enigmaticlegacy.entry.wrath_enchantment.heading.1": "附魔",
+  "book.enigmaticlegacy.entry.wrath_enchantment.page.1": "一个三叉戟专属的附魔，类似于剑和斧的锋利附魔，增加三叉戟造成的伤害。对近战和远程攻击均有效。<br2/>但是，它比锋利附魔更强，每一级愤怒附魔会增加 1.25 的伤害。",
+  "book.enigmaticlegacy.entry.wrath_enchantment.page.2": "此附魔与穿刺以及激流属于同一类别，因此与它们互斥。",
+
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.name": "以太共鸣",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.heading.1": "附魔",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.1": "一种极为独特的附魔，只能附着于各式各样的以太造物之上。激发各种以太造物之中能量，发掘其蕴含其中的新能力。<br2/>使阔剑攻防一体、使重锤范围打击、使盔甲更为坚硬……各种独特的效果还请在尝试之中慢慢了解。",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.2": "该附魔不与任何其他附魔相互干扰，是十分独特的存在，只不过在获取方面，存在一定的难度。",
+
+  "book.enigmaticlegacy.entry.nemesis_curse.name": "复仇诅咒",
+  "book.enigmaticlegacy.entry.nemesis_curse.heading.1": "复仇",
+  "book.enigmaticlegacy.entry.nemesis_curse.page.1": "一种鲜为人知的诅咒型附魔，相比其他诅咒更奇异和难明。<br2/>它仅能附着在近战武器上，像剑或斧。如果你使用带有复仇诅咒的武器进行攻击，自身将受到造成的伤害的 25% 伤害。<br2/>",
+  "book.enigmaticlegacy.entry.nemesis_curse.page.2": "但是，无论你造成多大攻击，此诅咒都永远不会杀死你。<br2/>它会保留你小量生命值，使你变得不堪一击。",
+
+  "book.enigmaticlegacy.entry.sorrow_curse.name": "悲恸诅咒",
+  "book.enigmaticlegacy.entry.sorrow_curse.heading.1": "诅咒附魔",
+  "book.enigmaticlegacy.entry.sorrow_curse.page.1": "此诅咒附魔仅适用于盔甲。你受到敌人攻击后，会承受严重的后果。你受到的每一击都会使你获得负面效果——伤害越高，负面效果越强。<br2/>幸运的是，每件拥有此诅咒附魔的盔甲在你受到攻击时仅有十分之一的几率触发上述效果。",
+  "book.enigmaticlegacy.entry.sorrow_curse.page.2": "同往常一样，你能偶尔在远古宝藏中找到带有此诅咒附魔的物品。它可用于增强千咒卷轴的效果，但你需要权衡这是否值得。此诅咒附魔也可通过装备附魔师的珍珠后在附魔台附魔时得到。",
+
+  "book.enigmaticlegacy.entry.eternal_binding_curse.name": "灵魂绑定诅咒",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.heading.1": "诅咒附魔",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.1": "这个诅咒附魔的名称与“绑定诅咒”如此相似并非偶然——因为它与后者作用几乎完全相同，防止你移除已装备的盔甲和配饰。然而，不同之处在于带有此诅咒附魔的物品在你死亡后也不会与你分离。<br2/>对于盔甲而言，这并不严重，因为它迟早会因为耐久耗尽而损坏；然而对于大多数配饰而言，这个诅咒附魔",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.2": "会使你永远无法脱下配饰，直到你永久死亡或到达时间的尽头。<br2/>不像其绝大多数其他附魔，获得此诅咒附魔的唯一方法似乎是装备附魔师的珍珠后在附魔台附魔时得到。",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.3": "",
+
+  "book.enigmaticlegacy.entry.redemption_curse.name": "救赎诅咒",
+  "book.enigmaticlegacy.entry.redemption_curse.heading.1": "诅咒附魔",
+  "book.enigmaticlegacy.entry.redemption_curse.page.1": "这些依附在盔甲的诅咒，是来自救赎命途的磨练之一。<br2/>这个诅咒会放大你收到的伤害，削弱护甲提供的防御能力。但是在你完成救赎仪式之后，这些诅咒就会转变成来自救赎的祝福，为你提供伤害减免。",
+  "book.enigmaticlegacy.entry.redemption_curse.page.2": "而因其独特的诅咒方式，救赎诅咒与其他诅咒并不相容，所以在一定程度上，它能够保护你的护甲免受其他诅咒侵害。",
+
+
+  "book.enigmaticlegacy.category.misc.name": "杂项",
+  "book.enigmaticlegacy.category.misc.desc": "有些知识分类起来极为困难。有时候，这些知识其实并不值得你花大力气去对付，丢一边得了。<br2/>然而，随意散漫地在桌面上放置些许纸张与卷轴堆，不循结构，亦无秩序，却仍有一种奇异的浪漫蕴藏在其中。这暗示了这样的一件事：在那以纯然混沌作为表象之处，往往能够孕育出伟大之事物。",
+
+  "book.enigmaticlegacy.entry.animal_guidebook.name": "兽友指南",
+  "book.enigmaticlegacy.entry.animal_guidebook.page.1": "如果您想与主世界里可爱的动物们交朋友，这份全面的指南肯定会为您提供帮助。它能帮助你在战斗时避免伤害到你的动物朋友，以及许多获得忠诚和尊重的方法。<br2/>你很难牢记其中数百页这个主题的理论和研究，因此最好随身携带，以便您需要快速查找一些知识。",
+  "book.enigmaticlegacy.entry.animal_guidebook.page.2": "",
+
+  "book.enigmaticlegacy.entry.hunter_guidebook.name": "野猎指南",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.1": "另一本综合指南，将帮助您学习如何与驯服的野兽并肩作战。您可能已经意识到，尽管它们在战斗中表现得忠诚和勇猛，但动物的感知力却比您低得多，并且无法开发复杂的战术并有效地躲开粗暴的攻击。<br2/>此书概述了许多独特的作战方法，教会你训练他们，使你承受他们所受到的攻击，从而避免他们因承受了无法",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.2": "承受的攻击而战死。<br2/>希望您的防御手段更加细致有效，例如在战斗中使用药水的更快地治愈自己。",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.3": "",
+
+  "book.enigmaticlegacy.entry.ode_to_living.name": "生灵颂词",
+  "book.enigmaticlegacy.entry.ode_to_living.page.1": "之前的指南似乎无法让所有的动物朋友去认可你，这本颂词能够安抚一些动物朋友的情绪。它也继承了前一版指南的功能。<br2/>颂词的内容对你来说还是过于晦涩，因此只能随身携带，以便随时需要。",
+  "book.enigmaticlegacy.entry.ode_to_living.page.2": "",
+
+  "book.enigmaticlegacy.entry.enchantment_transposer.name": "求知之书",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.1": "这本书本身并没有什么神秘的知识和力量，但其最大的愿望就是获得一些知识。<br2/>如果你将它与任何附魔物品紧密接触，它将立即吸收这些附魔，就像任何普通附魔书一样存储它们。<br2/>原附魔的物品会保持完好无损，在整个过程中不会被损坏，除了附魔被求知之书吸收了之外，所有物品都保持",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.2": "不变。<br2/>你可以正常使用获得的求知之书。满足了它的饥饿感后，它沉寂了下来，外显属性与通常的附魔书并无二致。",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.3": "",
+
+  "book.enigmaticlegacy.entry.mending_mixture.name": "修补混合物",
+  "book.enigmaticlegacy.entry.mending_mixture.page.1": "修理装备通常是一项繁琐无趣的任务，尤其是在旅途中，并且你手头还缺少所需的材料和工具。<br2/>这种混合物需要相当昂贵的魔法原料才能制成，这当然是值得的。小心地将其倒在工具、盔甲或武器上，即使是最糟糕的损坏，也可以立即修复，将其恢复成完美的状态。",
+  "book.enigmaticlegacy.entry.mending_mixture.page.2": "但不要尝试喝它，你不会喜欢其后果。",
+
+  "book.enigmaticlegacy.entry.infinimeal.name": "狂野生长精华",
+  "book.enigmaticlegacy.entry.infinimeal.page.1": "另一种利用大地之心力量的方法，这种神秘的物质体现了大自然自身的力量，它非常渴望将其根基散布在整个大陆上，无论如何成长和繁衍。<br2/>狂野生长精华可以使大多数植物生命显着加速生长，类似于使用骨粉时产生的效果。<br2/>但是，与骨粉不同，您只需",
+  "book.enigmaticlegacy.entry.infinimeal.page.2": "要一个即可起到这种效果。它似乎能够从周围的自然环境吸收力量，在使用后能够不断补充自身的能量，虽然不会超过最初制作出来时的能量。<br2/>它也可用于某些普通肥料不",
+  "book.enigmaticlegacy.entry.infinimeal.page.3": "起作用的植物，尤其是是甘蔗、仙人掌、藤蔓和下界疣。",
+
+  "book.enigmaticlegacy.entry.extradimensional_eye.name": "超维之眼",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.1": "你经常会遇到不介意带回家的生物，以便更好的对其进行的研究，或者将它们作为宠物或牲畜饲养。<br2/>但即使是最温顺的动物，在进行远距离运送时也是极为困难——即使他们乐意跟随你。它们走的很慢，几乎不会绕开障碍，而且一不留神，它们很可能会迷路。<br2/>但假如你使用这颗眼睛的力",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.2": "量，处理这些生物将变得非常简单。首先你需要绑定目的地，然后走到任何生物旁并利用眼睛的力量使它消失在空气中，生物将出现在目的地。<br2/>可惜眼睛使用后会消失，不",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.3": "会跟着生物传送到目的地。你无法确定它到底会去哪里，因为一旦它消失了，就根本没有任何痕迹存在于物理现实中。",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.4": "",
+
+  "book.enigmaticlegacy.entry.exterminato.name": "烬灭薯",
+  "book.enigmaticlegacy.entry.exterminato.page.1": "厚实的淀粉质感配上炽热的下界粉末，无可挑剔的质朴下界食物得以完成。<br2/>一种类似辛辣的口味交织在马铃薯的香气之中，尽管添加了许多神秘的佐料，但足足的果腹效果依旧没变。",
+  "book.enigmaticlegacy.entry.exterminato.page.2": "在填饱肚子之余，这个食物还可以为你提供烈焰巨力效果，在接战之前做好充分准备，让你的目标感受同样炽热的进攻吧。",
+
+  "book.enigmaticlegacy.entry.ichoroot.name": "灵液根质",
+  "book.enigmaticlegacy.entry.ichoroot.page.1": "当人们在为了胡萝卜和马铃薯争吵之时，在一旁被冷落的甜菜根就显得格外可怜。现在有了灵液的辅佐，让甜菜根焕然一新吧！<br2/>只需要微量的灵液，就能让甜菜根的营养翻倍且易于消化，并且能在其中展现出神性和净化之力。",
+  "book.enigmaticlegacy.entry.ichoroot.page.2": "灵液能够净化你身上的负面效果和短暂的生命吸收。在摄入一定的量后，神性的庇护才会展现，为你抵御一定的伤害。",
+
+  "book.enigmaticlegacy.entry.spellstone_table.name": "术石台",
+  "book.enigmaticlegacy.entry.spellstone_table.page.1": "关于术石的发掘，运气始终是一个大问题，失望很容易浮现在每个执意寻找术石的人的脸上。而如果要制作术石，远古的技术早已失传，根本无法制作。带着这些困惑，你在地下突然发现了隐藏的洞穴之间的小屋。<br2/>术石台，它能够帮你把已成形的术石粉碎，分解为核心和残骸。它也能够将未成形的术石核心，通过一些相关",
+  "book.enigmaticlegacy.entry.spellstone_table.page.2": "的材料，将其变为你想要的术石。<br2/>术石的能力来源，究竟是核心之中的那一部分，是如何作用的，都无法探知。无论如何，在没有核心的情况下凭空制造术石，都是一件目",
+  "book.enigmaticlegacy.entry.spellstone_table.page.3": "前还无法完成的事。<br2/>有关术石的这一切还是过于神秘了，还需要不断地研究与探索。",
+
+  "book.enigmaticlegacy.entry.astral_glass.name": "星辰玻璃",
+  "book.enigmaticlegacy.entry.astral_glass.page.1": "将不稳定的星尘烧制成较为稳定的玻璃，但似乎成品依然保有了部分变化的性质。<br2/>较为坚硬的质地使其在采集时不会轻易破碎。鉴于其不稳定的性质，星辰玻璃会在扰动之后改变内部的结构，从而导致外显颜色的改变，是可以善加利用的特性。<br2/>此外若使用星尘进一步催化它的性质，可以让它的颜色",
+  "book.enigmaticlegacy.entry.astral_glass.page.2": "不断地变化。当然新性质就显得更不稳定了，这使得其在采集后就会变为原本的状态。",
+
+  "book.enigmaticlegacy.entry.ethereal_lantern.name": "飘渺灯笼",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.1": "闪闪发光的以太，用以灯笼也是一个不错的选择。<br2/>当以太被塑成灯形，光便不再只是驱散黑暗的工具——它成了某种更安静的事物的脉搏。这盏灯笼散发着规律而轻柔的以太波动。站在它身旁的人会感到一层薄而坚韧的屏障悄然覆上皮肤，那是以太对携带以太装备者的低语与回应：它不阻挡你，它只在你与伤害之间，铺开一",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.2": "片短暂的、流动的间隙。<br2/>且不论它的实战价值究竟几何。作为一盏别样的蓝色灯笼，它已经足够合格了——毕竟，不是每一盏灯都懂得在照亮你的同时，替你挡下些什么。",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.3": "",
+
+  "book.enigmaticlegacy.entry.dimensional_anchor.name": "维度锚",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.1": "即便末地如此贫瘠荒凉，仍有人想定居于此。原因有二：寻求某物，或躲避某物。直到最近，定居末地仍有不便之处。但维度锚解决了在末地绑定重生点的难题。<br2/>维度锚的工作方式与重生锚并无不同，不过需要末影珍珠代替廉价的荧石进行充能。",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.2": "高昂的维护成本也有补偿——维度锚能在重生锚无法工作的地点生效，并且有一定几率在重生时不消耗充能。召回药水也能回到维度锚设置的重生点，发射器也能用于充能维度锚。",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.3": "只有一件事仍值得考虑。即便对于高等存在而言，在维度之间穿梭仍是危险的，对于那些脱离肉体的存在更甚。你不禁去想，何等可怖的地方等待着那些被它们的信标光束误导的人们，迷失之地将会赐予他们怎样可怕的命运。",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.4": "",
+
+  "book.enigmaticlegacy.entry.cosmic_cake.name": "永恒蛋糕",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.1": "终将迎来终末——这一致命缺点决定了尘世间的蛋糕无法臻于极致，就如凡人的性命那般。但最终，你想出了一个妙招来改正这一恼人的缺陷，让你能永远纵享其奶油的丝滑。<br2/>这个蛋糕被赋予了原初之力，融合了外星美味与元素能量。它无视时间流逝，逆转了熵，会随逐渐恢复自身。",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.2": "无论你多么屈服于暴食之罪，它总会从你的无尽贪食之中恢复。面对如此美味，谁能拒绝以权力、影响、财富甚至生命本身来换取沉浸在无休止摄食行为之中的机会？",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.3": "万物终将归于尘土……唯有此物恒久长青。",
+
+  "book.enigmaticlegacy.entry.starlight_pearl.name": "星辰宝珠",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.1": "看到那么多用于升级的锻造模板，看着手中已经成型的以太造物和星光材料，你陷入了沉思……<br2/>虽然原理不同，但效果都是一样的，这个珍珠可以将一部分以太工具升级为相应的星光版本，大多数时候都是增强其原本就有的效果，在个别物品上还会触发新的能力。",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.2": "对于能够强化的以太物件，其间似乎没有太多的共同点，所以还请多多尝试，别遗漏可能的存在。",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.3": "",
+
+  "book.enigmaticlegacy.entry.twisted_mirror.name": "扭曲魔镜",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.1": "此镜乃“扭曲之心”的广泛应用之一。你可以用它看着曾经后悔带上“七咒之戒”的你。<br2/>它的功能与“召回药水”相同，但它不是将魔力混入到药水中，而是集中了诅咒的力量来实现传送。<br2/>结果证明它出奇的有效，因为使用此镜子比喝一瓶药水所花费的时间要少得多，并且在此过程中镜子不会被消",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.2": "耗掉。<br2/>使用传送之后会有相当久的冷却时间，冷却完毕后才能再次使用镜子，但是在一般情况下可以无视。",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.3": "",
+
+  "book.enigmaticlegacy.entry.sanguinary_handbook.name": "血腥狩猎",
+  "book.enigmaticlegacy.entry.sanguinary_handbook.page.1": "在一定的时期之后，你一定会有所感觉，身边的那些追随者们的实力已经与你相差过大，同时野猎指南提供的保护也不值一提了。于是，你又想到了有关扭曲之心的一个新用途<br2/>这本手册让你的追随者们掌握了新的能力，并且也获得来自你身上的部分暴力增幅。",
+  "book.enigmaticlegacy.entry.sanguinary_handbook.page.2": "让他们聆听手册中的箴言，无私地奉献生命吧！",
+
+  "book.enigmaticlegacy.entry.cursed_stone.name": "破坏七咒之戒",
+  "book.enigmaticlegacy.entry.cursed_stone.page.1": "当你选择戴上“七咒之戒”时，你考虑过摆脱它的可能性，即使不是真的要这么做，但至少要知道它的可能性。尽管其锻造材料并非坚不可摧，但戒指的物理化身只是自然力量的一小部分。腐败的触手深入到你的灵魂深处，将不朽的你与戒指交织在一起，因此而产生了这些诅咒与祝福。<br2/>此乃你们之间的联系如此稳",
+  "book.enigmaticlegacy.entry.cursed_stone.page.2": "固的原因，甚至是死亡中也不会解除。<br2/>你可以在一定程度上从戒指内部吸取力量，戒指也可以从你内部吸取力量以增强其物理形态，牢牢固定在手指上。",
+  "book.enigmaticlegacy.entry.cursed_stone.page.3": "似乎能影响这些联系的只有极高的热量，但那样无法在保证自身安全的情况下将其断开。<br2/>但如果你击败了凋灵并收获了其掉落的邪恶精髓，你将有能力克服这种障碍。邪恶之石象征着你与七咒之戒之间的联系，以某种形式贴近石头，易碎的物理效果将会表现出来。从而允许你利用戒指的漏洞，用某种特殊的仪式使其自我毁灭。<br2/>要使用这块石头，需要前往",
+  "book.enigmaticlegacy.entry.cursed_stone.page.4": "炽热和失落的灵魂，被称为下界的维度。尽你所能的漫步在支离破碎的景观，攀登悬崖峭壁，在边缘俯视，直到发现脚下有熔岩海。深呼吸一口，然后一跃迈进下面炽热的熔岩海中间，让你的身体沉没在熔岩海里被烧死。<br2/>如果一切正确执行，戒指应被融化并永久摧毁。<br2/>但从绑定中解放的代价并不便宜，因为你通过邪恶之石暴露了与你的灵魂以之纠缠",
+  "book.enigmaticlegacy.entry.cursed_stone.page.5": "的部分。为了使仪式成功，必须先销毁这一部分，否则仪式根本不可能成功。至少有了这种牺牲，你再也不会看到七咒之戒了，除非你的世界中还有其他七咒之戒，这几乎不可能。",
+  "book.enigmaticlegacy.entry.cursed_stone.page.6": "",
+  "book.enigmaticlegacy.entry.cursed_stone.page.7": "",
+
+  "book.enigmaticlegacy.entry.soul_compass.name": "被诅咒者的寻路指针",
+  "book.enigmaticlegacy.entry.soul_compass.page.1": "在足够次的死亡之后，丢失部分灵魂的可怕新奇感已经消失，只剩下努力寻找死亡地点以重新收集它们的折磨经历。死亡地点通常位于世界最难导航的位置。这似乎招致了极大的挫折，以至于它被称为戒指持有者的另一个诅咒。<br2/>拥有此物，你再也不需要仅仅依靠你逐渐消散的记忆来寻找你的灵魂水晶了。无论",
+  "book.enigmaticlegacy.entry.soul_compass.page.2": "灵魂水晶在何处，只要你处于正确的维度，它就会指向距离你最近的灵魂水晶。<br2/>但你需要注意，它无法在灵魂沙峡谷工作，其指针会在你处于灵魂沙峡谷时以惊人的速度不受控制的旋转。究",
+  "book.enigmaticlegacy.entry.soul_compass.page.3": "竟有多少被遗忘的灵魂在那该死的地方游荡，才能产生了如此强烈的干扰？也许，你最好不要牵扯进这一谜题的解决中。",
+
+  "book.enigmaticlegacy.entry.curse_transposer.name": "噬咒之书",
+  "book.enigmaticlegacy.entry.curse_transposer.page.1": "背负七咒，你将能够从探索中发现的古代装备的诅咒附魔中汲取力量，甚至可以在附魔师的珍珠下自己制作这样的诅咒装备。<br2/>但有时处理附魔还是很麻烦，因为即使你能在物品之间转移附魔，目前你还是无法分离常规附魔和诅咒附魔。<br2/>然而，有了这个小发明，你",
+  "book.enigmaticlegacy.entry.curse_transposer.page.2": "处理诅咒附魔的能力显著提高了。它提供了一种仅仅转移诅咒附魔的方法。虽然这个方法并不便宜，但聊胜于无。",
+  "book.enigmaticlegacy.entry.curse_transposer.page.3": "",
+
+  "book.enigmaticlegacy.entry.totem_of_malice.name": "恶意图腾",
+  "book.enigmaticlegacy.entry.totem_of_malice.page.1": "我们也许无法得知灾厄村民如何制得了不死图腾，但每一个图腾背后必定存在生灵的牺牲。<br2/>但现在，利用邪恶精髓来释放这些封印灵魂的恶意，调动它们对于灾厄村民的怒火，来完成他们最后复仇的愿望。",
+  "book.enigmaticlegacy.entry.totem_of_malice.page.2": "待复仇的夙愿已尽，他们也不会忘却他们的本职工作。他们依然愿意在最危险的时刻守护你，并将自我释放，冲击周围的敌人。并且得益于坚固的容器，图腾也变得不容易碎裂了。",
+
+  "book.enigmaticlegacy.entry.bless_amplifier.name": "神化之书",
+  "book.enigmaticlegacy.entry.bless_amplifier.page.1": "经过灵液的洗礼，求知之书的愿望从获得转化成了给予，将进一步提升物品中的魔法力量。<br2/>如果你将它与任何附魔物品紧密接触，它就会牺牲掉自己，加倍存在于物品之中的魔力。<br2/>但如果仅仅是如此，那就太愧对于这其中的神化之力。",
+  "book.enigmaticlegacy.entry.bless_amplifier.page.2": "打破魔咒的限制，将物品中的魔力更升一等，才是它的真正用途。<br2/>顺带一提，并不是一切的魔咒都能够被突破，也有些魔咒在突破后无法承受力量而失效。",
+
+  "book.enigmaticlegacy.entry.sacred_chalice.name": "伪圣晶杯",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.1": "简约的制造背后，是一个看上去并不简单的物件。虽说制造时使用的是灵液，但现在不管怎么说，它明摆着在向你讨要着鲜活的生命力。<br2/>可以明确的是，晶杯的意图总是好的。你可以选择在闲暇之时，向它献出鲜血，使其在必要之时成为你的救命稻草，也可以在交战之时，在众多敌人之间使用，让他",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.2": "们也贡献出自己的鲜红活力。<br2/>但请记住一点，晶杯有点贪心，但不辜负。更多的献祭所带来的，是更持久更有力的能量。",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.3": "",
+
+  "book.enigmaticlegacy.entry.totem_of_sprite.name": "晶灵图腾",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.1": "在见识过下界那些奇妙的小精灵之后，如何获取一个隶属于自己的晶灵，自然也成为了一个必要的考量。<br2/>死而复生的桥段多少也习以为常，但不敢以自己强大的灵魂作为赌注，所以不死图腾依旧必需。以它们掉落的灵晶作为媒介，便可以在触发图腾之时，将他们召唤出来。",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.2": "晶灵们拥有不俗的恢复力和破甲效果，作为辅助战斗的存在是极其优秀的。但也不要忘记其纯净的本质，或许在某些情形下，它们会有极大的用处……",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.3": "",
+
+  "book.enigmaticlegacy.entry.bless_stone.name": "重生的选择",
+  "book.enigmaticlegacy.entry.bless_stone.heading": "真正的救赎",
+  "book.enigmaticlegacy.entry.bless_stone.page.1": "当你正在犹豫是否要牺牲自己的一部分去摆脱七咒之戒时，现在，在你面前有了一个崭新的选择。<br2/>目前在你眼前的最大问题，就是你与诅咒像纠缠的那一部分，以目前的材料和手段，似乎无从下手。但是将思路转换，既然无法打破联系，那就让联系以一种新的方式呈现。",
+  "book.enigmaticlegacy.entry.bless_stone.page.2": "将些许的纯化之力慢慢渗入七咒之戒中，调动其中的祝福之力去尝试调谐，甚至改变各项诅咒之力，不过这一切操作的进行，依旧需要在联系最脆弱的时候，即你需要直面死亡。",
+  "book.enigmaticlegacy.entry.bless_stone.page.3": "在最后的一次灵魂破碎之后，七咒之戒就会从你的眼前彻底消失，变为了手上的一抹金色。<br2/>以往的诅咒彻底消失了，原先的祝福则得到了部分的保留。虽说昔日陪伴着你的大部分物件都已无法使用，但依旧有一些东西，见证了你充满苦难的过去，那不断接",
+  "book.enigmaticlegacy.entry.bless_stone.page.4": "近于死亡的过去。它们依旧认可着你的资格，愿意为你破除诅咒的束缚，依旧陪伴着你。<br2/>愿你在远离诅咒的日子里，尽情的享受生活。但你也无法真正了解这枚戒指，请不要轻易做下选择。"
+}

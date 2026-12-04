@@ -56,9 +56,10 @@ public class DislocationRing extends MagnetRing {
                 if (pulled > 512) break;
                 if (EnigmaticHandler.canNotPickStack(player, item.getItem())) continue;
                 item.setNoPickUpDelay();
-                item.playerTouch(player);
+                item.setPos(x, y, z);
                 pulled++;
             }
+
     }
 
     public boolean canEquip(SlotContext context, ItemStack stack) {

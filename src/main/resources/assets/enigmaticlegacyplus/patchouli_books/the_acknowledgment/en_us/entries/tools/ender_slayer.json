@@ -1,0 +1,36 @@
+{
+  "name": "book.enigmaticlegacy.entry.ender_slayer.name",
+  "icon": "enigmaticlegacyplus:ender_slayer",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/ender_slayer",
+  "priority": false,
+  "sortnum": 2110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ender_slayer.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ender_slayer",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ender_slayer.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ender_slayer.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ender_slayer.page.4"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ender_slayer.page.5"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.golem_heart.name",
+  "icon": "enigmaticlegacyplus:golem_heart",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/golem_heart",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.golem_heart.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:golem_heart",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.golem_heart.heading.1",
+      "text": "book.enigmaticlegacy.entry.golem_heart.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.golem_heart.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

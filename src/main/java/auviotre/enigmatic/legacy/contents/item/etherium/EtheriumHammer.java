@@ -73,6 +73,10 @@ public class EtheriumHammer extends DiggerItem {
         return super.use(level, player, hand);
     }
 
+    public boolean canDisableShield(ItemStack stack, ItemStack shield, LivingEntity entity, LivingEntity attacker) {
+        return true;
+    }
+
     public boolean canPerformAction(ItemStack stack, ItemAbility ability) {
         return ItemAbilities.DEFAULT_PICKAXE_ACTIONS.contains(ability) || ability == ItemAbilities.AXE_DIG
                 || ability == ItemAbilities.SHOVEL_DIG || ability == ItemAbilities.HOE_DIG || ability == ItemAbilities.SWORD_DIG;

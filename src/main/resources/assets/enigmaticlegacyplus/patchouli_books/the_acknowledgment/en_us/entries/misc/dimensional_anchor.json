@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.dimensional_anchor.name",
+  "icon": "enigmaticlegacyplus:dimensional_anchor",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/decorations/dimensional_anchor",
+  "priority": false,
+  "sortnum": 8100,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dimensional_anchor.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:dimensional_anchor",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.dimensional_anchor.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dimensional_anchor.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dimensional_anchor.page.4"
+    }
+  ]
+}

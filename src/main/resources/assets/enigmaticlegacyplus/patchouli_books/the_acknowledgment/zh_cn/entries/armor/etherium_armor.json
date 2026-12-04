@@ -1,0 +1,41 @@
+{
+  "name": "book.enigmaticlegacy.entry.etherium_armor.name",
+  "icon": "enigmaticlegacyplus:etherium_helmet",
+  "category": "enigmaticlegacyplus:armor",
+  "advancement": "enigmaticlegacyplus:main/etherium_ingot",
+  "priority": false,
+  "sortnum": 3000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_armor.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:armor_showcase",
+      "heading": "book.enigmaticlegacy.entry.etherium_armor.heading.1",
+      "input1": "enigmaticlegacyplus:etherium_helmet",
+      "input2": "enigmaticlegacyplus:etherium_chestplate",
+      "input3": "enigmaticlegacyplus:etherium_leggings",
+      "input4": "enigmaticlegacyplus:etherium_boots",
+      "text": "book.enigmaticlegacy.entry.etherium_armor.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_armor.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_armor.page.4"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:etherium_helmet",
+      "recipe2": "enigmaticlegacyplus:etherium_chestplate"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:etherium_leggings",
+      "recipe2": "enigmaticlegacyplus:etherium_boots"
+    }
+  ]
+}

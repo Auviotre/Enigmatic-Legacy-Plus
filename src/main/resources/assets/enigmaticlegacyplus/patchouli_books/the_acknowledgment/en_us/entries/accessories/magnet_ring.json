@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.magnet_ring.name",
+  "icon": "enigmaticlegacyplus:magnet_ring",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/magnet_ring",
+  "priority": false,
+  "sortnum": 4040,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.magnet_ring.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:magnet_ring",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.magnet_ring.page.2"
+    }
+  ]
+}

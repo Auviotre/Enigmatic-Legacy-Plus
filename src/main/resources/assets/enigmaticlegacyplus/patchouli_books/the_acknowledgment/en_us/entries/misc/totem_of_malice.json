@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.totem_of_malice.name",
+  "icon": "enigmaticlegacyplus:totem_of_malice",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/combat/totem_of_malice",
+  "priority": false,
+  "sortnum": 8250,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.totem_of_malice.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:totem_of_malice",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.totem_of_malice.page.2"
+    }
+  ]
+}

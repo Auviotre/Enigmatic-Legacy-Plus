@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.monster_charm.name",
+  "icon": "enigmaticlegacyplus:monster_charm",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/monster_charm",
+  "priority": false,
+  "sortnum": 4210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.monster_charm.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:monster_charm",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.monster_charm.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.monster_charm.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.monster_charm.page.4"
+    }
+  ]
+}

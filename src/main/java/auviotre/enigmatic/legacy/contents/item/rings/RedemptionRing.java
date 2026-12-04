@@ -5,6 +5,7 @@ import auviotre.enigmatic.legacy.api.SubscribeConfig;
 import auviotre.enigmatic.legacy.api.item.IItemHelper;
 import auviotre.enigmatic.legacy.contents.attachement.EnigmaticData;
 import auviotre.enigmatic.legacy.contents.item.generic.BaseCurioItem;
+import auviotre.enigmatic.legacy.contents.item.legacy.TheNecklace;
 import auviotre.enigmatic.legacy.handlers.EnigmaticHandler;
 import auviotre.enigmatic.legacy.handlers.TooltipHandler;
 import auviotre.enigmatic.legacy.registries.EnigmaticAttachments;
@@ -13,6 +14,7 @@ import auviotre.enigmatic.legacy.registries.EnigmaticItems;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
@@ -74,24 +76,25 @@ public class RedemptionRing extends BaseCurioItem {
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> list, TooltipFlag flag) {
         TooltipHandler.line(list);
         if (Screen.hasShiftDown()) {
-            int level = Helper.getLevel(stack);
+            LocalPlayer player = Minecraft.getInstance().player;
+            int level = Helper.getLevel(player, stack);
             RandomSource random = RandomSource.create();
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRing1");
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRing2");
             if (level > 0)
-                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless1", ChatFormatting.GOLD, Helper.getDamageResistance(stack) + "%");
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless1", ChatFormatting.GOLD, Helper.getDamageResistance(player, stack) + "%");
             else
                 TooltipHandler.obscure(list, "tooltip.enigmaticlegacy.redemptionRingBless1", random, ChatFormatting.GOLD, "100%");
             if (level > 1) {
-                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless2", ChatFormatting.GOLD, Helper.getDamageBoost(stack) + "%");
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless2", ChatFormatting.GOLD, Helper.getDamageBoost(player, stack) + "%");
                 TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless3");
             } else {
                 TooltipHandler.obscure(list, "tooltip.enigmaticlegacy.redemptionRingBless2", random, ChatFormatting.GOLD, "0%");
                 TooltipHandler.obscure(list, "tooltip.enigmaticlegacy.redemptionRingBless3", random);
             }
             if (level > 2) {
-                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless4", ChatFormatting.GOLD, Helper.getBonus(stack, lootingBonus.get()));
-                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless5", ChatFormatting.GOLD, Helper.getBonus(stack, fortuneBonus.get()));
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless4", ChatFormatting.GOLD, Helper.getBonus(player, stack, lootingBonus.get()));
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.redemptionRingBless5", ChatFormatting.GOLD, Helper.getBonus(player, stack, fortuneBonus.get()));
             } else {
                 TooltipHandler.obscure(list, "tooltip.enigmaticlegacy.redemptionRingBless4", random, ChatFormatting.GOLD, 0);
                 TooltipHandler.obscure(list, "tooltip.enigmaticlegacy.redemptionRingBless5", random, ChatFormatting.GOLD, 0);
@@ -124,10 +127,10 @@ public class RedemptionRing extends BaseCurioItem {
 
     public void curioTick(SlotContext context, ItemStack stack) {
         LivingEntity entity = context.entity();
-        int level = Helper.getLevel(stack);
+        int level = Helper.getLevel(entity, stack);
         if (level > 1 && entity.tickCount % regenerationSpeed.get() == 0 && entity.getHealth() < entity.getMaxHealth() * 0.9F) {
             float delta = entity.getMaxHealth() * 0.9F - entity.getHealth();
-            entity.heal(Math.max(delta / 20.0F * Helper.getRegenerationModifier(stack), 0.5F));
+            entity.heal(Math.max(delta / 20.0F * Helper.getRegenerationModifier(entity, stack), 0.5F));
         }
         long threshold = stack.getOrDefault(EnigmaticComponents.REDEMPTION_THRESHOLD, Long.MAX_VALUE);
         if (entity.tickCount % 20 == 0 && level >= 0 && level < 6 && threshold != Long.MAX_VALUE) {
@@ -153,25 +156,29 @@ public class RedemptionRing extends BaseCurioItem {
     }
 
     public int getLootingLevel(SlotContext context, @Nullable LootContext lootContext, ItemStack stack) {
-        return super.getLootingLevel(context, lootContext, stack) + Helper.getBonus(stack, lootingBonus.get());
+        return super.getLootingLevel(context, lootContext, stack) + Helper.getBonus(context.entity(), stack, lootingBonus.get());
     }
 
     public int getFortuneLevel(SlotContext context, LootContext lootContext, ItemStack stack) {
-        return super.getFortuneLevel(context, lootContext, stack) + Helper.getBonus(stack, fortuneBonus.get());
+        return super.getFortuneLevel(context, lootContext, stack) + Helper.getBonus(context.entity(), stack, fortuneBonus.get());
     }
 
     public interface Helper {
         float[] BLESS_PROGRESSES = {0.0F, 10.0F, 25.0F, 45.0F, 75.0F, 99.0F, 200F};
         long[] BLESS_DURATION = {5, 10, 20, 40, 60, 90, 600};
 
-        static int getLevel(ItemStack stack) {
-            return Math.clamp(stack.getOrDefault(EnigmaticComponents.REDEMPTION_LEVEL, 0), 0, 6);
+        static int getLevel(LivingEntity entity, ItemStack stack) {
+            int level = Math.clamp(stack.getOrDefault(EnigmaticComponents.REDEMPTION_LEVEL, 0), 0, 6);
+            if (entity == null) return level;
+            ItemStack necklace = EnigmaticHandler.getCurio(entity, EnigmaticItems.PURE_NECKLACE);
+            if (!necklace.isEmpty() && TheNecklace.Info.get(necklace).level() == 4) level++;
+            return level;
         }
 
         static int getLevel(LivingEntity entity) {
             if (!EnigmaticHandler.isTheBlessedOne(entity)) return 0;
             ItemStack curio = EnigmaticHandler.getCurio(entity, EnigmaticItems.REDEMPTION_RING);
-            return curio.isEmpty() ? 0 : getLevel(curio);
+            return curio.isEmpty() ? 0 : getLevel(entity, curio);
         }
 
         static boolean canUseRelic(LivingEntity entity) {
@@ -188,22 +195,26 @@ public class RedemptionRing extends BaseCurioItem {
             return level;
         }
 
-        static int getDamageResistance(ItemStack stack) {
-            return 100 - damageMultiplier.get() * Math.clamp(getLevel(stack), 0, 5) / 5;
+        static int getDamageResistance(LivingEntity entity, ItemStack stack) {
+            if (getLevel(entity, stack) > 6) return 100 - damageMultiplier.get() / 5 * 8;
+            return 100 - damageMultiplier.get() * Math.clamp(getLevel(entity, stack), 0, 5) / 5;
         }
 
-        static int getDamageBoost(ItemStack stack) {
-            return attackMultiplier.get() * (Math.clamp(getLevel(stack), 1, 5) - 1) / 4;
+        static int getDamageBoost(LivingEntity entity, ItemStack stack) {
+            if (getLevel(entity, stack) > 6) return attackMultiplier.get() * 2;
+            return attackMultiplier.get() * Math.clamp(getLevel(entity, stack) - 1, 0, 4) / 4;
         }
 
-        static float getRegenerationModifier(ItemStack stack) {
-            int level = getLevel(stack);
+        static float getRegenerationModifier(LivingEntity entity, ItemStack stack) {
+            int level = getLevel(entity, stack);
+            if (level > 6) return 1.6F;
             if (level > 1) return Math.min(0.25F * (level - 1), 1.25F);
             return 0;
         }
 
-        static int getBonus(ItemStack stack, int base) {
-            int level = getLevel(stack);
+        static int getBonus(LivingEntity entity, ItemStack stack, int base) {
+            int level = getLevel(entity, stack);
+            if (level > 6) return base + 1;
             if (level > 4) return base;
             if (level > 2) return (base + 1) / 2;
             return 0;
@@ -235,14 +246,14 @@ public class RedemptionRing extends BaseCurioItem {
             LivingEntity victim = event.getEntity();
             if (EnigmaticHandler.isTheBlessedOne(victim) && Helper.getLevel(victim) > 0) {
                 ItemStack curio = EnigmaticHandler.getCurio(victim, EnigmaticItems.REDEMPTION_RING);
-                float multiplier = 0.01F * (curio.isEmpty() ? 100 : Helper.getDamageResistance(curio));
+                float multiplier = 0.01F * (curio.isEmpty() ? 100 : Helper.getDamageResistance(victim, curio));
                 event.setAmount(event.getAmount() * multiplier);
             }
 
             if (event.getSource().getEntity() instanceof LivingEntity attacker) {
                 if (EnigmaticHandler.isTheBlessedOne(attacker) && Helper.getLevel(attacker) > 1) {
                     ItemStack curio = EnigmaticHandler.getCurio(attacker, EnigmaticItems.REDEMPTION_RING);
-                    float multiplier = 1 + 0.01F * (curio.isEmpty() ? 0 : Helper.getDamageBoost(curio));
+                    float multiplier = 1 + 0.01F * (curio.isEmpty() ? 0 : Helper.getDamageBoost(attacker, curio));
                     event.setAmount(event.getAmount() * multiplier);
                 }
             }

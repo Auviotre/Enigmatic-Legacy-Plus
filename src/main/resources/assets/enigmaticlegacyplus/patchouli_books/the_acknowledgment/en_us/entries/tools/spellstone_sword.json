@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.spellstone_sword.name",
+  "icon": "enigmaticlegacyplus:spellstone_sword",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/spellstone_sword",
+  "priority": false,
+  "sortnum": 2000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellstone_sword.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:spellstone_sword",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.spellstone_sword.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellstone_sword.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellstone_sword.page.4"
+    }
+  ]
+}

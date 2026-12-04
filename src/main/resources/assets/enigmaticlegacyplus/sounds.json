@@ -17,6 +17,15 @@
       }
     ]
   },
+  "misc.generic": {
+    "subtitle": "subtitle.enigmaticlegacy.misc.generic",
+    "sounds": [
+      {
+        "name": "entity.experience_orb.pickup",
+        "type": "event"
+      }
+    ]
+  },
   "misc.sword_hit_reject": {
     "subtitle": "subtitle.enigmaticlegacy.misc.sword_hit_reject",
     "sounds": [

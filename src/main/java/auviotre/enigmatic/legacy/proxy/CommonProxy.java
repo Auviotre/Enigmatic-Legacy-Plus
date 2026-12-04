@@ -1,11 +1,13 @@
 package auviotre.enigmatic.legacy.proxy;
 
+import auviotre.enigmatic.legacy.contents.item.legacy.necklace.GenericNecklace;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
 import auviotre.enigmatic.legacy.registries.EnigmaticPotions;
 import net.minecraft.core.dispenser.BlockSource;
 import net.minecraft.core.dispenser.ProjectileDispenseBehavior;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.DispenserBlock;
 
 public class CommonProxy {
@@ -31,6 +33,10 @@ public class CommonProxy {
         EnigmaticPotions.ULTIMATE_POTIONS.add(EnigmaticPotions.ULTIMATE_WEAKNESS);
         EnigmaticPotions.ULTIMATE_POTIONS.add(EnigmaticPotions.ULTIMATE_LUCK);
         EnigmaticPotions.ULTIMATE_POTIONS.add(EnigmaticPotions.ULTIMATE_SLOW_FALLING);
+
+        GenericNecklace.register(EnigmaticItems.EARTH_HEART.get(), Items.ENDER_EYE, EnigmaticItems.EARTH_NECKLACE);
+        GenericNecklace.register(EnigmaticItems.TWISTED_HEART.get(), EnigmaticItems.EVIL_ESSENCE, EnigmaticItems.TWIST_NECKLACE);
+        GenericNecklace.register(EnigmaticItems.PURE_HEART.get(),   EnigmaticItems.SACRED_CRYSTAL, EnigmaticItems.PURE_NECKLACE);
     }
 
     public void clientInit() {

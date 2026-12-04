@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.eldritch_amulet.name",
+  "icon": "enigmaticlegacyplus:eldritch_amulet",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:recipes/combat/eldritch_amulet",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90020,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.eldritch_amulet.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:eldritch_amulet",
+      "heading": " ",
+      "text": "book.enigmaticlegacy.entry.eldritch_amulet.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.eldritch_amulet.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

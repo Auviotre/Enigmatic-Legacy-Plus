@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.soul_compass.name",
+  "icon": "enigmaticlegacyplus:soul_compass",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/soul_compass",
+  "priority": false,
+  "sortnum": 8230,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.soul_compass.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:soul_compass",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.soul_compass.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.soul_compass.page.3"
+    }
+  ]
+}

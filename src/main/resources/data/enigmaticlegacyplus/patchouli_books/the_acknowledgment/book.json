@@ -4,8 +4,8 @@
 	"version": "20",
 	"creative_tab": "enigmaticlegacyplus:tab_main",
 	"use_blocky_font": false,
-	"filler_texture": "enigmaticlegacyplus:textures/gui/page_filler.png",
-	"book_texture": "enigmaticlegacyplus:textures/gui/the_acknowledgment.png",
+	"filler_texture": "enigmaticlegacyplus:textures/gui/patchouli/page_filler.png",
+	"book_texture": "enigmaticlegacyplus:textures/gui/patchouli/the_acknowledgment.png",
 	"model": "enigmaticlegacy:the_acknowledgment",
 	"dont_generate_book": true,
 	"custom_book_item": "enigmaticlegacyplus:the_acknowledgment",
@@ -51,5 +51,4 @@
 		"<percent/>": "%",
 		"<playername>": "$(playername)"
 	}
-
 }

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ode_to_living.name",
+  "icon": "enigmaticlegacyplus:ode_to_living",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/ode_to_living",
+  "priority": false,
+  "sortnum": 8020,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ode_to_living.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ode_to_living",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ode_to_living.page.2"
+    }
+  ]
+}

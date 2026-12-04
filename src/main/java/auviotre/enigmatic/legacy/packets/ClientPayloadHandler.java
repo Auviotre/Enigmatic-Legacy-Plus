@@ -77,6 +77,11 @@ public class ClientPayloadHandler {
     public void handle(final SpellstoneSwordPacket data, final IPayloadContext ctx) {
         handle(ctx, () -> ClientPackets.handle(data));
     }
+
+    public void handle(final PermanentOwnerSyncPacket data, final IPayloadContext ctx) {
+        handle(ctx, () -> ClientPackets.handle(data));
+    }
+
     public void handle(final AcceptorSyncPacket data, final IPayloadContext ctx) {
         handle(ctx, () -> ClientPackets.handle(data));
     }

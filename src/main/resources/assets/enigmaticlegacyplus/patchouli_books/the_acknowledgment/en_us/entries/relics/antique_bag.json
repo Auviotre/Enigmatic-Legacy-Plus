@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.antique_bag.name",
+  "icon": "enigmaticlegacyplus:antique_bag",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/antique_bag",
+  "priority": false,
+  "sortnum": 5060,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.antique_bag.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:antique_bag",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.antique_bag.heading",
+      "text": "book.enigmaticlegacy.entry.antique_bag.page.2"
+    }
+  ]
+}

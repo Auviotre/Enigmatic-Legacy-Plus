@@ -1,6 +1,6 @@
 package auviotre.enigmatic.legacy.mixin.entity;
 
-import auviotre.enigmatic.legacy.contents.item.tools.ExecutionAxe;
+import auviotre.enigmatic.legacy.contents.item.combat.ExecutionAxe;
 import auviotre.enigmatic.legacy.handlers.EnigmaticHandler;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
 import net.minecraft.server.level.ServerLevel;
@@ -33,7 +33,7 @@ public abstract class MixinWitherBoss extends Monster {
     @Inject(method = "dropCustomDeathLoot", at = @At("TAIL"))
     public void mixDrop(ServerLevel level, DamageSource source, boolean recentlyHit, CallbackInfo info) {
         if (recentlyHit && source.getEntity() instanceof LivingEntity attacker && EnigmaticHandler.isTheCursedOne(attacker)) {
-            int count = attacker.getRandom().nextInt(4) + 1;
+            int count = attacker.getRandom().nextInt(4) + 2;
             int lootingLevel = ExecutionAxe.getLootingLevel(attacker, this.level());
             count += attacker.getRandom().nextInt(lootingLevel);
             ItemEntity itementity = this.spawnAtLocation(new ItemStack(EnigmaticItems.EVIL_ESSENCE.get(), count));

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.scorched_charm.name",
+  "icon": "enigmaticlegacyplus:scorched_charm",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/scorched_charm",
+  "priority": false,
+  "sortnum": 4430,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.scorched_charm.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:scorched_charm",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.scorched_charm.page.2"
+    }
+  ]
+}

@@ -52,7 +52,7 @@ public class Infinimeal extends BaseItem {
         DispenserBlock.registerBehavior(this, DISPENSE_ITEM_BEHAVIOR);
     }
 
-    private static boolean tryApply(@NotNull ItemStack stack, Level world, BlockPos pos, Optional<Player> optionalPlayer, Optional<Direction> clickedFace) {
+    public static boolean tryApply(@NotNull ItemStack stack, Level world, BlockPos pos, Optional<Player> optionalPlayer, Optional<Direction> clickedFace) {
         ItemStack stackCopy = new ItemStack(stack.getItem());
 
         if (CompatHandler.isLoaded("mysticalagriculture") && MACompatHandler.tryGrow(world, world.getBlockState(pos), pos)) {

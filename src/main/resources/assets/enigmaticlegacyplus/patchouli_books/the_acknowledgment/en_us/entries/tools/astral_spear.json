@@ -1,0 +1,30 @@
+{
+  "name": "book.enigmaticlegacy.entry.astral_spear.name",
+  "icon": "enigmaticlegacyplus:astral_spear",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/astral_spear",
+  "secret": false,
+  "priority": false,
+  "read_by_default": false,
+  "sortnum": 2090,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_spear.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:astral_spear",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.astral_spear.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_spear.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_spear.page.4"
+    }
+  ]
+}

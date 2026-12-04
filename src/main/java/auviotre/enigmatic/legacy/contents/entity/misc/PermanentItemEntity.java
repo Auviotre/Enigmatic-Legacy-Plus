@@ -8,6 +8,7 @@ import auviotre.enigmatic.legacy.contents.item.misc.SoulCrystal;
 import auviotre.enigmatic.legacy.contents.item.misc.StorageCrystal;
 import auviotre.enigmatic.legacy.handlers.SoulArchive;
 import auviotre.enigmatic.legacy.packets.client.AcceptorSyncPacket;
+import auviotre.enigmatic.legacy.packets.client.PermanentOwnerSyncPacket;
 import auviotre.enigmatic.legacy.registries.EnigmaticComponents;
 import auviotre.enigmatic.legacy.registries.EnigmaticEntities;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
@@ -53,7 +54,10 @@ import java.util.UUID;
 
 public class PermanentItemEntity extends Entity {
     private static final EntityDataAccessor<ItemStack> ITEM = SynchedEntityData.defineId(PermanentItemEntity.class, EntityDataSerializers.ITEM_STACK);
+    public static final UUID UNIQUE = UUID.fromString("a8dd4421-eda5-499f-ab80-2e0804587225");
     public float hoverStart = (float) (Math.random() * Math.PI * 2.0D);
+    // for Abyssal Heart
+    public Set<UUID> acceptors;
     private int age;
     private int pickupDelay;
     private int health = 5;
@@ -62,8 +66,6 @@ public class PermanentItemEntity extends Entity {
     private Vec3 position;
     // for Storage Crystal
     private Map<String, ItemStack> restoreMap;
-    // for Abyssal Heart
-    public Set<UUID> acceptors;
 
     public PermanentItemEntity(EntityType<PermanentItemEntity> type, Level world) {
         super(type, world);
@@ -151,16 +153,19 @@ public class PermanentItemEntity extends Entity {
 
             if (!this.isNoGravity()) this.setDeltaMovement(this.getDeltaMovement().add(0.0D, -0.04D, 0.0D));
 
+            UUID ownerId = this.getOwnerId();
             if (this.level().isClientSide) {
                 this.noPhysics = false;
                 LocalPlayer player = Minecraft.getInstance().player;
-                if (this.acceptors == null || (player != null && this.acceptors.contains(player.getUUID()))) {
-                    this.level().addParticle(ParticleTypes.PORTAL, this.getX(), this.getY() + (this.getBbHeight() / 2), this.getZ(), ((Math.random() - 0.5) * 2.0), ((Math.random() - 0.5) * 2.0), ((Math.random() - 0.5) * 2.0));
+                if (player != null) {
+                    UUID uuid = player.getUUID();
+                    if (uuid.equals(ownerId) || this.acceptors != null && this.acceptors.contains(uuid)) {
+                        this.level().addParticle(ParticleTypes.PORTAL, this.getX(), this.getY() + (this.getBbHeight() / 2), this.getZ(), ((Math.random() - 0.5) * 2.0), ((Math.random() - 0.5) * 2.0), ((Math.random() - 0.5) * 2.0));
+                    }
                 }
-            } else if (this.level() instanceof ServerLevel level && this.tickCount % 20 == 0) {
-                if (this.getItem().getItem() instanceof ISharableItem) {
-                    PacketDistributor.sendToPlayersNear(level, null, this.getX(), this.getY(), this.getZ(), 24, new AcceptorSyncPacket(this.getId(), this.acceptors));
-                }
+            } else if (this.level() instanceof ServerLevel level && this.tickCount % 25 == 0 && ownerId != null && this.acceptors == null) {
+                ServerPlayer player = (ServerPlayer) level.getPlayerByUUID(ownerId);
+                if (player != null) PacketDistributor.sendToPlayer(player, new PermanentOwnerSyncPacket(this.getId(), ownerId));
             }
 
             ++this.age;

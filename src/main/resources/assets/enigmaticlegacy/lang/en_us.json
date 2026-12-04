@@ -1,0 +1,829 @@
+{
+  "book.enigmaticlegacy.landing_text": "In front of you lies the well of great knowledge, a place where some of this world's greatest mysteries belong, scrupulously researched and carefully cataloged.<br2/>As your journey continues and the world reveals itself to you, you may revisit and behold knowledge you gathered within these pages.",
+
+  "book.enigmaticlegacy.category.world.name": "The World",
+  "book.enigmaticlegacy.category.world.desc": "Some choose to mindlessly scavenge whatever they come across for treasures, leaving behind anything else. That isn't an entirely unjustified path, but does it make one any better than those monsters blindly seeking blood in the night?... Sometimes, if you look just a bit closer, ruins and traces of the former ages can tell you a lot about long history before your advent.",
+
+  "book.enigmaticlegacy.entry.first_glance.name": "First Glance",
+  "book.enigmaticlegacy.entry.first_glance.page.1": "As you first set your foot upon the lands of this world, you weren't sure what drives you so far away from where you belong... again. It is not the first world you ever visited. But this time is different.<br2/>Something calls to you from its deepest depths, from the darkest corners that might have never been supposed",
+  "book.enigmaticlegacy.entry.first_glance.page.2": "to be seen by a human-like being. Something urges you to follow the clues, to unravel mysteries of these lands. It frightens you somewhat, but you could not resist the temptation.<br2/>You shall not fear the unknown, whatever challenge it might present.<br2/>You will seek the answers, no matter at what cost.",
+
+  "book.enigmaticlegacy.entry.soul_loss.name": "Loss of Soul",
+  "book.enigmaticlegacy.entry.soul_loss.heading.1": "The Crystal",
+  "book.enigmaticlegacy.entry.soul_loss.page.1": "Every death comes with its own tolls, but there is one far more significant than all others you had to face before.<br2/>It does appear that every time you die in this world, a part of your very soul is separated from you, remaining in the place of your demise. It doesn't stay ethereal for too long, instead quickly manifesting itself into physical",
+  "book.enigmaticlegacy.entry.soul_loss.page.2": "reality, in form known as the Soul Crystal. Luckily for you, being a part of this reality actually makes it less vulnerable than otherwise.<br2/>Soul Crystals would float in the air, invulnerable and not reacting to any force acting upon them, as though being only a part of it, soul of",
+  "book.enigmaticlegacy.entry.soul_loss.page.3": "the demigod can only be destroyed by something of a higher nature. Not even other demigods can hope to claim or destroy your crystals.<br2/>With every fragment of your soul lost, you vitality fades, you become weaker and easier to kill. But should you approach your Soul Crystal, and it will lean towards you, and lost fragment of your soul will be instantly freed from its crystal prison, fusing together with your being again.",
+  "book.enigmaticlegacy.entry.soul_loss.page.4": "Hopefully, even under the worst circumstances, you won't lose all your life force. As fabric of your soul thins out, it becomes more and more resistant to being torn apart one more time.<br2/>It is safe to assume that at some point you will not be able to lose any more of your soul fragments, no matter how many times you die - though you would be left in an incredibly vulnerable state to any physical threat by then.",
+
+
+
+  "book.enigmaticlegacy.category.materials.name": "Resources & Materials",
+  "book.enigmaticlegacy.category.materials.desc": "You are perfectly familiar with most mundane materials and resources, which this world holds plenty of. But should you dig a little further - and you might discover things even you have never beheld before.<br2/>As you keep seeking new materials to forge better tools and armor from, it would be worth to denote unusual properties of some of them.",
+
+  "book.enigmaticlegacy.entry.earth_heart.name": "Heart of the Earth",
+  "book.enigmaticlegacy.entry.earth_heart.heading.1": "The Heart",
+  "book.enigmaticlegacy.entry.earth_heart.heading.2": "The Fragment",
+  "book.enigmaticlegacy.entry.earth_heart.page.1": "Similar to how there is Heart of the Sea, an item bound with nature of endless oceans and seas covering surface of the Overworld, there is Heart of the Earth, born within its rocky depths and encapsulating some of their raw energy. It can be found in deepest rooms and halls of dungeons deep below the Overworld's surface, lost and forgotten in smothering darkness.",
+  "book.enigmaticlegacy.entry.earth_heart.page.2": "The elemental power this heart holds bears resemblance to that stored within spellstones, but unlike latter it isn't originated from primordial chaos that spelled the beginning of all worlds, instead being born much later, slowly condensating in the earth's crust during many geological eons.",
+  "book.enigmaticlegacy.entry.earth_heart.page.3": "The resulting shape doesn't attend its bearer and does not allow to freely channel unrefined energy stored within, but may serve as core for powerful relics requiring such energy if utilized properly.",
+
+  "book.enigmaticlegacy.entry.spellcore.name": "Spellstone Fragments",
+  "book.enigmaticlegacy.entry.spellcore.heading.1": "The Fragments",
+  "book.enigmaticlegacy.entry.spellcore.heading.2": "The Core",
+  "book.enigmaticlegacy.entry.spellcore.page.1": "After witnessing spellstones of all shapes and forms, you cannot help but grow curious, wanting to investigate what spellstones truly are as an existence. Until, in a corner of some ruins, you discovered these remnants belonging to spellstones.<br2/>As expected, perhaps a few fragments, or perhaps an orb embedded in stone.",
+  "book.enigmaticlegacy.entry.spellcore.page.2": "A question lingers in your mind: these fragments reflecting strange colors are actually fragments of those spellstones?<br2/>Undeniably, these fragments possess remarkable texture and a certain magical affinity. You believe that aside from serving as material for",
+  "book.enigmaticlegacy.entry.spellcore.page.3": "spellstones, these fragments can also be used for other purposes.<br2/>You sense a mysterious aura contained within the core. As the core of a spellstone, under the influence of its environment, the spellcore will reshape its appearance, transforming into a form more",
+  "book.enigmaticlegacy.entry.spellcore.page.4": "suited to that environment.<br2/>By analogy, you can try to let cores influence each other, creating spellstone items that can change at any time.",
+
+  "book.enigmaticlegacy.entry.infernal_cinder.name": "Infernal Cinder",
+  "book.enigmaticlegacy.entry.infernal_cinder.heading.1": "The Cinder",
+  "book.enigmaticlegacy.entry.infernal_cinder.page.1": "The blazing flames of hell have left such ashes scattered throughout the Nether. The cinder still flaunt their wrath, seeking an outlet to vent.<br2/>You can use the cinder to create many items, but it's obvious that they are all a bit extreme and full of personality. If you can't handle them well, don't try them easily.",
+  "book.enigmaticlegacy.entry.infernal_cinder.page.2": "Meanwhile, the compatibility between the cinder and curse is excellent. If you are carrying some curses at the same time, feel free to make bold attempts, as it will not let you down.",
+
+  "book.enigmaticlegacy.entry.ichor_droplet.name": "Ichor Droplet",
+  "book.enigmaticlegacy.entry.ichor_droplet.heading.1": "The Ichor",
+  "book.enigmaticlegacy.entry.ichor_droplet.page.1": "For this so-called \"blood of gods\", you have finally discovered a stable source to obtain, which is to hunt for screaming ghasts floating in the Nether.<br2/>The power of the curse triggered the tiny residual \"divinity\" in the blood and tears of the ghast, allowing the Ichor to reappear in front of everyone.",
+  "book.enigmaticlegacy.entry.ichor_droplet.page.2": "However, do not ponder where these 'divinity' actually comes from, as it has long been a secret of ancient times. For you now, all you need to think about is how to utilize and develop this unexpected product. For example, brewing some extreme potions.",
+
+  "book.enigmaticlegacy.entry.etherium.name": "The Etherium",
+  "book.enigmaticlegacy.entry.etherium.page.1": "Despite the name is has, this material is physically solid. Very.<br2/>Stories have turned out to be true. And even more - they were not exaggerating the truth. Etherium truly has most of the wondrous properties that were assigned to it by pieces of lore you happened across earlier. It has quite high melting point, being just",
+  "book.enigmaticlegacy.entry.etherium.page.2": "as resistant to fire and lava as netherite is, while significantly superseding its durability. Apart from that, this metal is overfilled with pulsing energy, urging you to unleash it in any shape or form you can come up with.<br2/>And for being alike you, capability to create shape and form is beyond questioning.",
+  "book.enigmaticlegacy.entry.etherium.page.3": "This world will soon behold the might of your newly forged etherium tools.",
+
+  "book.enigmaticlegacy.entry.astral_dust.name": "Astral Dust",
+  "book.enigmaticlegacy.entry.astral_dust.heading.1": "Za Dusto",
+  "book.enigmaticlegacy.entry.astral_dust.page.1": "Concealed within the rooms of End Cities, this elusive substance does possess incredibly interesting properties. Power of all elements seems to be infused and mixed within it, somehow holding itself in relatively stable form. Astral Dust resembles creation itself, chaotic and impermanent, yet somehow frozen in time, allowing you to behold all",
+  "book.enigmaticlegacy.entry.astral_dust.page.2": "beauty of its single instant.<br2/>The arcane power that it holds might be immense, but it requires to be carefully treated and molded to be useful in a constructive way. As time goes by, however, there is no doubt you will discover many possible applications it can have.",
+
+  "book.enigmaticlegacy.entry.ender_rod.name": "Ender Rod",
+  "book.enigmaticlegacy.entry.ender_rod.page.1": "Infusing Blaze Rod with enderic energy and power contained within Astral Dust, you shall be able to craft this rod.<br2/>It might have more applications in the future, but you have primarily designed it as base for forging handles for etherium tools, as mundane wood would not suffice for  that sake anymore.",
+  "book.enigmaticlegacy.entry.ender_rod.page.2": " ",
+
+  "book.enigmaticlegacy.entry.starlight.name": "Starlight",
+  "book.enigmaticlegacy.entry.starlight.page.1": "While wandering in the End, you may want to pay attention to those streaks that flash across the sky. These metallic particles from the pitch-black void are hard in texture, yet their shapes are extremely regular. Although their quality as a material is average on their own, they show good potential as a composite material.",
+  "book.enigmaticlegacy.entry.starlight.page.2": "Combining them with Etherium allows you to craft a more powerful alloy ingot. While retaining the energy resonance properties of Etherium, it gains higher strength and entirely new characteristics.",
+
+  "book.enigmaticlegacy.entry.cosmic_heart.name": "Heart of the Cosmos",
+  "book.enigmaticlegacy.entry.cosmic_heart.page.1": "With a fine selection of arcane ingredients, those which contain the power of other dimensions, you can alter the earthly nature of Heart of the Sea, transforming it into something different... Vastly more powerful.<br2/>The power of cosmos itself now rests at the palm of your hand. Only time will tell what unimaginable feats can be",
+  "book.enigmaticlegacy.entry.cosmic_heart.page.2": "achieved with it, what fabulous artifacts can be powered with its reality-bending energies.<br2/>But one thing is for certain - the world will tremble beneath the steps of their bearer.",
+
+  "book.enigmaticlegacy.entry.twisted_heart.name": "Twisted Heart",
+  "book.enigmaticlegacy.entry.twisted_heart.page.1": "...and thus, it was you who have chosen this fate. You have surely acknowledged what sorrow and regret this choice will cost you many times in the long journey ahead, but you still have done it. Do you even know why?<br2/>Regardless, there is no way back - only ahead, in an attempt to harness the power of great curses you are now",
+  "book.enigmaticlegacy.entry.twisted_heart.page.2": "bound with. This task is hopefully not as complicated as it might seem if you can gain access to required ingredients, as curses themselves seem to actively seek new ways to spread tendrils of their corruption",
+  "book.enigmaticlegacy.entry.twisted_heart.page.3": "into the world around you - they just require a little assistance from you.<br2/>As soon as you laid claim upon Heart of the Earth, you have noticed that it resonates with dark power of the ring, setting pulsations of pure energy within it slightly out of tact. This influence is hopefully not strong enough to instantly tarnish the heart, therefore rendering it unusable for regular crafting. But with small amount of carefully selected",
+  "book.enigmaticlegacy.entry.twisted_heart.page.4": "arcane ingredients and a fraction of your demigod power involved, you can reinforce the link between the heart's core and curses that you bear, allowing latter to corrupt it and transform into something entirely different.<br2/>Twisted Heart is a product of this unholy ritual, an artifact incarnating part of the great curse, darker and more powerful than what Heart of the Earth used to contain.",
+
+  "book.enigmaticlegacy.entry.evil_essence.name": "Nefarious Essence",
+  "book.enigmaticlegacy.entry.evil_essence.heading.1": "The Essence",
+  "book.enigmaticlegacy.entry.evil_essence.page.1": "While the Nether Star is a core of Wither's physical vessel, this substance is a manifestation of pure energy of its seemingly indestructible and perpetual soul. A tiny fraction of that energy, but it sure has immeasurable potential in your hands.<br2/>It seems to have strange connection to your own cursed being, which is why you were",
+  "book.enigmaticlegacy.entry.evil_essence.page.2": "able to obtain this essence in the first place. It draws closer to you as you approach, as if bent by desire to latch onto you. Perhaps, you could allow it to do so?... No, what a dumb idea that would be.<br2/>But one thing is beyond questioning - this matter contains tremendous amounts",
+  "book.enigmaticlegacy.entry.evil_essence.page.3": "of dark, twisted power, that you just so happen to be capable of harnessing. You will surely find something to do with it.",
+
+  "book.enigmaticlegacy.entry.pure_heart.name": "Pure Heart",
+  "book.enigmaticlegacy.entry.pure_heart.page.1": "With different materials, you may be able to try a production different from Twisted Heart. The combination of hidden dark pollution and faint divinity gave birth to this eerie creation with bright appearance.<br2/>Unlike another type of item, the Pure Heart and its creations typically provide protection and assistance,",
+  "book.enigmaticlegacy.entry.pure_heart.page.2": "rather than aggressive power.<br2/>But although it is a divine creation, it needs to rely on the power of curses, which is too ironic. So when using these items, please also pay attention to the hidden dangers.",
+
+  "book.enigmaticlegacy.entry.sacred_crystal.name": "Sacred Crystal",
+  "book.enigmaticlegacy.entry.sacred_crystal.heading.1": "The Crystal",
+  "book.enigmaticlegacy.entry.sacred_crystal.page.1": "Tear apart those seemingly sacred creations and seize the cores of those Pure Ichor Spirits. The crystal is filled with a power unlike any other, pure and sacred, but the curse within your body does not seem to repel it. <br2/>The Pure Ichor Spirit's bizarre resistance and recovery effects have been perfectly inherited in this item, which",
+  "book.enigmaticlegacy.entry.sacred_crystal.page.2": "can be used to craft some defense-themed items.<br2/>However, what is intriguing is the relationship between the curse and the power inherent in it. Can it be resisted? Can it be reversed? Can it be replaced?...",
+
+  "book.enigmaticlegacy.entry.abyssal_heart.name": "Heart of the Abyss",
+  "book.enigmaticlegacy.entry.abyssal_heart.heading.1": "The Heart",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.1": "When this unearthly abomination fell into your hands for the first time, description-defying mix of feelings have overcome your mind, among which there was a place for terror and excitement, admiration and disgust. The gaze of its lonely eye befell you with intent impossible to comprehend, but once initial wave of emotions retreated - you have",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.2": "concluded that it poses no threat to you.<br2/>Still, you know not what it truly is, and where it came from. Perhaps your insufferable existence, and efforts to live in spite of Seven Curses were noticed by some unnameable eldritch power, and through your",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.3": "damnable being it have chosen to channel itself into the world. Perhaps it is a mere accident, a fluke in reality itself that allowed something like this to appear. Perhaps it is your ailing mind that have conceived this horror in some nightmarish fever, and with its growth - corruption of the curses have managed to manifest it into the mortal realm?<br2/>Perhaps it's best to never know, for some truths are much",
+  "book.enigmaticlegacy.entry.abyssal_heart.page.4": "more unsettling than anything a man's imagination can come up with.<br2/>Regardless, now you are the rightful owner of this thing. And it will not be long before you can put it to some unimaginably violent, frightening use... The world will suffer tenfold for all the suffering it caused to you.",
+
+
+
+  "book.enigmaticlegacy.category.tools.name": "Tools & Weapons",
+  "book.enigmaticlegacy.category.tools.desc": "Even demigods often cannot easily unleash their creational and destructive powers, unless they have proper tool in their hands.<br2/>Swords are no different from any other tool - they are created to serve their purpose, and they silently obey their design. It just so happened that their purpose is to shed blood.",
+
+  "book.enigmaticlegacy.entry.spellstone_sword.name": "Resonator of Spell",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.1": "The materials of spellstones... could surely be made into a weapon, couldn't they...<br2/>A core, a remnant, and amethyst—from such simple components was forged this short sword that was unbalanced from the very beginning. It sits in the hand hard enough, yet it never consents to become a wieldy weapon, as though it was never",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.2": "made to be swung.<br2/>But clearly, this sword is not so simple. The core within the blade seeks resonance; it pleads for a change. Give it a spellstone, and the spellstone will be swallowed whole,",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.3": "leaving behind only an ember-like core—the echo of resonance, and the kindling for the next. Touch the blade with that ember once more, and the resonance climbs higher; the edge will grow ever faster and ever crueler, until one day, from the swallowed spellstone, it grows a power belonging to that spellstone alone.<br2/>Try, then, setting various spellstones against it. Every resonance is a change, and",
+  "book.enigmaticlegacy.entry.spellstone_sword.page.4": "what it ultimately becomes depends on your will.",
+
+  "book.enigmaticlegacy.entry.infernal_spear.name": "Infernal Spear",
+  "book.enigmaticlegacy.entry.infernal_spear.page.1": "Forged from various materials of the Nether, this sturdy weapon evolved from a throwing spear into one that can be wielded for sustained combat.<br2/>While holding this weapon, you can feel more Blazing Might gathering upon you, and the weapon itself better embodies the effects of Blazing Might, making it even more lethal.",
+  "book.enigmaticlegacy.entry.infernal_spear.page.2": "Once enough Blazing Might has accumulated, you may choose to release it, unleashing a fierce blazing impact that pierces through enemies ahead.<br2/>In addition, this weapon can convert the fire on a target",
+  "book.enigmaticlegacy.entry.infernal_spear.page.3": "into your own Blazing Might, so create more opportunities to set enemies ablaze.",
+
+  "book.enigmaticlegacy.entry.execution_axe.name": "Axe of Executioner",
+  "book.enigmaticlegacy.entry.execution_axe.page.1": "Those wither skeletons are often quite frustrating to deal with. The only significant reason for you to be interested in their pitiful existence is their skulls, which happen to be much more precious and useful in arcane arts than skeletons themselves.<br2/>But they won't willingly hand their skulls to you, no matter how nicely you ask.",
+  "book.enigmaticlegacy.entry.execution_axe.page.2": "And despite a lot of practice you have had, it remains quite difficult for you to separate fragile skull from the useless rest of their body, without accidentally crushing it - they just won't calmly stand in place for you to deliver",
+  "book.enigmaticlegacy.entry.execution_axe.page.3": "one precise swing of your blade, as if intentionally trying to irritate you.<br2/>This axe is forged specifically to help you with this uneasy work. Fused with finest metal of the Nether and infused with its dark and twisted nature, it urges to tear through your foes' necks, flinging their heads into the air.<br2/>Besides skeletons, it proves to be able to behead almost any creature that can be beheaded",
+  "book.enigmaticlegacy.entry.execution_axe.page.4": "at all, even if you couldn't ever before.<br2/>Urge for blood that this weapon has within may come in handy even apart from its special beheading ability, as it can deliver faster and more devastating blows than even netherite blade.",
+
+  "book.enigmaticlegacy.entry.ichor_spear.name": "Ichor Spear",
+  "book.enigmaticlegacy.entry.ichor_spear.page.1": "You should know that the noble ichor are always different from ordinary beings, especially when they drip onto armor and make a sizzling sound.<br2/>Carefully apply the ichor droplet onto the stable gold spearhead, along with other catalysts, and simply spear is completed. By piercing it into the enemy's armor, the danger",
+  "book.enigmaticlegacy.entry.ichor_spear.page.2": "ichor will corrode their armor and weaken their defense. <br2/>But there is a fatal problem - the spear is disposable. This can only be compensated for by its simple and easily accessible features.",
+
+  "book.enigmaticlegacy.entry.overgrowth.name": "Overgrowth",
+  "book.enigmaticlegacy.entry.overgrowth.page.1": "That spellstone, taken from deep within a jungle temple, was bound back into the shape of a bow by vines and leaves. The spellstone did not forge its vitality into the bow's body—it lent it to the vines that entwine it. And so this bow has two stances: one turns arrows into roots, binding flesh and brick alike, stitching your wounds as you skim through the air; the other",
+  "book.enigmaticlegacy.entry.overgrowth.page.2": "turns arrows into buds, plunging targets into confusion and peril through ceaseless blooming.<br2/>It is never content to be merely a bow. You may draw the string longer, making the buds",
+  "book.enigmaticlegacy.entry.overgrowth.page.3": "heavier and the bloom fiercer; but vines drawn to their limit will not bind only your enemies—they will bind you too, and all that surrounds you—as if to remind you: the more you crave flourishing, the more you must first learn to be bound.",
+
+  "book.enigmaticlegacy.entry.etherium_sword.name": "Etherium Sword",
+  "book.enigmaticlegacy.entry.etherium_sword.heading.1": "The Resonance",
+  "book.enigmaticlegacy.entry.etherium_sword.page.1": "Despite its massive appearance, this tool is actually a slightly easier to handle than normal, smaller swords. Only for you, of course - your foes will not find it nearly as easy to bear strikes of such weapon as it would be for you to deliver them.<br2/>Etherium Broadsword lies in the perfect middle between",
+  "book.enigmaticlegacy.entry.etherium_sword.page.2": "other two etherium weapons. Not as light and agile as scythe, not as massive and crushing as hammer, yet it takes best from both, allowing you to deliver confident strikes with reasonable downtime, ones that will be",
+  "book.enigmaticlegacy.entry.etherium_sword.page.3": "considerably hurtful even to the most protected foe.<br2/>After resonating, this sword is able to gather the surrounding etherium energy into itself, attempting to absorb incoming attacks. It becomes an existence among the many etherium tools that unifies both offense and defense,",
+  "book.enigmaticlegacy.entry.etherium_sword.page.4": "allowing you to handle yourself with greater ease in battle.<br2/>Just as other etherium tools, broadsword does possess impressive durability, far superseding that of any earthly weapons.",
+
+  "book.enigmaticlegacy.entry.etherium_hammer.name": "Etherium Sledgehammer",
+  "book.enigmaticlegacy.entry.etherium_hammer.heading.1": "The Resonance",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.1": "As a tool, the Etherium Sledgehammer embodies pickaxe, axe and shovel in one tool - it tears through rock, wood and dirt with ease equal to that of its etherium analogs, without having you to have them as separate tools. But also, its heavy mass makes it no less formidable when it comes to destroying enemies.<br2/>The Etherium Sledgehammer can",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.2": "mine blocks in a 3x3 area, allowing you tear vast tunnels through the earth's crust with unprecedented ease. You also conveniently have means to suppress its power if you choose to, allowing you to work with individual blocks if",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.3": "that happens to be required.<br2/>As a weapon, it deals massive damage and also deals more effectively with enemy shields if they have one.<br2/>The only downside is that it is extremely heavy, and while this allows you to deal greater damage with each attack, you",
+  "book.enigmaticlegacy.entry.etherium_hammer.page.4": "also need longer breaks before each swing to recover from the previous hit before you can attack at full power again.<br2/>After resonating, each swing of the sledgehammer draws in nearby etherium energy, enabling it to deliver powerful area strikes.<br2/>It is also somewhat more durable than other etherium tools.",
+
+  "book.enigmaticlegacy.entry.etherium_scythe.name": "Etherium Scythe",
+  "book.enigmaticlegacy.entry.etherium_scythe.heading.1": "The Resonance",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.1": "Designed as a peaceful tool, scythes yet have came to also be one of the most exquisite weapons around. This one is no exception - though difficult to master, it can help you to reap your enemies' souls as easy as crops you sown.<br2/>Etherium Scythe is capable of harvesting crops, plants, leaves and grass in a space of 3x3x3 blocks, centered",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.2": "around the initial point of impact. It also doubles as hoe, capable of easily transforming land into farmland in 3x3 area.<br2/>You can suppress these powers if you require, remaining capable to affect only",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.3": "individual blocks if you choose to.<br2/>As weapon, it lies on an opposite end to Etherium Sledgehammer. Its blade is thin and razor sharp, and though lack of mass does not allow to deliver as much of an impact with every attack, rapid swings are much easier to execute",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.4": "and will make quick work most creatures that dare to stand in your way.<br2/>After resonating, the Etherium Scythe enhances its primary function, allowing it to replant directly after harvesting and saving unnecessary hassle.<br2/>Etherium Scythe, as all other etherium tools, is also extremely durable.",
+
+  "book.enigmaticlegacy.entry.dragon_breath_bow.name": "The Dragon Breath",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.1": "Can Dragon Breath only be used for brewing? You may have thought about this issue. Recalling the ender dragon using its deadly dragon breath to burn your armor and skin, you also want others to experience it. And the strange dragon head hanging on the ender ship that can only be used for decoration...<br2/>Therefore, driven by various",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.2": "reasons, this bow infused with magic was born.<br2/>This bow can shoot dragon breath arrows without any ammo, but it requires a slightly longer charging time. When the dragon breath arrow",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.3": "hits, it will turn into a ranged dragon breath and try to retain or chase every person passing by in its way.<br2/>However, one thing to note is that this bow only allows you to utilize the power of the dragon breath. It cannot make you roam in the dragon breath Happily and Foolishly. <br2/>You may feel that this bow is too mediocre, so we will further develop its potential.",
+  "book.enigmaticlegacy.entry.dragon_breath_bow.page.4": "Given the role of Dragon Breath in brewing, when the potion poured onto the surface of the bow, they are gradually absorbed and merged into the transformed arrows, but its capacity was limited.",
+
+  "book.enigmaticlegacy.entry.starlight_bucket.name": "Starlight Bucket",
+  "book.enigmaticlegacy.entry.starlight_bucket.page.1": "A mysterious bucket. After a single contact with another liquid, it can produce that liquid infinitely.<br2/>You may wonder what lies beneath the flowing starlight within the bucket, but even if you reach your hand inside, you feel nothing — only a vast internal space that belies its outward appearance.",
+  "book.enigmaticlegacy.entry.starlight_bucket.page.2": "Unfortunately, the liquids that can establish a connection with the Starlight Bucket are extremely limited — mostly ordinary liquids that can be found anywhere.",
+
+  "book.enigmaticlegacy.entry.infernal_shield.name": "Infernal Shield",
+  "book.enigmaticlegacy.entry.infernal_shield.page.1": "Forged from toughest materials and imbued with cursed power that your soul is bound with, this shield can turn you into a walking fortress.<br2/>Conventional means of counteracting shields, like Piercing-enchanted arrows or axes, are completely powerless against it; it defends you as soon as you raise it, and those who dare approach too",
+  "book.enigmaticlegacy.entry.infernal_shield.page.2": "close in their foolish attempt at harming you will be burned by the hellish flame that it contains. To top it all off, every failed attempt of your enemy to get through it will increase your own power, allowing you to retaliate",
+  "book.enigmaticlegacy.entry.infernal_shield.page.3": "violently and without mercy.<br2/>But such powerful defense comes at a perilous cost. Should you fail to hold this shield firmly between you and attacker, and their strike finds you in spite of your attempts to defend against it - your flesh and your pride will be shattered with equal brutality.<br2/>Another thing worth knowing - its durability is immense, but not limitless. Among the means",
+  "book.enigmaticlegacy.entry.infernal_shield.page.4": "to restore it, however, is to combine it with obsidian in an Anvil, or to have enchantment like Mending take care of that for you.<br2/>Bear it with pride, but remind yourself that overconfidence is a slow and insidious killer.",
+
+  "book.enigmaticlegacy.entry.ender_slayer.name": "The Ender Slayer",
+  "book.enigmaticlegacy.entry.ender_slayer.page.1": "One of the toughest lessons you have learned ever since first equipping Ring of the Seven Curses is that Endermen are no longer able to tolerate your existence. They have haunted you ever since - screeching, frightening horrors, chasing you in the night under the stars, and in smothering darkness of twisted salt-soaked caverns beneath the ground, possessed by",
+  "book.enigmaticlegacy.entry.ender_slayer.page.2": "unbendable desire to decimate your being. Before long, you have accepted that to restore neutral relations with them is by all means an impossible undertaking, and abandoned any and every attempt to achieve such.",
+  "book.enigmaticlegacy.entry.ender_slayer.page.3": "If that was the end of it - perhaps, to submit yourself to such fate and perpetually suffer their nightmarish onslaught would become nothing more than another part of your routine, and you would bear it with acceptance you have achieved in bearing all other curses.<br2/>If only... Now that The End beckons you to meet its challenges, traverse its lands and claim its treasures, the Endermen have become an",
+  "book.enigmaticlegacy.entry.ender_slayer.page.4": "obstacle in your way equal to which you did not face yet. For that dimension is inhabited fully by their kind, and thus, to even survive entering it seems a feat beyond the limits of your power as a demigod.<br2/>Perhaps, it is time to recede, to finally abandon your hope of surmounting this world's challenges and harnessing corruption of the curses. But the battle may yet be won. With this sword, and your sheer strength of will you may yet",
+  "book.enigmaticlegacy.entry.ender_slayer.page.5": "stand victorious. For if peace cannot be made... it can only mean war.",
+
+  "book.enigmaticlegacy.entry.evil_dagger.name": "The Curse Carver",
+  "book.enigmaticlegacy.entry.evil_dagger.page.1": "A mysterious weapon crafted from Nefarious Ingot, with endless evil thoughts gathered at the tip of the blade, greedily waiting for the soul to feast.<br2/>As its name suggests, The Curse Carver is able to imprint a unique curse on your soul. Once this indelible curse begins to take effect, the cage of evil thoughts will bind your",
+  "book.enigmaticlegacy.entry.evil_dagger.page.2": "actions and hurt your soul bite by bite until they are satisfied. For targets with outstanding vitality, their greedy nature leads them to demand more. When satisfied, they begin to tear apart your soul, pouring out from within",
+  "book.enigmaticlegacy.entry.evil_dagger.page.3": "as if trying to completely destroy this useless container.<br2/>In addition, they will no longer look at containers that have already been enjoyed, so this curse has a fatal weakness, which is disposable.",
+
+  "book.enigmaticlegacy.entry.the_twist.name": "The Twist",
+  "book.enigmaticlegacy.entry.the_twist.page.1": "Knowledge is the power. Very literally sometimes as this book proves.<br2/>The nefarious essence of the Wither's soul does allow you to twist and corrupt physical embodiment of the knowledge vessel that you look at the pages of right now. The result doesn't affect the internal contents much - The Twist will serve much the same purpose",
+  "book.enigmaticlegacy.entry.the_twist.page.2": "as The Acknowledgment, allowing you to access your knowledge of this world's greatest mysteries, just wrapped into a different cover.<br2/>The true twist comes from its less scholastic purpose,",
+  "book.enigmaticlegacy.entry.the_twist.page.3": "specifically from abilities it has as weapon rather than book. Attacking with it deals heavy damage and even heavier knockback, which combined with high attack speed allows for truly devastating series of strikes.<br2/>Being infused with essence of the curse and empowered with energy of the Wither's being, this relic draws power from the Ring of the Seven Curses, allowing you to overcome effects of the Fourth Curse",
+  "book.enigmaticlegacy.entry.the_twist.page.4": "if you choose it as your weapon, always dealing its full damage to monsters, just as any other creatures.<br2/>Furthermore, that essence eagerly eats into vessels and souls of higher beings, burning and tearing them apart, and higher beings just so happen to conveniently include demigods, as much as the Wither itself.",
+
+  "book.enigmaticlegacy.entry.the_bless.name": "The Bless",
+  "book.enigmaticlegacy.entry.the_bless.page.1": "This is still a book of knowledge, existing on both sides of The Twist as one.<br2/>By utilizing the nefarious essence, the purification effect of ichor shifts this book towards a more conservative side, increasing your chances of surviving frequent hits and making you immune to unquenchable flames. This is one of the blessing.",
+  "book.enigmaticlegacy.entry.the_bless.page.2": "Of course, this book is not limited to this, incineration power of The Acknowledgment is further strengthened here, removing all the gospel of the incinerator and giving them a more severe blow.",
+
+  "book.enigmaticlegacy.entry.the_infinitum.name": "The Infinitum",
+  "book.enigmaticlegacy.entry.the_infinitum.page.1": "It is conceived. In union with this dark, flesh-covered book, with horror that its pages conceal, you will wreak havoc upon those who threatened you.<br2/>Upon those who laughed at you, those who underestimated you, those who undertaken every effort to break you, to cleanse the world of your presence, be they disgusted by corruption that you bear or simply",
+  "book.enigmaticlegacy.entry.the_infinitum.page.2": "viewing you as an easy prey. For you are the writings that cannot be burned, knowledge that cannot be forgotten, truth that cannot be denied.<br2/>You will reveal to this realm what it have so persistently",
+  "book.enigmaticlegacy.entry.the_infinitum.page.3": "attempted to unmake and erase, you will engrave upon the tablets of eternity that reality which it have tried to hide.<br2/>You will teach them all a lesson they shall never forget.",
+
+  "book.enigmaticlegacy.entry.annihilating_sword.name": "Decision of Annihilation",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.1": "Some weapons promise victory. This one promises only an end.<br2/>Its forging has nothing to do with craftsmanship. Five dragons must be slain, yet only a single Heart of the Abyss is taken—the echo where dragon and curse congeal together.<br2/>The moment you close your hand around its hilt, you will",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.2": "understand: it is never eager to drink blood, yet it does not fear battle. It can choose to wait, to meet every incoming exchange and brace fully for the counterstrike; or it can choose to surge forward, and in gathered momentum reveal",
+  "book.enigmaticlegacy.entry.annihilating_sword.page.3": "its singular ferocity, putting its target to death. And when Annihilation overflows, what finally falls is no longer an attack—it is an ending already written.<br2/>This sword can belong to you alone.",
+
+
+
+  "book.enigmaticlegacy.category.armor.name": "Armor",
+  "book.enigmaticlegacy.category.armor.desc": "Despite all its beauty, this world has many dangers lurking in its darkest corners. Many can easily obliterate unaware traveler, if one doesn't have proper means of protection.<br2/>Many legendary blacksmiths dedicated their lives to attempts of creating perfect armor. You will, no doubt, surpass them all.",
+
+  "book.enigmaticlegacy.entry.etherium_armor.name": "Etherium Armor",
+  "book.enigmaticlegacy.entry.etherium_armor.heading.1": "The Armor Set",
+  "book.enigmaticlegacy.entry.etherium_armor.page.1": "Surely, it didn't take you too long to guess that newfound power of etherium might come in handy in an attempt of forging the ultimate armor. Etherium armor might not be truly ultimate, yet by far it surpasses anything you can create or lay claim upon.<br2/>One of its first notable properties is that should you equip it and bear on your",
+  "book.enigmaticlegacy.entry.etherium_armor.page.2": "body, the armor itself becomes completely invisible and feels much less of a burden to carry than armor forged from mundane metals. Until something attempts to interact with you or that armor, it's actually possible to entirely forget you even carry it, that's how unnoticeable is its weight for one who bears it.",
+  "book.enigmaticlegacy.entry.etherium_armor.page.3": "That ease, however, doesn't mean it's worse at absorbing enemy attacks. It supersedes even netherite armor it how extremely hard it is to penetrate. More than that, it also is unimaginably durable - even the most crushing blows barely leave a scratch on its surface.<br2/>And as if that wasn't enough, individual armor pieces seem to resonate with one another, urging to unleash the metal's inner energy.",
+  "book.enigmaticlegacy.entry.etherium_armor.page.4": "Should you carry all four pieces simultaneously, and that resonation achieves its peak, finally being able to manifest itself into powerful shield woven out of sheer energy, protecting its bearer from most projectiles, significantly weakening attacks that it isn't capable of blocking completely, and knocking back whoever attempts to execute these attacks.<br2/>That shield, however, takes a lot of energy to sustain.",
+  "book.enigmaticlegacy.entry.etherium_armor.page.5": "It only activates when its bearer somehow manages to get severely wounded, despite outstanding protection of the armor itself. When they remain at their full health and thus can manage to deal with incoming threats without additional measures of protection, the shield is dispelled and etherium slowly replenishes its inner energy, until the need to manifest it arises again.<br2/>It's difficult to not notice the",
+  "book.enigmaticlegacy.entry.etherium_armor.page.6": "similarity of that shield to one Wither conjures when brought down to half of its health. That must imply some relation to origin and nature of etherium's power, but you don't seem to have enough clues to put pieces of this story together just yet.<br2/>Following pages contain depictions of how etherium armor can be forged, according to your design.",
+
+  "book.enigmaticlegacy.category.accessories.name": "Accessories",
+  "book.enigmaticlegacy.category.accessories.desc": "Many items, though wearable on one's own body, serve no apparent function at first glance.<br2/>Yet you can craft or discover things imbued with powerful magic that take shape of rings, or charms, or something else that is more convenient to carry around and doesn't burden its owner as much as heavy armor or a sword.",
+
+  "book.enigmaticlegacy.entry.spelltuner.name": "Spelltuner",
+  "book.enigmaticlegacy.entry.spelltuner.page.1": "Seal the core within amethyst, let the energy of the spellstone core pulse within it, then use the crystal's resonance to amplify that pulse and transmit it to places farther and more fundamental.<br2/>Gently tap the tuner against other spellstones, and it will acquire a small portion of their power. Though the effect is modest, it allows you to",
+  "book.enigmaticlegacy.entry.spelltuner.page.2": "choose among more spellstones — better than nothing.<br2/>In addition, the continuous energy fluctuations also let you better sense spellstones scattered throughout the world, and allow you to adjust the",
+  "book.enigmaticlegacy.entry.spelltuner.page.3": "internal energy flow of spellstones so that they can release their abilities more quickly.<br2/>And good luck finding the spellstone you desire.",
+
+  "book.enigmaticlegacy.entry.iron_ring.name": "Iron Ring",
+  "book.enigmaticlegacy.entry.iron_ring.page.1": "Quite simple in its design, this thing could've been forged even by the most casual blacksmith, not to mention a demigod alike you.<br2/>This ring is only useful as all it takes to create is some mundane iron. It might not save you from being beheaded, but can protect one of your fingers from being cut off someday... Perhaps.",
+
+  "book.enigmaticlegacy.entry.golden_ring.name": "Exquisite Ring",
+  "book.enigmaticlegacy.entry.golden_ring.page.1": "A bit more work and about as much of precious gold, and you can reforge mundane iron ring into much shinier and fancier form.<br2/>The only notable property of this accessory, apart from being all shiny and golden, is that it has effect on Piglins similar to wearing gold armor - they will respect you a bit more when seeing this",
+  "book.enigmaticlegacy.entry.golden_ring.page.2": "preciousness on your finger, and won't try to kill as soon as you enter their field of view.",
+
+  "book.enigmaticlegacy.entry.miner_ring.name": "Miner's Ring",
+  "book.enigmaticlegacy.entry.miner_ring.page.1": "Using ordinary copper materials, a smelting function is added to your unremarkable ring, granting you a somewhat extraordinary experience amid the tedium of mining.<br2/>This ring allows you to smelt ores obtained while mining with greater convenience, but due to the ring's limit for development, fuel efficiency is not high — please bear that in mind.",
+  "book.enigmaticlegacy.entry.miner_ring.page.2": "Also be careful not to leave items casually around you, lest they be accidentally smelted.",
+
+  "book.enigmaticlegacy.entry.magnet_ring.name": "Magnetic Ring",
+  "book.enigmaticlegacy.entry.magnet_ring.page.1": "Despite simplicity of its design, Magnetic Ring already holds some arcane power.<br2/>Perhaps not the one that defies creation itself, yet still quite useful - whatever thing might be lying on the ground around you, this ring will bring it towards you, sparing you the labor of walking to it and picking it  up yourself.",
+  "book.enigmaticlegacy.entry.magnet_ring.page.2": "One of its notable properties is that items you might attempt to throw away will refuse to leave you, instantly attempting to re-enter your inventory, unless you willingly suppress the ring's power.",
+
+  "book.enigmaticlegacy.entry.quartz_ring.name": "Magic Quartz Ring",
+  "book.enigmaticlegacy.entry.quartz_ring.page.1": "When you discovered the quartz, you were astonished by its widespread distribution in the Nether. At the same time, with this new material in hand, you felt that with your skills, you could perhaps craft a more powerful defensive ring.<br2/>However, simply exploiting physical defense had long reached its limit for rings, so could you develop other uses?",
+  "book.enigmaticlegacy.entry.quartz_ring.page.2": "Therefore, lapis lazuli, an enchanting material, was added to the recipe, enhancing the ring's magical properties and giving you a little bit of resistance when facing magical attacks. Better than nothing, supposed.",
+
+  "book.enigmaticlegacy.entry.ender_ring.name": "Ring of Ender",
+  "book.enigmaticlegacy.entry.ender_ring.page.1": "Ender Chest has proven to be extremely useful thing, allowing you to access items of your choice across any distances and dimensions. Unlike items you may carry on yourself, those in your ender chest are not endangered when your physical shell gets destroyed.<br2/>There is a slight inconvenience to it, however - ",
+  "book.enigmaticlegacy.entry.ender_ring.page.2": "the need to carry around that massive chest, chucking it down whenever you want to pull something out of its extradimensional depths, and then removing it with incredibly delicate tool, unless you want it to be",
+  "book.enigmaticlegacy.entry.ender_ring.page.3": "shattered into obsidian pieces you once so carefully fused together.<br2/>Ring of Ender is designed exactly to solve this issue, allowing you to tear the fabric of space and access contents of your ender chest with nothing but sheer force of will.<br2/>Just don't forget to pull your hand out of when you release the rift.",
+
+  "book.enigmaticlegacy.entry.dislocation_ring.name": "Dislocation Ring",
+  "book.enigmaticlegacy.entry.dislocation_ring.page.1": "A long anticipated upgrade of Magnetic Ring, the Ring of Dislocation is better in every way.<br2/>Infused with fraction of mystical energy of The End, it covers area twice as large as its predecessor, and instead of drawing dropped items towards you, it... draws you towards items. In every regard, affected items will behave as",
+  "book.enigmaticlegacy.entry.dislocation_ring.page.2": "if you were standing right next to them, effectively existing in multiple places at once. This ring also inherits property of its parent, not letting your own items drop unless you completely suppress its power.",
+
+  "book.enigmaticlegacy.entry.infernal_ring.name": "Ring of Quenching",
+  "book.enigmaticlegacy.entry.infernal_ring.page.1": "Tempering the ring in the fires of the Nether yields this more aggressive ring.<br2/>This ring better preserves the Blazing Might effect on you, maintaining a higher attack boost in combat.",
+  "book.enigmaticlegacy.entry.infernal_ring.page.2": "In addition, this ring can effectively resist the first instance of damage while at full health, giving you enough opportunity to counterattack.",
+
+  "book.enigmaticlegacy.entry.starlight_ring.name": "Ring of Starlight",
+  "book.enigmaticlegacy.entry.starlight_ring.page.1": "Collecting starlight particles in the End is always somewhat unreliable, but this ring can slightly increase your chances of finding them there.<br2/>At the same time, the base of the magic ring and the fine properties of Starlight Ingots allow it to effectively resist damage both physically and magically.",
+  "book.enigmaticlegacy.entry.starlight_ring.page.2": "Infusing it with a beacon can also make some scroll effects less limited. But this is ultimately a fake beacon, so don't expect it to truly provide any additional effects.",
+
+  "book.enigmaticlegacy.entry.basic_scroll.name": "Starter Scroll",
+  "book.enigmaticlegacy.entry.basic_scroll.page.1": "Using this ordinary scroll as a base, write runes upon it with ink and quill, then infuse a little material to channel magic — and just like that, a simple arcane scroll is complete.<br2/>Of course, scrolls of all kinds are countless, and only some basic ones can be presented here to aid your early survival.",
+  "book.enigmaticlegacy.entry.basic_scroll.page.2": "This scroll is meant to help you survive better. It slowly restores your condition while sitting around a campfire, or lets you escape danger quickly in critical moments.",
+  "book.enigmaticlegacy.entry.basic_scroll.page.3": "This scroll is meant to help you discover treasures better. Move nimbly through various ruins and use its ability to observe treasures hidden behind walls.",
+  "book.enigmaticlegacy.entry.basic_scroll.page.4": "This scroll is meant to help you hunt monsters better. Slay monsters continuously along the long road of survival, and gain greater power from a dazzling list of kills.",
+
+  "book.enigmaticlegacy.entry.xp_scroll.name": "Wisdom Storage",
+  "book.enigmaticlegacy.entry.xp_scroll.page.1": "The ethereal substance known as experience often is quite difficult and inconvenient to handle. Though yourself you possess ability to absorb any amount of it, what you do not possess is a possibility to effectively distribute it afterwards.<br2/>The more you absorb and withhold at once, the greater amount arts like enchanting",
+  "book.enigmaticlegacy.entry.xp_scroll.page.2": "consume to be performed, at times getting unimaginably wasteful. Even more irritating, once your physical shell gets torn apart, most of your experience simply vanishes, leaving only insignificant morsels left behind.",
+  "book.enigmaticlegacy.entry.xp_scroll.page.3": "Should you lay your hands on this magnificent scroll, however, and that frustration will finally come to an end.<br2/>It can quickly and easily absorb your experience, withholding it until you choose to claim it back. Scroll of Ageless Wisdom allows to precisely control how much is transferred back and forth, thus enabling you to manage your precious experience as effectively as you wish, as experience stored in scroll",
+  "book.enigmaticlegacy.entry.xp_scroll.page.4": "does not count towards your own total. Just by looking at it, you can conveniently estimate how much experience it stores at any given time.<br2/>While it is active and carried among your other accessories, this scroll also absorbs any experience clumps that might be dropped in large area around you.",
+
+  "book.enigmaticlegacy.entry.escape_scroll.name": "Postmortal Will",
+  "book.enigmaticlegacy.entry.escape_scroll.page.1": "Though death has proven to be only a temporary inconvenience for a demigod like you, sometimes this inconvenience takes great toll.<br/>Much greater than you would like to pay - depending on where you die, your precious gear, forged from finest materials and collected from all corners of the Overworld, can be lost to Oblivion or incredibly difficult to recover.",
+  "book.enigmaticlegacy.entry.escape_scroll.page.2": "This scroll is an insurance against such happening.<br2/>It cannot protect its bearer from death, but should their life be taken, whatever they would drop in place of their death will instead be taken",
+  "book.enigmaticlegacy.entry.escape_scroll.page.3": "back to the respawn point, across any distances and dimensions. The scroll itself will remain where its bearer was killed, but unlike items you would normally drop, it will not burn, or fall into the Void where you might've met your demise, or vanish into nothingness if you leave it unattended for too long.<br2/>Only the hand of demigod, though not necessarily yours alone, can ever claim it back.",
+
+  "book.enigmaticlegacy.entry.heaven_scroll.name": "Gift of the Heaven",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.1": "As any other demigod or human once did, ever since the beginning of your journey you dreamed to transcend the limits of your vulnerable body. That dream, among all other attributes, included freely roaming the skies of this world, alike a god above all other.<br2/>Well, this scroll might not allow you to roam all the",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.2": "skies. But with the immense might of the Nether Star powering it, it can do a thing or two.<br2/>Should you find yourself in the presence of an active Beacon, penetrating skies with",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.3": "its vivid lightbeam - and Gift of the Heaven will grant you highly controllable and convenient ability to float and fly around, as long as you don't wonder to far away from beacon's arcane aura.<br2/>That aura, unfortunately, isn't strong enough on its own to continuously drain much required energy for powering your flight from it. The scroll will slowly, yet steadily consume experience you absorbed, to be able to keep",
+  "book.enigmaticlegacy.entry.heaven_scroll.page.4": "you in the air.<br2/>You are pretty sure there must be a way to improve its power and overcome the limitations it has, but for a while longer that's what you are left to work with.",
+
+  "book.enigmaticlegacy.entry.fabulous_scroll.name": "Grace of the Creator",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.1": "Your expectations were, eventually, confirmed. Now that the gate to The End is open and its boundless reaches have fell before your superior might, you were finally able to design an improved version of Gift of the Heaven.<br2/>One that may not eliminate limits of its precursor entirely, but at least expands them significantly.",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.2": "This scroll does allow you to freely fly across the skies of all worlds and dimension, without need to stay close the Beacon. Powering your flight with experience alone is quite expensive though, so don't expect your ascension to last",
+  "book.enigmaticlegacy.entry.fabulous_scroll.page.3": "nearly as long as it would within the beacon's range.<br2/>On the other hand, Grace of the Creator is capable of draining beacon's power much more efficiently, and should you choose to stay within that range, you will not have to sacrifice any experience at all to remain above all others.",
+
+  "book.enigmaticlegacy.entry.mining_charm.name": "Miner's Dream",
+  "book.enigmaticlegacy.entry.mining_charm.page.1": "Most of this world's valuable metals and minerals are hidden deep below its surface. Because of that, you often find yourself in need to spend countless hours in damp, cold and dark underground, digging seemingly endless tunnels in search of resources you require.<br2/>This charm may not spare you the burden of having to go",
+  "book.enigmaticlegacy.entry.mining_charm.page.2": "through it, but at least it can make those hours slightly less dark and boringly long. It grants powers that would make any miner jealous, allowing you to tear blocks apart significantly faster than you could otherwise, see in dark",
+  "book.enigmaticlegacy.entry.mining_charm.page.3": "as clearly as in daylight, and be able to reach things with your pickaxe from much further away.<br2/>It might also shift the odds just a bit in your favor in your search of treasures... probably. Maybe that part was only rumors, after all.",
+
+  "book.enigmaticlegacy.entry.monster_charm.name": "Mark of the Slayer",
+  "book.enigmaticlegacy.entry.monster_charm.page.1": "Sometimes those monsters mindlessly wandering in the dark can become great annoyance. Now that you hold power to forge Netherite, more often than not they're reduced from once considerable threat to a slight inconvenience staining your blade. However, at times it still takes a couple strikes to make sure their souls ceased to cling to flesh, and doing so isn't",
+  "book.enigmaticlegacy.entry.monster_charm.page.2": "incredibly rewarding on its own anymore.<br2/>Emblem of Monster Slayer is a perfect charm to aid you in these frequent encounters, saving you a hit or two of your sword.",
+  "book.enigmaticlegacy.entry.monster_charm.page.3": "Creatures slain when bearing it will leave behind more useful stuff you can collect. Should those creatures happen to be monsters, you will also be able to absorb greater part of their life force, in form of experience.<br2/>A couple times you've happened across stories of heroes, who have dedicated their life for once to fighting monsters, yet ended up becoming monsters on their own. Just by looking at the common zombie, however,",
+  "book.enigmaticlegacy.entry.monster_charm.page.4": "you are pretty sure you shall never have to suffer such fate. How could you possibly have anything in common?..",
+
+  "book.enigmaticlegacy.entry.forger_gem.name": "Forger's Gem",
+  "book.enigmaticlegacy.entry.forger_gem.page.1": "Forging items is an inevitable step to strength enhancement, but before reach the perfection, there will always be concerns due to expensive costs or anvil breakage.<br2/>This accessory will directly inject ancient forging techniques into your hands, effectively reducing the probability of anvil breakage, and utilizing the energy of",
+  "book.enigmaticlegacy.entry.forger_gem.page.2": "the gem to reduce the cost, thereby increasing the upper limit of forging.<br2/>Furthermore, the advancement of your craftsmanship also allows you to slightly improve the performance of your creations when forging.",
+
+  "book.enigmaticlegacy.entry.insignia.name": "Charming Insignia",
+  "book.enigmaticlegacy.entry.insignia.page.1": "Although this little trinket will not afford you increased strength, speed or will - there is more to it than appears at first glance. It allows you to conceal your name in the eyes of other demigods, and replace it with the one of your liking. Conveniently, it does not reduce the amount of other charms you can bear beside it.<br2/>The obvious way to make use",
+  "book.enigmaticlegacy.entry.insignia.page.2": "of it would be deception, but potential here is unfortunately limited, as insignia will only affect the name others see when they observe you in person. Besides, those who possess or are connected with certain godlike powers may",
+  "book.enigmaticlegacy.entry.insignia.page.3": "still be able to recognize your true name.<br2/>Another way is to distinguish yourself. This is where opportunities are limitless, especially considering that fancy colors and styles The Architect's Inkwell is known to be capable of producing are fully applicable to the alternative name you can engrave upon your insignia.",
+
+  "book.enigmaticlegacy.entry.hell_blade_charm.name": "Charm of Hell Blade",
+  "book.enigmaticlegacy.entry.hell_blade_charm.title": "Double-edged Hell",
+  "book.enigmaticlegacy.entry.hell_blade_charm.page.1": "This charm seems to have been waiting for your arrival somewhere in nether, waiting for you to nurture it with your own blood.<br2/>Anyone who notices the powerful power this charm gives, even if it honestly indicates the cost, will inevitably be tempted to wear it. Generally speaking, these wearers end up with a",
+  "book.enigmaticlegacy.entry.hell_blade_charm.page.2": "very foolish death.<br2/>So, please wear this charm carefully, especially those who bear the seven curses at the same time.",
+
+  "book.enigmaticlegacy.entry.ichor_charm.name": "Ichor Corrosion",
+  "book.enigmaticlegacy.entry.ichor_charm.page.1": "Under certain circumstances, the harm caused by Ichor Corrosion cannot be underestimated. Why this divine blood of old has now become so scorching and dangerous is no longer known.<br2/>Using relatively mild materials from the Nether, this pair of charms specialized against Ichor is forged.",
+  "book.enigmaticlegacy.entry.ichor_charm.page.2": "But the divine blood seems to have a mind of its own — the intrusion of any other negative effect can cause Ichor Corrosion to spawn. Fortunately, there is a countermeasure in place, which is cause for celebration.",
+
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.name": "Ethereal Forging",
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.page.1": "Letting Etherium participate in forging is an excellent idea.<br2/>This charm not only effectively improves various attributes of forging results, but also spreads Etherium energy across all equipment on your body, sustaining these implements and making them harder to damage.",
+  "book.enigmaticlegacy.entry.ethereal_forging_charm.page.2": "",
+
+  "book.enigmaticlegacy.entry.majestic_elytra.name": "Majestic Elytra",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.1": "Combined with some fireworks, Elytra provides an outstanding means of transportation, easily outpacing any horse, boat or minecart alike. There are only two major concerns surrounding its prolonged use - swift weardown, and necessity to maintain steady supply of fireworks.<br2/>Majestic Elytra resolves both of them. It offers remarkable",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.2": "durability, and can use enderic energies to propel the wearer forward during the flight at their wish, in a manner not dissimilar to fireworks. Doing so puts greater strain on hardness of the elytra, but insofar it can",
+  "book.enigmaticlegacy.entry.majestic_elytra.page.3": "be repaired with etherium in conventional anvil - that should not be too much of a concern.<br2/>Apart from that, it is covered with much more vibrant color patterns, leaving nobody in doubt regarding its magnificent, extraordinary qualities.",
+
+  "book.enigmaticlegacy.entry.darkest_scroll.name": "Darkest Scroll",
+  "book.enigmaticlegacy.entry.darkest_scroll.page.1": "Found withing the treasures of dangerous Bastions, those rolls of black-stained pergament draw little suspicion at first glance. Yet in truth they are infused with some unknown sort of dark magic, one that seems strangely familiar to one that empowers Ring of the Seven Curses.<br2/>That magic however lays dormant within its vessel,",
+  "book.enigmaticlegacy.entry.darkest_scroll.page.2": "a raw, slumbering energy seemingly waiting to be awoken and exploited. Perhaps the Darkest Scroll could serve as base for creation of new, more powerful arcane scrolls?",
+
+  "book.enigmaticlegacy.entry.night_scroll.name": "Pact of Dark Night",
+  "book.enigmaticlegacy.entry.night_scroll.page.1": "Though insomnia is trivial to a demigod, those lurkers in the night are truly detestable — ceaseless screeching, figures flitting up and down. You decide to use their remains to craft a scroll.<br2/>The power of the night fills phantoms with fear, tearing at their forms invisibly and making them feel the same pain.",
+  "book.enigmaticlegacy.entry.night_scroll.page.2": "Moreover, this scroll allows you to bring out more of your abilities in the darkness, so you can explore the night without worry and fight as you please.",
+
+  "book.enigmaticlegacy.entry.cursed_scroll.name": "Thousand Curses",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.1": "At times curses can take form similar to that of enchantments, with a only couple differences. Unlike normal enchantments, once they are bound to item, there's seemingly no way to get rid of them while keeping the item itself. Hopefully, regular enchanting techniques which you use yourself cannot accidentally produce such curses - but you may come",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.2": "across items bearing them when exploring ancient ruins and dungeons.<br2/>Their effects vary, but none are quite beneficial - any cursed enchantment presents significant drawback to using",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.3": "the item that bears it. Under normal circumstances, they would be just an annoyance for you to avoid. However, now that you bear Ring of the Seven Curses, there are ways you can manipulate them and even benefit from them, inaccessible to others.<br2/>This scroll, being infused with concentrated wickedness of the Twisted Heart, presents one such possibility. For every curse that every item of your equipment bears, it boosts",
+  "book.enigmaticlegacy.entry.cursed_scroll.page.4": "your attack damage, mining speed and regenerative powers of any kind. The effect is sure negligible with only one or two curses, but if you are not afraid to take a little more, it can add up to enormous power.<br2/>The equipment that affects this scroll includes armor, items in both hands, and any wearables alike charms or rings, including even this same scroll itself when it is equipped.",
+
+  "book.enigmaticlegacy.entry.avarice_scroll.name": "Pact of Infinite Avarice",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.1": "One another relic harnessing the boundless strength of the Seven Curses, this elegant scroll is designed to fulfill the boundless inner greed you so carefully conceal within your soul.<br/>Its primary effect is an ability to confuse minds of the creatures you trade or barter with, into misguessing true price and benefit of the deal... much in your favor.",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.2": "Piglins seem to be most affected by this ability, with their helpless affection by gold. Not only this allows the scroll to overcome the effect of the Second Curse and render them neutral in your regard, as they normally are",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.3": "towards anyone who bears enough golden equipment on them, but it also makes bartering with those creatures about twice as beneficial on average, allowing you to get anywhere from normal item quantity to three times the quantity in exchange from any single barter.<br2/>Villagers are also affected by this scroll's ability, even though not as much as Piglins are - stable 35<percent/> discount on every trade is about as much",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.4": "as you can get from their little avid person.<br2/>Apart from this, you also get a slight chance of having an entire Emerald materialize into existence right from within your avaricious dreams whenever you happen to slay any living creature, and <&l>+1 Fortune Level<clear/> which will doubtlessly help you get your hands on some more riches anytime you feel like descending into the mines.",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.5": "Just don't let that greed of yours take over your mind, and you'll be fine.",
+
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.name": "Ignorance Curse",
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.page.1": "When your period reaches a certain stage, experience may not be very useful except for being used for others, but now, through the power of curse, the nature of this scroll has undergone a huge change.<br2/>The greedy curse of ignorance expands the hunting range of the scroll and devours most of the experience gained, leaving you with very little.",
+  "book.enigmaticlegacy.entry.cursed_xp_scroll.page.2": "Of course, the benefits brought by curse should not be underestimated, greatly enhancing your combat abilities. And please remember that the curse is always waiting for chances. When you are most vulnerable, it will take everything away.",
+
+  "book.enigmaticlegacy.entry.thunder_scroll.name": "Scroll of Thunder",
+  "book.enigmaticlegacy.entry.thunder_scroll.page.1": "Although the Will of Ocean can partly control the lightning, this is ultimately only indirect control and not fast enough.<br2/>We use the divine power to write spells that resonate with lightning onto scrolls, using spellstone as the foundation and swords as the medium to release the power. During the battle, this scroll will drive you to use sweeping attacks",
+  "book.enigmaticlegacy.entry.thunder_scroll.page.2": "to expand the target of lightning. At the same time, electric attacks can also make it easier for you to penetrate the influence of armor, allowing you to better face high armor or group enemies.",
+
+  "book.enigmaticlegacy.entry.blessing_scroll.name": "Scroll of Miracles",
+  "book.enigmaticlegacy.entry.blessing_scroll.page.1": "Pure and flawless gold — a symbol of light, a symbol of hope, and a symbol of miracles.<br2/>This scroll grows alongside your Luck, allowing you to dodge incoming attacks, and when you cannot, it can still effectively resist damage. In addition, this scroll grants an additional chance for a critical hit with every attack you make. Under certain",
+  "book.enigmaticlegacy.entry.blessing_scroll.page.2": "circumstances, sufficient crit chance can bring about a qualitative change.<br2/>Of course, usually, obtaining Luck does not seem so easy. May this item bring about the miracle you desire.",
+
+  "book.enigmaticlegacy.entry.berserk_emblem.name": "Mark of the Berserk",
+  "book.enigmaticlegacy.entry.berserk_emblem.page.1": "It's no surprise how many fear death, for death lies in the center of web of all terrors. But for those who chose to bear the great curse, fear is unforgivable weakness.<br2/>With the power of Twisted Heart, as well as all seven curses combined, you can forge this emblem. It will help you flip the tables in your favor - the closer you'd stand to the",
+  "book.enigmaticlegacy.entry.berserk_emblem.page.2": "brim of imminent demise, the greater fury and courage will fulfill you, forcing to fight your way out no matter the circumstances, until the last breath.",
+
+  "book.enigmaticlegacy.entry.enchanter_pearl.name": "Enchanter's Pearl",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.1": "Among many ways you can harness the power of Wither's soul, there is this truly precious pearl, capable of breaking the limits you usually have to cope with when working with Enchanting Table.<br2/>First, it allows you to once and for all forget about having to run to the table twice anytime you want to enchant something, only",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.2": "because you forgot to bring some Lapis with you the first time. Instead of using Lapis Lazuli, the pearl draws power from within the Ring of the Seven Curses to use it as catalyzer for enchanting process. As a result, the",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.3": "amount and power of enchantments you will be getting when enchanting anything are significantly higher on average than with normal enchanting.<br2/>This process also allows to achieve what was thought to be impossible before - produce unique treasure enchantments on your gear, such as Mending, right within that Enchanting Table of yours. Unfortunately, there also is a chance you will get some curses instead,",
+  "book.enigmaticlegacy.entry.enchanter_pearl.page.4": "which you normally wouldn't have gotten, so this latter ability is somewhat of a double-edged sword.",
+
+  "book.enigmaticlegacy.entry.forger_crystal.name": "Flawless Forging",
+  "book.enigmaticlegacy.entry.forger_crystal.page.1": "Once you possess the Crystal, you can further upgrade the Forger Gem.<br2/>After the upgrade, your masterful forging techniques ensure that you will never damage an anvil in the slightest, while still being able to draw on the gem's energy to greatly reduce costs.",
+  "book.enigmaticlegacy.entry.forger_crystal.page.2": "In addition, this accessory also allows you to craft certain unbreakable creations, though this requires two identical brand-new tools and a large amount of experience.<br2/>Under the Resonance of",
+  "book.enigmaticlegacy.entry.forger_crystal.page.3": "Redemption, this gem can also harness the power of unbreakability to prioritize pulling you free from the predicament of death.",
+
+  "book.enigmaticlegacy.entry.scorched_charm.name": "Charm of Scorched Sun",
+  "book.enigmaticlegacy.entry.scorched_charm.page.1": "To purify the power of flames, in addition to protection, we also need more auxiliary abilities.<br2/>Unlike Frost Walker, this charm allows you to walk directly on lava without the need to transform it into other strange objects, making it easier for you to travel in the Nether.",
+  "book.enigmaticlegacy.entry.scorched_charm.page.2": "In addition, with the power of ichor, this charm has awakened some blessings from ancient times, which can turn the heat in lava into the driving force of life. And the blessing itself seems to be called the 'Seven Suns'.",
+
+  "book.enigmaticlegacy.entry.earth_promise.name": "Promise from The Earth",
+  "book.enigmaticlegacy.entry.earth_promise.page.1": "Whenever you watch the heart of the earth gradually break up in your hand, do you feel excited inside? The mournful cry from the depths of the earth has never become a lingering sound in your ears. But when the power of the cosmic resonates with the heart of the earth in your hands, you seem to have re recognized the true power from the earth.",
+  "book.enigmaticlegacy.entry.earth_promise.page.2": "The earth promise to provide protection and try to block those deadly injuries, but the gold material does not have such high tolerance, so it is important to pay attention to whether this blessing ring is in complete form.",
+
+  "book.enigmaticlegacy.entry.desolation_ring.name": "Burden of Desolation",
+  "book.enigmaticlegacy.entry.desolation_ring.page.1": "You can scarce comprehend presence imposed upon reality by Heart of the Abyss, but, as you have recently discovered, comprehension is not necessary for the ability to make use of it. Among few equally wonderful and terrible things that can draw power from it, there is this ring - even more nightmarish, perhaps, than Ring of the Seven Curses, in its",
+  "book.enigmaticlegacy.entry.desolation_ring.page.2": "unnameable nature.<br2/>It offers to conveniently fulfill your gnawing desire to set yourself free of necessity to endlessly slaughter creatures that could once tolerate your presence,",
+  "book.enigmaticlegacy.entry.desolation_ring.page.3": "but have lost such ability soon as you submitted yourself to the burden of Seven Curses... By erasing them from the very existence surrounding you.<br2/>The cost of such reality-bending power is perilous, however, as should you decide that you desire it - The world will treat you with cold indifference.. And as you know by now, void can be more unbearable than even most frightening, ever-present threat...",
+
+  "book.enigmaticlegacy.entry.dimness_charm.name": "Proof of Dimness",
+  "book.enigmaticlegacy.entry.dimness_charm.page.1": "You have been surrounded by curses for too long—so long that \"dimness\" is no longer a loss, but a selection.<br2/>This proof grants no absolution from the curse. It merely teaches the curse to coexist with you—so that the rest of the Abyssal creations no longer use the remnant of your \"uncursed time\" as a threshold to shut you out.",
+  "book.enigmaticlegacy.entry.dimness_charm.page.2": "Wear it, and you are no longer a prisoner of the curse, but an envoy of the Abyss. All that is scattered throughout the Abyss will acknowledge you because of this dim proof. <br2/>The Abyss has accepted your",
+  "book.enigmaticlegacy.entry.dimness_charm.page.3": "existence, and reveals to you the greater power of its creations.<br2/>With this as your warrant, you seem able to glimpse a corner of the endless Abyss—and the depths and mysteries that slumber within.",
+
+  "book.enigmaticlegacy.entry.violence_scroll.name": "Curse of Violence",
+  "book.enigmaticlegacy.entry.violence_scroll.page.1": "In the endless slaughter, the pleasure brought by violence makes you linger. At this moment, the Scroll of Thousand Curses extends an invitation to you — carry the power of the curse, and rise to the peak together with the abyss.<br2/>Your thirst for violence takes tangible form in battle. Every strike you deliver yearns to be faster and farther, leaving",
+  "book.enigmaticlegacy.entry.violence_scroll.page.2": "your enemies no chance to breathe. The Curse of Mania clings to you and makes its demands, and battle itself is its most bountiful offering. The pain of wounds will not make you flinch — it will only let your fury accumulate and your",
+  "book.enigmaticlegacy.entry.violence_scroll.page.3": "counterattacks grow ever more ferocious. You may also press it upon other creations, devouring the curses they bear — every curse consumed becomes ever-heavier violence in your hands.<br2/>As the ascension of the Thousand Curses and the Devoured Malignancy, this object still holds its thirst for curses. Satisfy it. It will not mistreat you.",
+
+  "book.enigmaticlegacy.entry.chaos_elytra.name": "Arrogance of Chaos",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.1": "Since the Heart of the Abyss is in hand, why not set your gaze upon the sky?<br2/>With the craftsmanship of the Majestic Elytra as its bones and more evil, more powerful materials as its flesh, these elytra are made to dominate the sky. With the power of the Ender and the stars, tear through the firmament and look down upon the creatures",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.2": "crawling upon the earth.<br2/>And when the gathered force pours down, when you plummet from the sky — chaos and evil descend with you. The impact, with your will as its hammer and anvil, sends all within",
+  "book.enigmaticlegacy.entry.chaos_elytra.page.3": "reach flying and crushes them; and the backlash of the fall, the strikes from behind, the shock of collision — all are borne by these elytra in your stead.<br2/>From sky to earth, your descent is evil itself, bringing impact to the ground and plunging all into chaos.",
+
+
+
+  "book.enigmaticlegacy.category.relics.name": "Artifacts",
+  "book.enigmaticlegacy.category.relics.desc": "Countless relics are scattered across this world, many forgotten in ages, others - persisted in legends...<br2/>And as both explorer and conqueror, they just so happen to be your primary point of interest, as they are keys for reaching unimaginable power, and signs that may lead you to the answers you seek.",
+
+  "book.enigmaticlegacy.entry.enigmatic_amulet.name": "Enigmatic Amulet",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.heading.1": "The Amulet",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.1": "When you first stepped into this world, you discovered this thing conveniently lying in your pockets, with no clues to where it came from, nor why it ended up in your possession.<br2/>The vivid stone encased in its core kept shifting, irradiated from within, as if alive - one truly charming sight to behold. After short examination, you've found an inscription carved",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.2": "on other side, consisting of a single name: \"<&4><&l><playername>$(clear)\".<br2/>You tried to examine its structure and how it could possibly be replicated, but so far with no success. It appears as if this thing does not belong to this world at all, forged and brought here by power that remains beyond",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.3": "your understanding.<br2/>When bearing it, you feel a little stronger than you do otherwise.<br2/>It appears to be not its only useful property, however. Should your flesh get torn asunder, unable to contain soul anymore - and the amulet opens the rift to unknown space, containing all items you would've otherwise dropped on the ground within it, including the amulet itself.",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.4": "In place of your death you would find a thing that appears to be a key connected to that rift, one you dubbed Extradimensional Vessel. Unlike normal items, Vessel appears to be completely indestructible and indifferent to any force, besides the one of godly nature, which you just so happen to possess a fraction of.<br2/>It floats around completely inert, until you attempt to approach it and interact with",
+  "book.enigmaticlegacy.entry.enigmatic_amulet.page.5": "it - then easily falls into your hands and breaks, releasing everything the unseen space it was linked with contained.",
+
+  "book.enigmaticlegacy.entry.enigmatic_eye.name": "Inscrutable Eye",
+  "book.enigmaticlegacy.entry.enigmatic_eye.heading.1": "The Eye",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.1": "An unexpected find among piles of treasure and junk, this eye have immediately consumed your attention with its distinguished unearthly form. You could not resist the temptation of curiosity, and have chosen to awake it from slumber that lasted many centuries at least, and perhaps even many millennia.<br2/>Creator of the eye have soon",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.2": "made himself known to you, and now that he is aware of your presence in this world - the eye itself is no longer necessary for him to observe and speak to you. He follows your footsteps since, remarking on things now and then. So far communication between you remains entirely unilateral, and thus it is hard",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.3": "to establish what he is, and what motive he has to scrupulously contemplate your every move.<br2/>What can be said for sure is that he is no stranger to the world you currently inhabit, nor to higher beings such as you. Most certainly he once walked these lands himself, but extent of his participation in their past history remains a mystery yet. Much as where he is now, why he have chosen to speak to you, and what",
+  "book.enigmaticlegacy.entry.enigmatic_eye.page.4": "expectations he places upon your journey.<br2/>For now, you can only hope that in time he will supply you with desired answers.",
+
+  "book.enigmaticlegacy.entry.unholy_grail.name": "Unholy Grail",
+  "book.enigmaticlegacy.entry.unholy_grail.heading.1": "The Grail",
+  "book.enigmaticlegacy.entry.unholy_grail.page.1": "After acknowledging so many legends about it, you were surprised to discover this relic just lying around in the midst of nameless ruins. Lost among worthless garbage and trinkets - as if there was nothing special to it.<br2/>It has proven to be just as useless as you did expect  from those legends, however. The Grail is always filled",
+  "book.enigmaticlegacy.entry.unholy_grail.page.2": "with water, no matter how much you drink from it, it would remain just as full as it was. But that water has a bitter taste of ashes, and is tainted and poisonous. Depending on how much you drink before realizing that, it will either leave you in heavily diseased state, or just kill after a short while.",
+  "book.enigmaticlegacy.entry.unholy_grail.page.3": "Might still be worth to keep it around as a unique trophy.",
+
+  "book.enigmaticlegacy.entry.void_stone.name": "Seal of Great Void",
+  "book.enigmaticlegacy.entry.void_stone.heading.1": "The Keystone",
+  "book.enigmaticlegacy.entry.void_stone.page.1": "One could expect the artifact bearing such a loud name to be anything... Anything, apart from inventory cleaner.<br2/>And yet, that still remains its primary, and probably the only real purpose. At least, beyond any arguing, it totally excels at it. This unique relic could be bound with one or few types of items or blocks. While remaining in your inventory,",
+  "book.enigmaticlegacy.entry.void_stone.page.2": "it will consume those items, in the way that depends on mode you've chosen. You only need a sample of the object, so that through simple manipulations to allow it to deliver you from all such objects... Or from their excess, at least.<br2/>You may seek and claim several more keystones",
+  "book.enigmaticlegacy.entry.void_stone.page.3": "if you require, adjusting each of them exactly as you wish. The only practical drawback of this thing is that you can't remove only one item from the list of consumable ones - it's only possible to clear the list entirely if you wish to expel or displace something, so make your choices wisely.<br2/>For now, you have no idea where items absorbed by this relic are sent. You only know that they never come back...",
+  "book.enigmaticlegacy.entry.void_stone.page.4": "Fortunately, so far it haven't attempted to absorb parts of your body, and it's unlikely that the keystone can somehow interact with living matter at all.<br2/>Yet still, every touch to it awakens a vague anxiety within you.",
+
+  "book.enigmaticlegacy.entry.void_tome.name": "Tome of Void",
+  "book.enigmaticlegacy.entry.void_tome.heading": "Void",
+  "book.enigmaticlegacy.entry.void_tome.page.1": "This extraordinary book lies quietly in a corner of the overworld, waiting for those who crave knowledge to find its existence.<br2/>Once you open this ominous book, your brain seems to be connected to an endless void, with a large number of intangible things flooding into your mind, dispersing all perceptions and teasing every",
+  "book.enigmaticlegacy.entry.void_tome.page.2": "nerve. It seems like whispering to you about the mysterious arcane...<br2/>When you come to your senses, the book disappears, leaving only a sharp headache and a new understanding of the Arcane Scroll",
+
+  "book.enigmaticlegacy.entry.forbidden_fruit.name": "The Forbidden Fruit",
+  "book.enigmaticlegacy.entry.forbidden_fruit.heading.1": "The Fruit",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.1": "A rare relic that can be located among the treasures of ancient Bastions' remnants in the Nether, this fruit at first glance appears as nothing you could possibly want to bite. That appearance is not deceptive indeed - it has a horrendous taste of ash and rot, spiced up by exquisite oily bitterness. If you somehow can bear the screaming of your flavor receptors and",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.2": "consume it all, immediate effects are very likely to very kill you, so better prepare beforehand to cure your heavily diseased state somehow before there's no body left to cure.<br2/>After the immediate toxic influence ceases, however, long-term effects come into",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.3": "play. You will forever cease to experience hunger in any form, and therefore will be rendered unable to consume most regular types of food. Though this effect might seem beneficial, the price for it is permanent feeling of unsaturation and significantly slowed down health regeneration in any of its forms.<br2/>Be aware that once the fruit is consumed, there is no way to reverse those effects - they will persist upon you",
+  "book.enigmaticlegacy.entry.forbidden_fruit.page.4": "even in death, alike a sin that cannot be atoned.<br2/>Make your choices wisely.",
+
+  "book.enigmaticlegacy.entry.antique_bag.name": "Antique Book Bag",
+  "book.enigmaticlegacy.entry.antique_bag.heading": "Magic Book Bag",
+  "book.enigmaticlegacy.entry.antique_bag.page.1": "This is another mysterious relic that can be found in the midst of nameless ruins. It emits a faint magical light in its dim appearance, just like this ordinary cloth bag, but inside it there is a mysterious magical space.<br2/>But this relic seems to have its own temper, only reluctantly accepting when you put in a book.",
+  "book.enigmaticlegacy.entry.antique_bag.page.2": "However, miraculously, every time you store a book, some knowledge that does not belong to you immediately comes to mind. This can greatly save storage space and allow some items that are not working on their own to take effect.",
+
+  "book.enigmaticlegacy.entry.lore_inscriber.name": "Inscribing Lore",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.0": "Lore Inscriber",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.1": "The GUI",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.2": "Color Codes",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.3": "Font Codes",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.4": "Formatted Name",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.5": "Formatted Lore",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.6": "Formatted Lore",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.7": "Formatted Lore",
+  "book.enigmaticlegacy.entry.lore_inscriber.heading.8": "Lore Attachment",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.1": "The Architect's Inkwell is a wonderful tool for writing text. It can conjure colors vivid as the starlight, and symbols inscribed with it can never be erased, unless you completely destroy they surface they reside upon.<br2/>To actually make use out of it, you will first require to create Lore Fragment - special type of parchment that",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.2": "perfectly fits to contain your writings.<br2/>These fragments can store the text on their own, but you can transfer the writings you inscribed upon them on virtually any other item,",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.3": "conveying them to any human or demigod that may come to hold them in a way much more exquisite than primitive engravement.<br2/>Following pages contain more detailed usage instructions.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.4": "The inkwell allows to access GUI similar to the above.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.5": "Put your Lore Fragment in the input slot <&c><&l>(1)$(clear). You will then be able to spell desired name and lore in the text field <&c><&l>(3)$(clear) above it.<br2/>There is a number of special formatting codes that will not be included as a part of visible text, but will instead allow to affect color/font formatting of any following writing, or specify operation that you want to perform with the text line.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.6": "If you want your text line to be added as a lore line instead of item name, prefix it with \"<&5><&l>!$(clear)\". Every line of lore added has incremental index that defines its position among other lore lines. Indexing starts with <&l>0$(clear).<br2/>If you want to replace lore line at specific index, you can specify the index after \"<&5><&l>!$(clear)\" symbol. For instance, if you want to replace third lore line on the fragment with the line you're adding, prefix will",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.7": "look like \"<&5><&l>!2$(clear)\".<br2/>If you want to remove the last lore line added, simply enter \"<&5><&l>-!$(clear)\" in the text field. If you instead want to erase lore line at given index, specify that index right after the \"<&5><&l>-!$(clear)\". For instance, if you want to erase fifth line of lore, you will have to enter \"<&5><&l>-!4$(clear)\".<br2/>When you enter text line with no operational code as prefix, it will be used to rename the item.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.8": "Color and font codes, unlike operational codes, can be entered anywhere in the text field, and will apply their effect to all text that goes in the field after them. When using a color code, it will change color of all following text to the one it represents. If it is followed by another color code later, that last one will override the effect of all previous ones for everything that goes after it; this allows to use multiple colors for different words or parts of",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.9": "the text in the line. The last color code entered will always take effect over anything that follows it, until it is overridden by another color.<br2/>Font codes, on the other hand, do not override one another and thus can be stacked together with one another, and with color codes if specified after them. For instance, you can use \"<&5><&l>&4&l&o$(clear)\" to create <&4><&l><&o>Dark Red + Bolded + Italic$(clear) text style after it.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.10": "Font formatting holds effect until any color formatting is applied after it; any color codes that are applied later than font codes clear font formatting completely. Therefore, font formatting always must be specified after color formatting in case you wish to stack it on top of that.<br2/>Further are precise descriptions of color and font codes, that visually demonstrate their effect.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.11": "&1 - <&1>Dark Blue$(clear)<br/>&2 - <&2>Dark Green$(clear)<br/>&3 - <&3>Cyan$(clear)<br/>&4 - <&4>Dark Red$(clear)<br/>&5 - <&5>Purple$(clear)<br/>&6 - <&6>Orange$(clear)<br/>&7 - <&7>Light Gray$(clear)<br/>&8 - <&8>Dark Gray$(clear)<br/>&9 - <&9>Light Blue$(clear)<br/>&a - <&a>Lime$(clear)<br/>&b - <&b>Aquamarine$(clear)<br/>&c - <&c>Red$(clear)<br/>&d - <&d>Magenta$(clear)<br/>&e - <&e>Yellow$(clear)<br/>",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.12": "&k - <&k>Obfuscated$(clear)<br/>&l - <&l>Bold$(clear)<br/>&m - <&m>Strikethrough$(clear)<br/>&n - <&n>Underline$(clear)<br/>&o - <&o>Italic$(clear)<br2/>&r - Formatting Reset<br2/><br2/><br/>Further are certain examples that give an image of what can be achieved with formatting.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.13": "&6&lHellish Breaker",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.14": "!&5Dark and powerful.",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.15": "!&5I used to rule &6The World...",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.16": "!&1&lWhy&r &2&ndo&r &3&oI&r &4&mfeel&r &6&kpain",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.17": "Once you have completed inscribing writings upon your",
+  "book.enigmaticlegacy.entry.lore_inscriber.page.18": "Lore Fragment, you may combine it with any item in anvil, in order to transfer name and lore to that item. Doing so will always cost you exactly 4 levels of experience.<br2/>It is not neccessary that you define both custom name and lore - you can define only one of those. When attaching fragment with no custom name, original item's name will not be overwritten; when only name is present, its lore lines will remain untouched (if present).",
+
+  "book.enigmaticlegacy.entry.astral_fruit.name": "Celestial Fruit",
+  "book.enigmaticlegacy.entry.astral_fruit.heading.1": "The Fruit",
+  "book.enigmaticlegacy.entry.astral_fruit.page.1": "Though many have sought this relic, it appears that you are among the few who found. In fact, it was not even that hard at all. Though a journey itself was nothing short of a feat, once you have made your way to the End City and opened the first treasure chest - there it was, awaiting you.<br2/>It certainly has connection to Seven Curses, but you cannot",
+  "book.enigmaticlegacy.entry.astral_fruit.page.2": "begin to imagine how circumstances aligned in such a way that it was in that exact chest you have opened, and no other. Determinism was never among your favored beliefs, and yet... perhaps it was destiny?<br2/>At any rate, the taste is divine, and the ability it has",
+  "book.enigmaticlegacy.entry.astral_fruit.page.3": "to empower you to bear another ring is undeniably useful.",
+
+  "book.enigmaticlegacy.entry.ichor_bottle.name": "Bottle of Ichor",
+  "book.enigmaticlegacy.entry.ichor_bottle.heading.1": "The Bottle",
+  "book.enigmaticlegacy.entry.ichor_bottle.page.1": "Where exactly this so called \"blood of gods\" comes from is a question yet unanswered, and perhaps better left as such. Now that you have some at your disposal, however, you can consume it to increase your body's ability to channel arcane energies, allowing you to equip one more of those precious charms that magnify your abilities in one way or another.",
+  "book.enigmaticlegacy.entry.ichor_bottle.page.2": "The relic of such rarity is almost impossible to find, and you cannot help but wonder how it happened that one ended up in your hands. Perhaps, you were drawn together by your divine nature, or perhaps some greater power directed you towards it?..",
+
+  "book.enigmaticlegacy.entry.the_necklace.name": "The Necklace",
+  "book.enigmaticlegacy.entry.the_necklace.heading.1": "The Necklace",
+  "book.enigmaticlegacy.entry.the_necklace.page.1": "The lightless necklace is placed somewhere in the world, and only adventurers with sufficient experience can discover its existence.<br2/>The necklace is not merely a simple accessory — it is more like a form of communication between you and the gods, or rather — like a ritual. Offer up to the necklace all that you seek, let it witness the",
+  "book.enigmaticlegacy.entry.the_necklace.page.2": "various trials and experiences, and the necklace will fulfill your wishes; you may make your choices freely.<br2/>What is wondrous is that the necklace has an additional preference for Hearts of the Earth. As the aspect of the necklace that understands the world, please choose the Heart",
+  "book.enigmaticlegacy.entry.the_necklace.page.3": "of the Earth in your hands carefully; consider why you have come, and also consider the necklace's own bright essence.",
+
+  "book.enigmaticlegacy.entry.guardian_heart.name": "Heart of the Guardian",
+  "book.enigmaticlegacy.entry.guardian_heart.heading.1": "The Heart",
+  "book.enigmaticlegacy.entry.guardian_heart.page.1": "Ocean Monuments, along with countless Guardians that patrol them within and outside, stand among the greatest mysteries of this world.<br/>And themselves Guardians present a lot more immediate interest than submerged halls and corridors, filled with nothing but water and darkness apart from those protecting this abandoned domain.",
+  "book.enigmaticlegacy.entry.guardian_heart.page.2": "This relic seems to be a living heart, teared from the body of one of the Elder Guardians, which in turn seem to be particularly ancient and powerful variation of guardian species. They could sense you approaching their home long before you even submerged yourself under the ocean's surface where it was located,",
+  "book.enigmaticlegacy.entry.guardian_heart.page.3": "and have repeatedly cursed you with almost completely disability to break blocks, thus effectively preventing you from breaking your way into the walls of the monument and carving your own path among them.<br2/>This heart appears to be the source of their senses and power that allowed to cast such curse on you. It resonates with the twisted energies of Ring of the Seven Curses, which was why you",
+  "book.enigmaticlegacy.entry.guardian_heart.page.4": "were able to obtain it alive and intact.<br2/>With Heart of the Guardian at your disposal, regular Guardians are not only rendered neutral towards you, but also prioritize dispatching potential threats close enough to you, monsters and alike. Reason of such respect remains a mystery, but perhaps the power of the heart has much greater connection to them and influence on their minds than Elder Guardians",
+  "book.enigmaticlegacy.entry.guardian_heart.page.5": "who possess such hearts, especially granted that it's now empowered by Seven Curses that you bear. This assumption however raises many unanswered questions about origins of those hearts, as well as origin of Guardians themselves.<br2/>Another heart's ability is that when you carry it around on your hotbar or hold in your hand, turning your sight upon the monster close enough to you will cause the heart to",
+  "book.enigmaticlegacy.entry.guardian_heart.page.6": "conjure a curse which will befall that monster. Normally it doesn't seem capable of producing powerful curses, as even Elder Guardians themselves couldn't do much more with its power to you than just slow you down. But sheer power of the Seven Curses infuses heart with much greater ability, so instead of mild debuff the mind of affected monster will be manipulated and forced to turn against one of its kind, while body will be temporarily",
+  "book.enigmaticlegacy.entry.guardian_heart.page.7": "empowered to aid in such betrayal. Monsters surrounding enraged one will also be affected by the curse, forced to forget what they were doing and turn against the one it befell.<br2/>It should be noted that primary target of the curse will return to regular state of mind after having killed whoever it was forced to attack. Same goes for monsters that turn against cursed one - if they succeed in slaying it,",
+  "book.enigmaticlegacy.entry.guardian_heart.page.8": "they will return to their normal monster activities, with those activities likely being trying to kill you. Active ability of the heart will not work at all if monster you choose to turn your sight upon doesn't have any other monsters it could see within close proximity.<br2/>This ability has considerable cooldown, so don't expect it alone will save you from crowd of Zombie Piglins chasing you - better put as much distance.",
+  "book.enigmaticlegacy.entry.guardian_heart.page.9": "as you can between yourself and them while they are busy resolving inner conflict in their group.",
+
+  "book.enigmaticlegacy.entry.spellstones.name": "Spellstones",
+  "book.enigmaticlegacy.entry.spellstones.page.1": "Spellstones are different enough from most other relics you may discover.<br2/>They are the source and vessels of powerful elemental magic, bestowing their bearers powers beyond human reach. In modern times, there is no known ways to recreate them - origin of spellstones falls back to the first moments of creation, when insane energies",
+  "book.enigmaticlegacy.entry.spellstones.page.2": "were released into the previously cold and dark nothingness. Interacting, fighting and consuming each other, bringing an absolute chaos. In that chaos they were born, encapsulating it in form stable enough to survive eons. Eons upon eons, until your advent...<br2/>By now, it's impossible to come across one naturally. It seems all of them were located and claimed by ancient civilization that now ceased to exist,",
+  "book.enigmaticlegacy.entry.spellstones.page.3": "leaving behind only the ruins of their creations.<br2/>And among those ruins they lie, awaiting some brave explorer to harness their power.",
+
+  "book.enigmaticlegacy.entry.golem_heart.name": "Heart of the Golem",
+  "book.enigmaticlegacy.entry.golem_heart.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.golem_heart.page.1": "Probably among the easiest spellstones to come by, since it could potentially be found nearly anywhere among countless abandoned dungeons and mineshafts of the Overworld. But foolish would be the one who underestimates its power.<br2/>Associated with element of the earth itself, this spellstone isn't as whimsy and exquisite",
+  "book.enigmaticlegacy.entry.golem_heart.page.2": "as other ones in what it does, instead helping its bearer to focus and withstand brute force. It makes their skin as tough as steel, resisting high pressures, cutting and penetrating much better than normal flesh.<br2/>The effects of the Heart manifest themselves to their",
+  "book.enigmaticlegacy.entry.golem_heart.page.3": "full extent when its bearer has no other armor burdening them, turning their hide into armor of its own.",
+
+  "book.enigmaticlegacy.entry.blazing_core.name": "Blazing Core",
+  "book.enigmaticlegacy.entry.blazing_core.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.blazing_core.page.1": "Among the blazing wastes and seething oceans of lava stretching over blasted reaches of the Nether, among the cries of souls torn apart and forgotten, and ashes that any attempt to lay claim and rule over these wastes were reduced to, there's no surprise to come across the spellstone that embodies element of the fire itself.",
+  "book.enigmaticlegacy.entry.blazing_core.page.2": "Blazing Core grants you anything you may need to survive the extreme heat of the underworld. Fire and lava will be rendered completely harmless to you, although temporarily; and, to an extent, flames will protect you from those who tries to attack you... Well, maybe not protect, but at least help to deliver your instant vengeance.",
+
+  "book.enigmaticlegacy.entry.ocean_stone.name": "Will of the Ocean",
+  "book.enigmaticlegacy.entry.ocean_stone.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.ocean_stone.page.1": "Perfect relic to possess if you wish to explore, or perhaps even inhabit the darkest depths of boundless seas covering the Overworld's surface.<br2/>Having claimed one of these lying around among the sunken ruins, you may find yourself much stronger in water than you are on dry land. Breathing that water as easy as air,",
+  "book.enigmaticlegacy.entry.ocean_stone.page.2": "swimming trough it quicker than you could ever run on earth, seeing through it clearer than you could see the world's surface even in brightest of the days. If anything within the ocean's depths still remains hostile to you, it will find itself powerless and terrified before your being.",
+  "book.enigmaticlegacy.entry.ocean_stone.page.3": "And if you ever find yourself too far from any pool of much needed liquid... With little experience sacrificed, you can make the skies cry for you.<br2/>Might not be as useful as having an actual pond at your disposal, but this is certainly the power even gods would account for.",
+
+  "book.enigmaticlegacy.entry.angel_blessing.name": "Angel's Blessing",
+  "book.enigmaticlegacy.entry.angel_blessing.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.angel_blessing.page.1": "This spellstone can be found within ruins of ancient temples, those that served purpose you know not. Figuring out the purpose of the Angel's Blessing, however, proven to be much less complicated task.<br2/>It grants you powers associated with element of the air, bending winds to blow away arrows coming at you, or saving your legs from being",
+  "book.enigmaticlegacy.entry.angel_blessing.page.2": "broken in harsh fall, or helping push you towards destination you might not be able to reach with sheer power of your muscles alone. Or all at once, if you wish.<br2/>Its active ability is most useful when you jump before using it, as momentum that spellstone generates adds up",
+  "book.enigmaticlegacy.entry.angel_blessing.page.3": "to your current velocity, thus allowing you to perform really long or high jumps.<br2/>You find its close presence somewhat calming, for reasons you cannot explain.",
+
+  "book.enigmaticlegacy.entry.eye_of_nebula.name": "Eye of Nebula",
+  "book.enigmaticlegacy.entry.eye_of_nebula.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.eye_of_nebula.page.1": "Found among strange, enigmatic lands of The End, this spellstone is overfilled with enderic energies, associated with traits of dimension itself.<br2/>When bearing it, you will possess abilities similar to that of the enderman, being able to teleport to your victims from seemingly nowhere in an instant of an eye. At times you will also warp away",
+  "book.enigmaticlegacy.entry.eye_of_nebula.page.2": "from incoming attacks, evading them completely.<br2/>Over that last ability you possess no control however, and it may occasionally play against you rather than in your favor.",
+
+  "book.enigmaticlegacy.entry.void_pearl.name": "Pearl of the Void",
+  "book.enigmaticlegacy.entry.void_pearl.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.void_pearl.page.1": "There is something more to The End, apart from The End itself. It is a place where you can come face to face with something much darker and mysterious - the Great Void lying below countless islands floating above it.<br2/>It appears to be a place full of... void, really. Even air ceases to exist down there, for whatever reason, and all",
+  "book.enigmaticlegacy.entry.void_pearl.page.2": "life that may be foolish enough to wander close to one of these islands' edge and fall over is consumed, meeting its imminent demise in dark nothingness.<br2/>Perhaps, though, that void isn't as empty after all. This pearl has properties so closely associated with it, ones that",
+  "book.enigmaticlegacy.entry.void_pearl.page.3": "do not align with any other element, as if Void was an element in its own right.<br2/>It must be assumed then that this spellstone was once originated from it, though you have no idea how something could possibly take journey into its depths, and return alive.",
+
+  "book.enigmaticlegacy.entry.forgotten_ice.name": "Forgotten Ice Crystal",
+  "book.enigmaticlegacy.entry.forgotten_ice.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.forgotten_ice.page.1": "When it comes to Spellstones, names that represent flames, void, and so on will occupy people's minds, but in the distant snowy plains, there is still a force waiting for you to excavate.<br2/>This spellstone awakens the power of freezing, and the frozen air slows down the fast-moving things around it. At the same time, the abilities",
+  "book.enigmaticlegacy.entry.forgotten_ice.page.2": "of Frost walker and Freezing are also included in this spellstone.<br2/>But the power of frost goes beyond that. This magic stone allows you to discover various flaws that exist in frozen creatures. But like the Will of the Ocean, you should realize that flames are still deadly.",
+
+  "book.enigmaticlegacy.entry.revival_leaf.name": "Revival Leaves",
+  "book.enigmaticlegacy.entry.revival_leaf.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.revival_leaf.page.1": "Another unique spellstone that gathers the power of nature can also be found in the ancient jungle temple.<br2/>This spellstone can provide the power of natural: enhance your vitality, slowly restore your health, and immunize you against some minor adverse effects and reasonably regulate bodily functions to make effects last longer.",
+  "book.enigmaticlegacy.entry.revival_leaf.page.2": "In addition, it can also extract the deadly part from nature, leaving your hands stained with toxins. This can also resonate with crops, make surrounding crops grow more vigorously.<br2/>However, it should also be noted that besides flames, sharp arrows can easily pierce you.",
+
+  "book.enigmaticlegacy.entry.lost_engine.name": "Lost Engine",
+  "book.enigmaticlegacy.entry.lost_engine.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.lost_engine.page.1": "When you discover this spellstone, it still silently drives in the corner.<br2/>This ancient spellstone, with engine energy from the old era, can enhance your mobility and resistance, allowing you to increase your power by almost four times after squatting, while also being able to jet air to reduce the impact of gravity. Although it",
+  "book.enigmaticlegacy.entry.lost_engine.page.2": "makes your footsteps heavier, it also greatly increases the critical damage. The rhythm of the engine seems to resonate with the golems around it, which you think is great, especially in keeping the Shulker in neutral.<br2/>Like the Heart of the Golem, magic remains deadly.",
+
+  "book.enigmaticlegacy.entry.illusion_lantern.name": "Soul Lantern of Illusion",
+  "book.enigmaticlegacy.entry.illusion_lantern.heading.1": "The Spellstone",
+  "book.enigmaticlegacy.entry.illusion_lantern.page.1": "In a corner of the Nether, this lamp flickers with a faint light, and you can feel countless vengeful souls lingering around.<br2/>Although there was soul fire burning, it never felt the temperature inside, and even felt a chill emanating from it. So this magic stone will allow you to blend into the environment of the undead,",
+  "book.enigmaticlegacy.entry.illusion_lantern.page.2": "while also being more sensitive to brightness.<br2/>The overlapping of virtuality and reality also gives you higher resistance to penetrating damage, allowing you to divide the virtual shadow possession and share the damage. But does this soul lantern exist, perhaps all of this is just your imagination?",
+
+  "book.enigmaticlegacy.entry.etherium_core.name": "Etherium Core",
+  "book.enigmaticlegacy.entry.etherium_core.page.1": "Because Etherium is so scarce, cases of it combining with spellstones seem hard to find. But with the ability to synthesize it yourself, fusing the two together yields this spellstone specialized in physical defense.<br2/>This spellstone greatly energizes the surrounding Etherium energy, granting you stronger protection. But that",
+  "book.enigmaticlegacy.entry.etherium_core.page.2": "is not all — the spellstone core also grants the shield a new ability: it records each instance of damage you receive, converting and accumulating it, and on your next attack, channels all that",
+  "book.enigmaticlegacy.entry.etherium_core.page.3": "power into a single strike to pay it back in full.<br2/>Moreover, unlike other spellstones, pure Etherium power seems to have no weaknesses — feel free to use it with confidence.",
+
+  "book.enigmaticlegacy.entry.the_cube.name": "Non-Euclidean Cube",
+  "book.enigmaticlegacy.entry.the_cube.page.1": "Many of those who laid their claim on six mighty spellstones have pondered the possibility to, perhaps, somehow combine their powers into an artifact of might never before witnessed. Many have tried, and many have failed... Until now.<br2/>At last, you discovered a way to achieve such a feat. With power of the cosmos manifest in your hands, you may force",
+  "book.enigmaticlegacy.entry.the_cube.page.2": "elements into such form that defies reality itself. The pinnacle of your exploration and research, it will become a symbol of your superiority over any mortal creature that ever walked the lands of three great worlds.",
+  "book.enigmaticlegacy.entry.the_cube.page.3": "With its innumerable powers, even death you shall now transcend... For insofar as this cube will last forever, you are in the presence of immortality.",
+
+  "book.enigmaticlegacy.entry.ascension_amulet.name": "Amulet of Ascension",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.1": "By now, you are aware that Enigmatic Amulet in your possession is not unique, and in fact such a thing is granted to many other demigods beyond your time and space. There seems to exist a few variations of it, with different colors and different powers. What exactly determined the color in your current possession is unknown, but they all seem to mean",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.2": "something and be connected in some way.<br2/>With power contained within Heart of the Cosmos you can transform your amulet into the form of unwitnessed might and ambition. Proudly named Amulet",
+  "book.enigmaticlegacy.entry.ascension_amulet.page.3": "of Ascension, it will grant you abilities of all possible colors...<br2/>Fate may have decided the beginning of your existence in this realm, but the end of it is yours to shape.",
+
+  "book.enigmaticlegacy.entry.redemption_amulet.name": "Amulet of Radiance",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.1": "Perhaps your amulet will have better choices in the future, but in the current situation, using a Sacred Spirit Crystal to transform it is the most suitable option.<br2/>It discards its originally feeble attributes and changes the brilliant color of the gem within, turning it into a golden radiance that provides more potent Luck and damage",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.2": "reduction. At the same time, charging up before an attack is no longer solely for increasing the damage of the next strike, but becomes a stance that balances offense and defense — a preparation that, while increasing damage,",
+  "book.enigmaticlegacy.entry.redemption_amulet.page.3": "also charges up defense against the next incoming hit.<br2/>If you can awaken its redemptive essence, this amulet will also help you resist the intrusion of all damage from unknown sources. Were it not for its presence, nothing could intrude.",
+
+  "book.enigmaticlegacy.entry.eldritch_amulet.name": "Testament of Contempt",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.1": "Though Amulet of Ascension is perfected and pure in its form, it may yet be empowered further. At the cost of sacrificing the purity, sure, but why would a cursed being such as you fret over this loss anyway?<br2/>The jumble of flesh known as Heart of the Abyss will happily latch onto your amulet, corrupting it into such a",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.2": "twisted form that defies description. Once vivid, elegant stone at its core is replaced with a glossy, onyx-like eye, gazing upon you and the world alike with uneasy implication and unknowable intent. Even madman would deny",
+  "book.enigmaticlegacy.entry.eldritch_amulet.page.3": "this abomination the touch to himself, but you welcome it upon your neck. For whereas madman is a victim of his own delusional perception of the world, you see it now for what it is...<br2/>And it is much more terrible than all the eyes of infinite abyss.",
+
+
+
+  "book.enigmaticlegacy.category.brewing.name": "Brewing",
+  "book.enigmaticlegacy.category.brewing.desc": "Though it was quite popular among human mages of the former eons, many demigods underlook the power of potion brewing, considering it not worth extensive investigation and all the bothering with ingredients.<br2/>But for those willing to give what it takes, potions can become the most powerful tools at their disposal.",
+
+  "book.enigmaticlegacy.entry.recall_potion.name": "Potion of Recall",
+  "book.enigmaticlegacy.entry.recall_potion.heading.1": "The Potion Brewing",
+  "book.enigmaticlegacy.entry.recall_potion.page.1": "Journeying into the unknown lands is always somewhat interesting and exciting. Journeying back home from those lands, covering the route you once already taken - usually not nearly as much.<br2/>But having this potion at a hand can help you skip that boring part of covering all the distance on the way back, as it instantly teleports you",
+  "book.enigmaticlegacy.entry.recall_potion.page.2": "back home when you drink it. Or, well, at least to a place you can technically call home.<br2/>If you don't have one, you will instead end up somewhere around the place where your",
+  "book.enigmaticlegacy.entry.recall_potion.page.3": "journey across this world's lands has first started. Though you cannot be sure where exactly you will end up, apart from knowing it's somewhere close to that place.<br2/>The potion takes effect regardless of the distance that separates you and your destination, and regardless of whether you even are in the same dimension.",
+
+  "book.enigmaticlegacy.entry.wormhole_potion.name": "Potion of Wormhole",
+  "book.enigmaticlegacy.entry.wormhole_potion.heading.1": "The Potion Brewing",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.1": "Venturing through the world alongside others is also an important way to experience it. But people often have different goals and destinations, and at such times, pinpointing other companions in the vast world is truly a difficult task.<br2/>However, through the mutation caused by a fermented spider eye, the Recall Potion originally meant for returning",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.2": "home has become a Wormhole Potion capable of teleporting to others. But it is worth noting that the Wormhole Potion only records who took it down from the brewing stand, so before parting ways",
+  "book.enigmaticlegacy.entry.wormhole_potion.page.3": "with your friends, don't forget to hand over the potion in your possession.",
+
+  "book.enigmaticlegacy.entry.twisted_potion.name": "Potion of Twisted Mercy",
+  "book.enigmaticlegacy.entry.twisted_potion.heading.1": "The Potion Brewing",
+  "book.enigmaticlegacy.entry.twisted_potion.page.1": "With the power of the Twisted Heart you can now mutate the essence of Potion of Recall, providing it with a new purpose.<br2/>Potion of Twisted Mercy, as you call it, will permit you to warp back to wherever exactly your last death occurred, and hopefully recollect your possessions along with a part of your soul you have",
+  "book.enigmaticlegacy.entry.twisted_potion.page.2": "probably left there. Beware, however, for such opportunity comes at a cost - as soon as teleportation is complete you will find yourself almost dead again, and it may not be long before whatever killed you",
+  "book.enigmaticlegacy.entry.twisted_potion.page.3": "last time gets you once more.",
+
+  "book.enigmaticlegacy.entry.bless_potion.name": "Potion of Purification",
+  "book.enigmaticlegacy.entry.bless_potion.heading.1": "The Potion Brewing",
+  "book.enigmaticlegacy.entry.bless_potion.page.1": "Dissolve a Pure Heart in honey to obtain a fine remedy, though a curse still stirs within it.<br2/>This potion attempts to clear all negative effects you have and converts them into Pure Resistance based on their amplifiers.",
+  "book.enigmaticlegacy.entry.bless_potion.page.2": "So please do not drink it casually when you have no negative effects — otherwise, you would be better off simply enjoying the flavor of honey...",
+
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.name": "Bottle of Penance",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.heading.1": "The Potion Brewing",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.1": "By combining an ominous power with Ichor, you can feel the Nether slowly responding to this force.<br2/>The Nether also has mysterious guardian spirits that restore creatures to life when they are on the brink of death, granting them lasting protection until they return to the proper course of their existence. But under the",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.2": "erosion of the curse, the guardian spirits not only abandoned their original duty, but even turned toward targets that should never have been protected.",
+  "book.enigmaticlegacy.entry.ichor_curse_bottle.page.3": "Now all of this is long gone, but believe that after drinking this potion, you will glimpse those flickers of the past — and feel remorse because of those gleaming, unknown figures.",
+
+  "book.enigmaticlegacy.entry.haste_potion.name": "Potion of Haste",
+  "book.enigmaticlegacy.entry.haste_potion.heading.1": "Brewing the Potion",
+  "book.enigmaticlegacy.entry.haste_potion.heading.2": "Extending Duration",
+  "book.enigmaticlegacy.entry.haste_potion.heading.3": "Strengthening Effect",
+  "book.enigmaticlegacy.entry.haste_potion.heading.4": "Splash Version",
+  "book.enigmaticlegacy.entry.haste_potion.heading.5": "Lingering Version",
+  "book.enigmaticlegacy.entry.haste_potion.page.1": "A type of potion that isn't as widely known as usable as common set.<br2/>Practical applications it can have are fairly obvious. It is mostly useful for long mining sessions, as it allows to tear through rocks and dirt at much faster rate. Besides that, however, it might prove to also be somewhat usable in combat, as it also makes your attacks",
+  "book.enigmaticlegacy.entry.haste_potion.page.2": "slightly faster and easier to chain up in short time.<br2/>Brewing it isn't any difficult - just fuse nether quartz into awkward potion, and that's it.",
+  "book.enigmaticlegacy.entry.haste_potion.page.3": "Its effect can either gain extended length, by fusing some redstone dust...",
+  "book.enigmaticlegacy.entry.haste_potion.page.4": "...or increased power with the use of glowstone.",
+  "book.enigmaticlegacy.entry.haste_potion.page.5": "You can also brew it into splash...",
+  "book.enigmaticlegacy.entry.haste_potion.page.6": "...or lingering types, just like you can any other regular potion.",
+
+  "book.enigmaticlegacy.entry.molten_heart_potion.name": "Potion of Molten Heart",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.1": "Brewing the Potion",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.2": "Extending Duration",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.3": "Splash Version",
+  "book.enigmaticlegacy.entry.molten_heart_potion.heading.4": "Lingering Version",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.1": "This one serves as an improved version of Fire Resistance potion, should you find yourself willing to invest less common ingredients in order to obtain greater effect.<br2/>Besides granting you complete immunity to fire and lava, it extinguishes you when you are on fire, and improves your sense of surroundings in molten magmatic currents to",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.2": "noticeable extent.<br2/>Ultimately, it should make the experience of stewing in lava oceans of the Nether considerably more enjoyable.",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.3": "Its effect can be extended using redstone dust.",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.4": "You can also brew it into splash...",
+  "book.enigmaticlegacy.entry.molten_heart_potion.page.5": "...or lingering types, just like you can any other regular potion.",
+
+
+
+  "book.enigmaticlegacy.category.enchantments.name": "Enchantments",
+  "book.enigmaticlegacy.category.enchantments.desc": "Enchanting is a great form of art on itself. Different masters seek different approaches to executing it, and ultimately - there's no telling whichever approach is the most effective, and whether even there is one.<br2/>Just as in other arts, there are keystones that make up the foundation of any and all enchanting schools, ones you'll have to learn anyhow.",
+
+  "book.enigmaticlegacy.entry.slayer_enchantment.name": "Slayer",
+  "book.enigmaticlegacy.entry.slayer_enchantment.heading.1": "The Enchantment",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.1": "Another enchantment that allows you to increase damage of your sword or axe, it resides in same category as Sharpness, Smite or Bane of Arthropods, therefore being mutually exclusive with all of those.<br2/>It increases any damage your weapon deals against anything classified as monster. The exact damage increase is +1.5,",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.2": "multiplied by the level of enchantment itself, which is noticeably less than +2.5 increase you will get from Smite against undead for instance. However, it is still a very solid choice among its counterparts, since monsters do conveniently include almost anything that you have to fight back against, while undead",
+  "book.enigmaticlegacy.entry.slayer_enchantment.page.3": "are much less all-encompassing category, not to mention arthropods covered by Bane of Arthropods.<br2/>Additionally, monsters attacked by a weapon with this enchantment are briefly slowed down.",
+
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.name": "Sharpshooter",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.heading.1": "The Enchantment",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.1": "One of possible crossbow enchantments, this one stands among the most useful.<br2/>It increases the damage that arrows shot with the crossbow deal, somewhat similar to Power on bows. More precisely, for each level of Sharpshooter applied base damage of the crossbow will be increased by <&l>+40%%$(clear).",
+  "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.2": "Sharpshooter only affects arrows - it will not increase damage of fireworks, for instance. Furthermore, it cannot be combined with Multishot or Piercing.",
+
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.name": "Ceaseless",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.heading.1": "The Enchantment",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.1": "Another possible crossbow enchantment, fairly useful in its simplicity.<br2/>Its effects are basically identical to that of Infinity enchantment on bows. With this enchantment on your crossbow, regular arrows from your inventory will not be consumed when shooting them, so that you won't have to worry about restocking your supply.<br2/>",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.2": "It does only work on regular arrows, however - tipped arrows or fireworks are not affected by Ceaseless enchantment, and will be used up as normal.",
+  "book.enigmaticlegacy.entry.ceaseless_enchantment.page.3": "Sharpshooter does only affect arrows - it will not increase damage of fireworks, for instance.<br2/>Furthermore, it cannot be combined with Multishot or Piercing.",
+
+  "book.enigmaticlegacy.entry.wrath_enchantment.name": "Wrath",
+  "book.enigmaticlegacy.entry.wrath_enchantment.heading.1": "The Enchantment",
+  "book.enigmaticlegacy.entry.wrath_enchantment.page.1": "An enchantment exclusive to tridents, this one is very similar to effect Sharpness has on swords and axes, increasing damage your trident can deal against any foe in general. It works both when trident is used as a melee weapon and when it is thrown as a projectile.<br2/>Damage increase this enchantment offers is",
+  "book.enigmaticlegacy.entry.wrath_enchantment.page.2": "noticeably better than that of Sharpness however, as it provides +1.25 damage per level of enchantment applied.<br2/>This enchantment falls under the same category as Impaling and Torrent, therefore being mutually exclusive with them.",
+
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.name": "Etheric Resonance",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.heading.1": "The Enchantment",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.1": "An extremely unique enchantment, one that can only be applied to various etherium creations. It awakens the energy within these etherium creations and unlocks new abilities latent within them.<br2/>It makes the broadsword both offensive and defensive, grants the sledgehammer area-of-effect strikes, makes armor even tougher... and many other",
+  "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.2": "unique effects are best discovered through experimentation.<br2/>This enchantment does not interfere with any other enchantments, making it a truly unique existence. However, obtaining it is somewhat difficult.",
+
+  "book.enigmaticlegacy.entry.eternal_binding_curse.name": "Eternal Binding",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.heading.1": "The Curse",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.1": "The similarity of this curse's name to Curse of Binding is no accident - for it does exactly the same thing as the latter, preventing you from removing armor and accessories from yourself once equipped. The twist, however, is in the fact that items bearing this one will persist with you even across death. This might be less severe in the case of armor, since sooner or later",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.2": "it will break; for most accessories, however, with this curse applied you condemn yourself to bear them until you die permanently or until the end of time, whichever comes first.<br2/>Unlike most other curses, the only way to obtain this one seems to be by using classical",
+  "book.enigmaticlegacy.entry.eternal_binding_curse.page.3": "Enchanting Table, empowered by the Enchanter's Pearl.",
+
+  "book.enigmaticlegacy.entry.sorrow_curse.name": "Sorrow",
+  "book.enigmaticlegacy.entry.sorrow_curse.heading.1": "The Curse",
+  "book.enigmaticlegacy.entry.sorrow_curse.page.1": "Applicable only to armor, this curse adds an aftermath to the damage you would take from your enemies. Severe debuffs will befall you for every hit that you take, the greater the damage - the greater the debuffs.<br2/>Hopefully, the chance of such happening is only about one in ten for every piece of armor with this curse that you bear.",
+  "book.enigmaticlegacy.entry.sorrow_curse.page.2": "As per usual, you can occasionally find items bearing this curse among ancient treasures which you periodically pillage. It might be useful to power Scroll of a Thousand Curses if you have such, but whether or not the tradeoff is worth it is for you to judge.",
+
+  "book.enigmaticlegacy.entry.nemesis_curse.name": "Nemesis",
+  "book.enigmaticlegacy.entry.nemesis_curse.heading.1": "The Curse",
+  "book.enigmaticlegacy.entry.nemesis_curse.page.1": "One of the less known cursed enchantments, this one is more curious and obscure than others.<br2/>It can only be encountered on melee weapons, alike swords or axes. Should you directly attack with the weapon that bears Curses of Nemesis, you will receive around 25 percents of the damage you dealt back upon yourself.<br2/>",
+  "book.enigmaticlegacy.entry.nemesis_curse.page.2": "However, no matter how devastating your blows will be, this curse can never kill you.<br2/>It will eventually leave you with just a sliver of health remaining, but something else will have to take this sliver for you to finally die.",
+
+  "book.enigmaticlegacy.entry.redemption_curse.name": "Curse of Redemption",
+  "book.enigmaticlegacy.entry.redemption_curse.heading.1": "The Curse",
+  "book.enigmaticlegacy.entry.redemption_curse.page.1": "These curses attached to armor are one of the trials from the path of redemption.<br2/>This curse will amplify the damage you receive. But after you complete the redemption ceremony, these curses will transform into blessings from redemption, providing you with damage resistance.",
+  "book.enigmaticlegacy.entry.redemption_curse.page.2": "And due to its unique curse method, the Redemption Curse is incompatible with other curses, so it can be said that it can protect your armor from other curses.",
+
+
+
+  "book.enigmaticlegacy.category.misc.name": "Miscellaneous",
+  "book.enigmaticlegacy.category.misc.desc": "Some knowledge proves to be extremely difficult to categorize. At times it ceases to be worth any effort at all.<br2/>There is some romance in leaving papers and scrolls stockpiled at the table, however, with no structure or order to them. Greatness is often born through what appears as sheer chaos.",
+
+  "book.enigmaticlegacy.entry.animal_guidebook.name": "Animal Tamer's Guide",
+  "book.enigmaticlegacy.entry.animal_guidebook.page.1": "If you seek to befriend lovely fauna of the Overworld, this comprehensive guide will certainly help you in doing so. It will help you learn how to avoid accidentally hurting your animal friends when busy fighting something much less friendly, and many ways to earn their loyalty and respect.<br2/>It's difficult to remember hundreds of pages filled",
+  "book.enigmaticlegacy.entry.animal_guidebook.page.2": "with careful research and outlining details on the topic however, so better carry it around with yourself, just in case you will need to look up a thing or two real quick.",
+
+  "book.enigmaticlegacy.entry.hunter_guidebook.name": "Hunter's Guide",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.1": "Another comprehensive guide, this one will help you learn how to hunt side-by-side with beastly companions that you might have tamed. You are probably already aware that despite all loyalty and courage they are capable of showing in battle, animals are much less sentient than you and aren't capable of developing complex combat techniques and effectively",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.2": "dodging obscure attack patterns.<br2/>This book outlines many unique approaches to combat that you can learn as their master, which will allow you to take hits they normally would on",
+  "book.enigmaticlegacy.entry.hunter_guidebook.page.3": "yourself, saving them from being slain by attacks stronger than they can bear.<br2/>Hopefully your means of defense are much more elaborate and effective, and you can heal yourself much quicker in battle with use potions for instance.",
+
+  "book.enigmaticlegacy.entry.ode_to_living.name": "Ode to the Living Beings",
+  "book.enigmaticlegacy.entry.ode_to_living.page.1": "The previous guidebook seemed unable to make all animal friends recognize you, but this hymn can soothe the emotions of some animal friends. It also inherits the functionality of the previous version of the guidebook.",
+  "book.enigmaticlegacy.entry.ode_to_living.page.2": "The content of the ode is still too obscure for you, so you can only carry it with you for any time you need it.",
+
+  "book.enigmaticlegacy.entry.enchantment_transposer.name": "Hungering Knowledge",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.1": "This book does not hold much arcane knowledge or power on its own, but it seems like its greatest desire is to get some.<br2/>If you allow it to come in close contact with any enchanted item, it will instantly absorb these enchantments, storing them as any normal enchanted book would. The item remains completely intact and",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.2": "undamaged in process - everything about it stays the same, besides enchantments that were absorbed.<br2/>You can use the resulting book as you would normally - having its hunger satisfied, it seems",
+  "book.enigmaticlegacy.entry.enchantment_transposer.page.3": "to lose any properties that would make it different from any other enchanting book.",
+
+  "book.enigmaticlegacy.entry.mending_mixture.name": "Mending Mixture",
+  "book.enigmaticlegacy.entry.mending_mixture.page.1": "Repairing your gear can often be a tedious task, especially on the go, when you don't have immediate access to required materials and tools.<br2/>This concoction takes a mix of quite expensive arcane ingredients to be created, but it's certainly worth it. Carefully applying it to a tool, piece of armor or weapon can mend even the most deplorable",
+  "book.enigmaticlegacy.entry.mending_mixture.page.2": "damage in an instant, returning the thing back to its perfect shape.<br2/>Just don't try to drink it. You will not like the consequences.",
+
+  "book.enigmaticlegacy.entry.infinimeal.name": "Essence of Raging Life",
+  "book.enigmaticlegacy.entry.infinimeal.page.1": "One another way to harness the power that rests within Heart of the Earth, this arcane substance embodies the power of nature itself, with its everlasting desire to spread its roots across the earth, to grow and thrive no matter what.<br2/>Letting it come in contact with most forms of plantlife is enough to significantly",
+  "book.enigmaticlegacy.entry.infinimeal.page.2": "accelerate their growth, similar to the effect produced when using Bone Meal. Unlike Bone Meal, however, you only need a mere grains of it to achieve such effect. Left alone, it seems to be able to draw power from surrounding",
+  "book.enigmaticlegacy.entry.infinimeal.page.3": "nature, growing and replenishing itself in quantity after being used - though never to more than there was created originally.<br2/>It also works on certain plants that normal fertilizers have no effect on, specifically Sugar Cane, Cacti, Vines and Nether Wart.",
+
+  "book.enigmaticlegacy.entry.extradimensional_eye.name": "Extradimensional Eye",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.1": "You often come across creatures you wouldn't mind to take back home with you, for either closer research on them, or to keep them around as pets, or as livestock.<br2/>But even the most docile animals prove to be extremely difficult to deliver over vast distances - even when they willingly follow you, they are slow, almost completely",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.2": "incapable of finding their way around obstacles, and will most certainly get lost if you don't pay attention.<br2/>But having one of these eyes at your disposal can render the task of getting almost any",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.3": "creature where you want it to be to action as simple as unleashing the eye's power. You will first require to bind the eye to location that will be the destination. You can then walk up to any creature and use the power of the eye on it to make it vanish into thin air, appearing at the destination point.<br2/>Unfortunately, the eye itself also vanishes in process, and unlike the creature you are transporting - never makes it",
+  "book.enigmaticlegacy.entry.extradimensional_eye.page.4": "to the final destination. You are still uncertain on where exactly it goes, as once it vanishes there is no trace of it ever being present in a physical reality at all.",
+
+  "book.enigmaticlegacy.entry.exterminato.name": "Exterminato",
+  "book.enigmaticlegacy.entry.exterminato.page.1": "A hearty, starchy texture paired with blazing Nether powder makes for an impeccable, rustic Nether food.<br2/>A spicy flavor interweaves with the aroma of potatoes; despite the many mysterious seasonings added, its thoroughly filling effect remains unchanged.",
+  "book.enigmaticlegacy.entry.exterminato.page.2": "Beyond filling your belly, this food also grants the Blazing Might effect, letting you prepare fully before engaging and making your targets feel an equally blazing assault.",
+
+  "book.enigmaticlegacy.entry.ichoroot.name": "Ichoroot",
+  "book.enigmaticlegacy.entry.ichoroot.page.1": "When people are arguing over carrots and potatoes, the neglected beetroot appears particularly pitiful. Now with the assistance of ichor, let it be refreshed!<br2/>Only a small amount of ichor is needed to double the nutrition of beetroot and make it easy to digest, while also demonstrating divinity and purification power within it.",
+  "book.enigmaticlegacy.entry.ichoroot.page.2": "Ichor can purify the negative effects and provide absorption. After consuming a certain amount, the protection of divinity will be revealed to resist certain harm for you.",
+
+  "book.enigmaticlegacy.entry.spellstone_table.name": "Spellstone Table",
+  "book.enigmaticlegacy.entry.spellstone_table.page.1": "When it comes to discovering spellstones, luck has always been a major factor, and disappointment easily shows on the face of anyone determined to find them. As for crafting spellstones, the ancient techniques have long been lost and simply cannot be reproduced. With these doubts in mind, you suddenly discovered a small hut hidden among the caves underground.",
+  "book.enigmaticlegacy.entry.spellstone_table.page.2": "The Spellstone Table can help you shatter a fully formed spellstone, breaking it down into a core and remnants. It can also take an unformed spellstone core and, through some related materials, turn it into the spellstone you desire.",
+  "book.enigmaticlegacy.entry.spellstone_table.page.3": "Where the power of a spellstone comes from — whether it is that part within the core, and how it works — cannot be ascertained. In any case, creating a spellstone out of thin air without a core is something that cannot yet be done.<br2/>Everything about spellstones remains too mysterious, and further research and exploration are still needed.",
+
+  "book.enigmaticlegacy.entry.astral_glass.name": "Astral Glass",
+  "book.enigmaticlegacy.entry.astral_glass.page.1": "Smelting unstable Astral Dust produces a relatively stable glass, though the finished product still seems to retain some of its mutable nature.<br2/>Its relatively hard texture keeps it from easily shattering when destroyed. Given its unstable nature, Astral Glass alters its internal structure after being disturbed, causing its outward color to change —",
+  "book.enigmaticlegacy.entry.astral_glass.page.2": "a trait that can be put to good use.<br2/>Furthermore, using Astral Dust to further catalyze its properties allows its color to change continuously. Of course, this new property is even more unstable, causing it to revert to its original state once destroyed.",
+
+  "book.enigmaticlegacy.entry.ethereal_lantern.name": "Ethereal Lantern",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.1": "Shimmering Etherium is also a fine choice for a lantern.<br2/>When Etherium is shaped into a lantern, light is no longer merely a tool for driving away darkness—it becomes the pulse of something quieter. This lantern radiates a steady, gentle Etherium fluctuation. Those standing beside it feel a thin yet resilient barrier settle silently over their",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.2": "skin—the whisper and answer of Etherium to those bearing Etherium equipment: it does not block you; it merely spreads out a brief, flowing gap between you and harm.<br2/>And regardless of what its",
+  "book.enigmaticlegacy.entry.ethereal_lantern.page.3": "practical combat value may truly be, as a distinctive blue lantern, it is already more than qualified—after all, not every lantern knows how to shield you from something while illuminating you.",
+
+  "book.enigmaticlegacy.entry.dimensional_anchor.name": "Dimensional Anchor",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.1": "However barren and desolate lands of The End are, there exist reasons why one could want to dwell there. Mostly two - to seek something, or to hide from something. Until recently there was a minor inconvenience getting in the way of such desires, but with invention of Dimensional Anchor the challenge of binding the point of your resurrection to somewhere",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.2": "within those lands is finally overcome.<br2/>Dimensional Anchor works in the manner not dissimilar to that of Respawn Anchor, but will require Ender Pearls to be recharged instead of much",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.3": "cheaper Glowstone. As a repayment for increased maintenance costs - it can function where Respawn Anchor cannot, and has a noticeable chance to not spend a charge upon your revival. Things such as Potion of Recall will work with it much as they do with its predecessor, and Dispenser can still be used to automate recharging.<br2/>Only one thing remains of concern. Even for higher beings, space between worlds",
+  "book.enigmaticlegacy.entry.dimensional_anchor.page.4": "is not the safest of places to traverse, most so when stripped of flesh... You cannot help but wonder what terrible places await those who are mislead by the light of their beacons, and what grisly fate befalls them in there.",
+
+  "book.enigmaticlegacy.entry.cosmic_cake.name": "The Eternal Cake",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.1": "There is only one issue in the mundane cake, one final flaw that prevents it from becoming perfect - it always ends, as imminently as life of a mortal man. At last, you conceived a way to rectify this annoying imperfection, letting you enjoy its creamy grace forevermore.<br2/>Imbued with primordial power, incorporating alien delicacy and spiced up with elemental",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.2": "energies, this cake defies the flow of time, reversing entropy itself to restore its glorious, palatable form. However much you submit yourself to the sin of gluttony, it will always recover from any devouring assault of yours.",
+  "book.enigmaticlegacy.entry.cosmic_cake.page.3": "Who can withstand in the face of such deliciousness, who can resist the desire to exchange power, influence, riches and even life itself for becoming submerged in ceaseless, infinite act of consumption? Those things are temporary after all... but the cake, the cake is eternal.",
+
+  "book.enigmaticlegacy.entry.starlight_pearl.name": "Astral Pearl",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.1": "Seeing so many smithing templates meant for upgrades, and looking at the already-formed Etherium creations and Starlight materials in your hands, you fall into thought...<br2/>Though the principles differ, the results are the same — this pearl can upgrade a portion of Etherium tools into their corresponding Starlight versions. Most of the time it",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.2": "enhances their existing effects, and on certain items it will even awaken new abilities.<br2/>For the Etherium items that can be upgraded, there seems to be little in common",
+  "book.enigmaticlegacy.entry.starlight_pearl.page.3": "between them, so try as many as you can and don't overlook any that might exist.",
+
+  "book.enigmaticlegacy.entry.twisted_mirror.name": "Twisted Mirror",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.1": "Among the most evident applications that Twisted Heart may have, there is this mirror.<br2/>First and foremost, you can use it to look at yourself while regretting your once made decision to bear the ring. It also serves the same purpose as Potion of Recall that goes into its crafting process, but instead of enderic energies diffused",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.2": "into drinkable form, it focuses sheer power of the curse to accomplish this.<br2/>The result proves surprisingly efficient, as using this mirror takes much less time than drinking a potion, and it",
+  "book.enigmaticlegacy.entry.twisted_mirror.page.3": "doesn't get consumed in the process. The teleportation is followed by considerable cooldown before you can use the mirror again, but that is surely unimportant under normal circumstances.",
+
+  "book.enigmaticlegacy.entry.sanguinary_handbook.name": "Sanguinary Hunting",
+  "book.enigmaticlegacy.entry.sanguinary_handbook.page.1": "After a certain period of time, you will definitely feel that the strength of your followers is already too different from yours, and at the same time, the protection provided by the Guide to Hunt is not worth mentioning. So, you came up with a new use for twisted hearts.<br2/>This handbook has equipped your followers with new",
+  "book.enigmaticlegacy.entry.sanguinary_handbook.page.2": "abilities, and also receive violent power from you.<br2/>Let them listen to the proverbs in the handbook and selflessly dedicate their lives!",
+
+  "book.enigmaticlegacy.entry.cursed_stone.name": "Destruction of the Ring",
+  "book.enigmaticlegacy.entry.cursed_stone.page.1": "Ever since you have chosen to bear the Ring of the Seven Curses, you pondered the possibility of getting rid of it - if not to actually do this, then at least to be aware if it exists. Though materials it is forged from are by no measure indestructible, physical incarnation of the ring is just a mere fraction of its metaphysical power and nature. Tendrils of its corruption",
+  "book.enigmaticlegacy.entry.cursed_stone.page.2": "reach deep within your soul, intertwining your immortal being with entity of the ring itself, and thus all curses and blessings it yields.<br2/>This connection between you is exactly what makes it so",
+  "book.enigmaticlegacy.entry.cursed_stone.page.3": "persistent, inseparable from you even in death. As much as to certain extent you are able to draw and harness power from within the ring, the ring is capable of drawing power from within you in order to reinforce its physical form, as well as the link tightly holding that form on your finger. The only thing it seems to remain barely susceptible to would appear to be extreme heat, but that connection ensures it cannot be permanently destroyed without",
+  "book.enigmaticlegacy.entry.cursed_stone.page.4": "your own body being destroyed just as permanently. And since you apparently possess the ability to create and inhabit new vessel after destruction of the old one, the ring does either.<br2/>However, now that you defeated the Wither and harvested sheer essence of its corrupted soul, the possibility to surmount such obstacle revealed itself. The Unholy Stone symbolizes the connection between you and Ring of the Seven Curses,",
+  "book.enigmaticlegacy.entry.cursed_stone.page.5": "manifested and exposed in somewhat fragile physical form for as long as you keep the stone close to you. This allows you to exploit ring's only vulnerability, by willingly meeting your demise in specific, somewhat ritualistic manner.<br2/>With this stone at your disposal, travel to the dimension of blazing heat and lost souls, known as the Nether. Wander amongst its blasted, twisted landscape,",
+  "book.enigmaticlegacy.entry.cursed_stone.page.6": "climbing cliffs and ledges to look down from them - until you discover an ocean of seething lava beneath your feet, as vast and deep as you can find. Hold your breath for a while, before releasing it for the last time, and leap into the midst of blazing ocean below, letting your body drown into the molten rock and be consumed by fire.<br2/>Should everything be executed correctly, the ring shall melt and be destroyed forever.",
+  "book.enigmaticlegacy.entry.cursed_stone.page.7": "The liberation from its chains doesn't come cheap, however - it is only possible because you expose part of your soul entangled with it through the Unholy Stone. In order for this ritual to be successful, that part must be destroyed first, otherwise it would simply not be possible. But at least with this sacrifice made you will never see that cursed ring again... unless of course it would turn out there was more than one in your world, which is not very likely.",
+
+  "book.enigmaticlegacy.entry.soul_compass.name": "Soul Compass",
+  "book.enigmaticlegacy.entry.soul_compass.page.1": "With enough deaths, terrible novelty of losing parts of your soul with each one have withered away, leaving only the troublesome experience of locating places of your demise in an effort to recollect them. Those places often fall to be in the most unnavigable parts of the world, as if to incur frustration of such extent that it be named another curse of ring bearer.",
+  "book.enigmaticlegacy.entry.soul_compass.page.2": "As many other curses, however, this one too can be overcome. With this thing in your pocket, you will never again have to rely on your failing memory alone to aid you in search of your soul crystals. It will conveniently point you to the",
+  "book.enigmaticlegacy.entry.soul_compass.page.3": "nearest one, wherever it is, so long as you are in the right dimension.<br2/>Notably, there is one place where it fails to work, and its needle spins uncontrollably at alarming speeds - Soul Sand Valley. How many forgotten souls must wander that damned place to produce such a strong interference? Perhaps, it is a mystery better left unsolved.",
+
+  "book.enigmaticlegacy.entry.curse_transposer.name": "Devoured Malignancy",
+  "book.enigmaticlegacy.entry.curse_transposer.page.1": "Bearing the Seven Curses, you have acquired ability to draw power from curses bound to some of the ancient gear you find in your explorations, and even create such yourself with the help of Enchanter's Pearl. But they still are a great nuisance at times, as even though you can transpose them from one item from another, so far you had no way of separating them from",
+  "book.enigmaticlegacy.entry.curse_transposer.page.2": "enchantments when doing so.<br2/>With this little invention, however, your curse management abilities should improve significantly. It offers a way to separate curses and only curses from any item of",
+  "book.enigmaticlegacy.entry.curse_transposer.page.3": "your equipment; not a cheap one at that, but a way nonetheless.",
+
+  "book.enigmaticlegacy.entry.totem_of_malice.name": "Totem of Malice",
+  "book.enigmaticlegacy.entry.totem_of_malice.page.1": "We have no idea about how the illagers created totems of undying, but behind each totem there must be sacrifices of living beings.<br2/>But now, using the nefarious essence to release the malice of these sealed souls, mobilizing their anger towards illagers, to fulfill their final desire for revenge.",
+  "book.enigmaticlegacy.entry.totem_of_malice.page.2": "As their wish for revenge has been fulfilled, they will not forget their duty. They are still willing to protect you in the most dangerous moments and release themselves to attack the enemies around.",
+
+  "book.enigmaticlegacy.entry.bless_amplifier.name": "Tome of Divination",
+  "book.enigmaticlegacy.entry.bless_amplifier.page.1": "After the baptism of Ichor, the desire for the book has transformed from acquisition to giving, further enhancing the magical power in the item.<br2/>If you allow it to come in close contact with any enchanted item, it'll sacrifice itself and double the level of enchantments in the item.",
+  "book.enigmaticlegacy.entry.bless_amplifier.page.2": "Breaking the limitations of the enchantments to a higher level is its true purpose.<br2/>By the way, not all limitation can be broken, and there are also some enchantments that cannot withstand the power and become ineffective.",
+
+  "book.enigmaticlegacy.entry.sacred_chalice.name": "Pseudo-Sacred Chalice",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.1": "Behind its simple crafting lies an object that appears anything but simple. Although Ichor was used in its creation, it is now unmistakably demanding fresh vitality from you.<br2/>What is clear is that the chalice's intentions are always good. You may choose to offer it your blood in your spare time, so that it can become",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.2": "your lifesaver when necessary, or use it in the midst of battle among many enemies, making them contribute their own crimson vitality as well.<br2/>But remember one thing: the chalice is a bit greedy, but it",
+  "book.enigmaticlegacy.entry.sacred_chalice.page.3": "does not disappoint. More sacrifices bring more lasting and more powerful energy.",
+
+  "book.enigmaticlegacy.entry.totem_of_sprite.name": "Totem of Sprite",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.1": "Having witnessed those wondrous little sprites of the Nether, how to obtain a sprite of your own has naturally become a necessary consideration.<br2/>Tales of returning from death are more or less commonplace, but you dare not wager your powerful soul on them, so a Totem of Undying remains essential. Using the spirit",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.2": "crystals they drop as a medium, you can summon them forth when the totem is triggered.<br2/>Sprites possess remarkable regeneration and armor-piercing effects, making them",
+  "book.enigmaticlegacy.entry.totem_of_sprite.page.3": "exceptionally excellent as combat aids. But do not forget their pure essence — perhaps in certain situations, they will prove greatly useful...",
+
+  "book.enigmaticlegacy.entry.bless_stone.name": "The Choice of Rebirth",
+  "book.enigmaticlegacy.entry.bless_stone.heading": "The True Redemption",
+  "book.enigmaticlegacy.entry.bless_stone.page.1": "When you are hesitating whether to sacrifice yourself to break free from the Seven Curse Ring, there is a brand new choice in front of you.<br2/>The biggest problem is the Loss of Soul, and with the current materials and methods, it seems impossible. Although we can't break the connection, we could let the connection be presented in a new way.",
+  "book.enigmaticlegacy.entry.bless_stone.page.2": "Slowly infiltrate a little pure power into the Ring of Seven Curses, and mobilize the blessings to change the curses. However, all these operations still need to be carried out when the contact is vulnerable, that is, you need to face death.",
+  "book.enigmaticlegacy.entry.bless_stone.page.3": "After the final soul loss, the Ring of Seven Curses will completely disappear from your sight and turn into a touch of gold on your hand.<br2/>The previous curses has completely disappeared, also the original blessing has been partially preserved. Although most of the objects that once",
+  "book.enigmaticlegacy.entry.bless_stone.page.4": "accompanied you are no longer usable, there are still some things that bear witness to your past filled with suffering, which is constantly approaching death. They still recognize your qualifications, are willing to break the shackles of the curse for you. <br2/>May you enjoy life to the fullest on days away from the curses. But you cannot truly understand this ring, please do not make the choice easily."
+}

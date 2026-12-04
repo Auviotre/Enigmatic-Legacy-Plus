@@ -40,14 +40,16 @@ public class IchorBottle extends BaseDrinkableItem {
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> list, TooltipFlag flag) {
         if (this.enchanted) {
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.ichorBottle1");
-            TooltipHandler.line(list, "tooltip.enigmaticlegacy.ichorBottle2");
+            if (stack.getOrDefault(EnigmaticComponents.BOOLEAN, false))
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.ichorBottle2");
+            else TooltipHandler.line(list, "tooltip.enigmaticlegacy.ichorBottle2Alt");
             TooltipHandler.line(list);
             TooltipHandler.cursedOnly(list, stack);
         }
     }
 
     public void onConsumed(Level level, Player player, ItemStack stack) {
-        if (this.enchanted) {
+        if (this.enchanted && stack.getOrDefault(EnigmaticComponents.BOOLEAN, false)) {
             EnigmaticHandler.unlockSpecialSlot("charm", player, IItemHelper.getLocation(this));
         }
         player.eat(level, stack);

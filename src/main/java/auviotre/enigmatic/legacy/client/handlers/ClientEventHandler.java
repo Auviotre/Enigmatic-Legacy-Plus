@@ -85,6 +85,10 @@ public class ClientEventHandler {
                     event.setBorderStart(0xF0A01000);
                     event.setBorderEnd(0x70901000);
                 }
+            } else if (EnigmaticHandler.isBlessedItem(stack)) {
+                event.setBackground(0xF01a0a07);
+                event.setBorderStart(0xF0FFA400);
+                event.setBorderEnd(0x80D07540);
             }
             if (stack.is(EnigmaticItems.CURSED_RING)) {
                 event.setBackground(0xF0201010);

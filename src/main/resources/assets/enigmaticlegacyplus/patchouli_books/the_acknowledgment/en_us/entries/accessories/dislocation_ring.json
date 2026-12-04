@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.dislocation_ring.name",
+  "icon": "enigmaticlegacyplus:dislocation_ring",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/dislocation_ring",
+  "priority": false,
+  "sortnum": 4070,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dislocation_ring.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:dislocation_ring",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.dislocation_ring.page.2"
+    }
+  ]
+}

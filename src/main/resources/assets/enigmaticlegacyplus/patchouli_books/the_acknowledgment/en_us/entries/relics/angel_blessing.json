@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.angel_blessing.name",
+  "icon": "enigmaticlegacyplus:angel_blessing",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/angel_blessing",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.angel_blessing.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:angel_blessing",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.angel_blessing.heading.1",
+      "text": "book.enigmaticlegacy.entry.angel_blessing.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.angel_blessing.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

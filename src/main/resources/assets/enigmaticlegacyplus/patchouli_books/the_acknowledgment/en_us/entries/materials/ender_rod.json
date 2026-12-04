@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ender_rod.name",
+  "icon": "enigmaticlegacyplus:ender_rod",
+  "category": "enigmaticlegacyplus:materials",
+  "advancement": "enigmaticlegacyplus:book/materials/ender_rod",
+  "priority": false,
+  "sortnum": 1050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ender_rod.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ender_rod",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ender_rod.page.2"
+    }
+  ]
+}

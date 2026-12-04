@@ -11,7 +11,7 @@ import auviotre.enigmatic.legacy.contents.crafting.AnnihilatingRecipe;
 import auviotre.enigmatic.legacy.contents.crafting.CursedShapedRecipe;
 import auviotre.enigmatic.legacy.contents.crafting.SpellstoneTableRecipe;
 import auviotre.enigmatic.legacy.contents.gui.SpellstoneTableMenu;
-import auviotre.enigmatic.legacy.contents.item.tools.TotemOfMalice;
+import auviotre.enigmatic.legacy.contents.item.combat.TotemOfMalice;
 import auviotre.enigmatic.legacy.registries.*;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;

@@ -182,7 +182,7 @@ public class HellBladeCharm extends BaseCurioItem {
             LivingEntity victim = event.getEntity();
             Entity entity = event.getSource().getEntity();
             if (entity instanceof LivingEntity attacker && EnigmaticHandler.hasCurio(attacker, EnigmaticItems.HELL_BLADE_CHARM)) {
-                if (attacker.level() instanceof ServerLevel server && EnigmaticHandler.hasCurio(attacker, EnigmaticItems.HELL_BLADE_CHARM) && event.getSource().is(DamageTypeTags.IS_PLAYER_ATTACK)) {
+                if (attacker.level() instanceof ServerLevel server && event.getSource().is(DamageTypeTags.IS_PLAYER_ATTACK)) {
                     float healthPer = victim.getHealth() * (EnigmaticHandler.isTheCursedOne(attacker) ? 0.8F : 0.64F);
                     if (event.getNewDamage() >= healthPer && !victim.getType().getDescriptionId().contains("dummy")) {
                         attacker.heal((float) (victim.getHealth() * 0.6));

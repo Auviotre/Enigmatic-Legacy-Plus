@@ -6,6 +6,7 @@ import auviotre.enigmatic.legacy.api.item.IItemHelper;
 import auviotre.enigmatic.legacy.contents.item.amulets.*;
 import auviotre.enigmatic.legacy.contents.item.books.*;
 import auviotre.enigmatic.legacy.contents.item.charms.*;
+import auviotre.enigmatic.legacy.contents.item.combat.*;
 import auviotre.enigmatic.legacy.contents.item.etherium.EtheriumArmor;
 import auviotre.enigmatic.legacy.contents.item.etherium.EtheriumHammer;
 import auviotre.enigmatic.legacy.contents.item.etherium.EtheriumScythe;
@@ -17,6 +18,9 @@ import auviotre.enigmatic.legacy.contents.item.food.Ichoroot;
 import auviotre.enigmatic.legacy.contents.item.generic.BaseCursedItem;
 import auviotre.enigmatic.legacy.contents.item.generic.BaseItem;
 import auviotre.enigmatic.legacy.contents.item.legacy.*;
+import auviotre.enigmatic.legacy.contents.item.legacy.necklace.EarthNecklace;
+import auviotre.enigmatic.legacy.contents.item.legacy.necklace.PureNecklace;
+import auviotre.enigmatic.legacy.contents.item.legacy.necklace.TwistNecklace;
 import auviotre.enigmatic.legacy.contents.item.materials.*;
 import auviotre.enigmatic.legacy.contents.item.misc.*;
 import auviotre.enigmatic.legacy.contents.item.op.LootGenerator;
@@ -32,6 +36,7 @@ import auviotre.enigmatic.legacy.contents.item.spellstones.other.Spelltuner;
 import auviotre.enigmatic.legacy.contents.item.tools.*;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -42,8 +47,8 @@ import java.util.List;
 import java.util.function.Supplier;
 
 public class EnigmaticItems {
-    public static final List<DeferredItem<? extends Item>> TAB_ACCEPT_LIST = new ArrayList<>();
-    public static final List<DeferredItem<? extends Item>> CTAB_ACCEPT_LIST = new ArrayList<>();
+    public static final List<Supplier<ItemStack>> TAB_ACCEPT_LIST = new ArrayList<>();
+    public static final List<Supplier<ItemStack>> CTAB_ACCEPT_LIST = new ArrayList<>();
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(EnigmaticLegacy.MODID);
     public static final DeferredItem<TheAcknowledgment> THE_ACKNOWLEDGMENT = registerWithTab("the_acknowledgment", TheAcknowledgment::new);
     public static final DeferredItem<UnwitnessedAmulet> UNWITNESSED_AMULET = registerWithTab("unwitnessed_amulet", UnwitnessedAmulet::new);
@@ -105,11 +110,14 @@ public class EnigmaticItems {
     public static final DeferredItem<Infinimeal> INFINIMEAL = registerWithTab("infinimeal", Infinimeal::new);
     public static final DeferredItem<ExtradimensionalEye> EXTRADIMENSIONAL_EYE = registerWithTab("extradimensional_eye", ExtradimensionalEye::new);
     public static final DeferredItem<Insignia> INSIGNIA = registerWithTab("insignia", Insignia::new);
+    public static final DeferredItem<Overgrowth> OVERGROWTH = registerWithTab("overgrowth", Overgrowth::new);
+    public static final DeferredItem<TheNecklace> THE_NECKLACE = registerWithTab("the_necklace", TheNecklace::new);
     public static final DeferredItem<Item> INFERNAL_CINDER = registerWithTab("infernal_cinder", BaseItem::new);
     public static final DeferredItem<Exterminato> EXTERMINATO = registerWithTab("exterminato", Exterminato::new);
     public static final DeferredItem<InfernalSpear> INFERNAL_SPEAR = registerWithTab("infernal_spear", InfernalSpear::new);
     public static final DeferredItem<ExecutionAxe> EXECUTION_AXE = registerWithTab("execution_axe", ExecutionAxe::new);
     public static final DeferredItem<HellBladeCharm> HELL_BLADE_CHARM = registerWithTab("hell_blade_charm", HellBladeCharm::new);
+    public static final DeferredItem<Item> BLAZING_CHESTPLATE = ITEMS.register("blazing_chestplate", BaseItem::Unknown);
     public static final DeferredItem<Item> ICHOR_DROPLET = registerWithTab("ichor_droplet", BaseItem::new);
     public static final DeferredItem<Ichoroot> ICHOROOT = registerWithTab("ichoroot", Ichoroot::new);
     public static final DeferredItem<IchorSpear> ICHOR_SPEAR = registerWithTab("ichor_spear", IchorSpear::new);
@@ -149,7 +157,7 @@ public class EnigmaticItems {
     public static final DeferredItem<Item> ASTRAL_SPEAR = registerWithTab("astral_spear", BaseItem::Unknown);
     public static final DeferredItem<CursedRing> CURSED_RING = registerWithCTab("cursed_ring", CursedRing::new);
     public static final DeferredItem<TwistedHeart> TWISTED_HEART = registerWithCTab("twisted_heart", TwistedHeart::new);
-    public static final DeferredItem<AstralFruit> ENCHANTED_ASTRAL_FRUIT = registerWithCTab("enchanted_astral_fruit", () -> new AstralFruit(true));
+    public static final DeferredItem<AstralFruit> ENCHANTED_ASTRAL_FRUIT = ITEMS.register("enchanted_astral_fruit", () -> new AstralFruit(true));
     public static final DeferredItem<TwistedMirror> TWISTED_MIRROR = registerWithCTab("twisted_mirror", TwistedMirror::new);
     public static final DeferredItem<TwistedPotion> TWISTED_POTION = registerWithCTab("twisted_potion", TwistedPotion::new);
     public static final DeferredItem<InfernalShield> INFERNAL_SHIELD = registerWithCTab("infernal_shield", InfernalShield::new);
@@ -167,7 +175,7 @@ public class EnigmaticItems {
     public static final DeferredItem<Item> EVIL_DAGGER = registerWithCTab("evil_dagger", BaseItem::Unknown);
     public static final DeferredItem<GuardianHeart> GUARDIAN_HEART = registerWithCTab("guardian_heart", GuardianHeart::new);
     public static final DeferredItem<PureHeart> PURE_HEART = registerWithCTab("pure_heart", PureHeart::new);
-    public static final DeferredItem<IchorBottle> ENCHANTED_ICHOR_BOTTLE = registerWithCTab("enchanted_ichor_bottle", () -> new IchorBottle(true));
+    public static final DeferredItem<IchorBottle> ENCHANTED_ICHOR_BOTTLE = ITEMS.register("enchanted_ichor_bottle", () -> new IchorBottle(true));
     public static final DeferredItem<Item> BLESS_ITEM = registerWithCTab("bless_item", BaseItem::Unknown);
     public static final DeferredItem<BlessPotion> BLESS_POTION = registerWithCTab("bless_potion", BlessPotion::new);
     public static final DeferredItem<IchorCurseBottle> ICHOR_CURSE_BOTTLE = registerWithCTab("ichor_curse_bottle", IchorCurseBottle::new);
@@ -177,12 +185,14 @@ public class EnigmaticItems {
     public static final DeferredItem<SacredChalice> SACRED_CHALICE = registerWithCTab("sacred_chalice", SacredChalice::new);
     public static final DeferredItem<ForgerCrystal> FORGER_CRYSTAL = registerWithCTab("forger_crystal", ForgerCrystal::new);
     public static final DeferredItem<ScorchedCharm> SCORCHED_CHARM = registerWithCTab("scorched_charm", ScorchedCharm::new);
-    public static final DeferredItem<Item> SPIRIT_CRYSTAL = registerWithCTab("spirit_crystal", BaseItem::Unknown);
+    public static final DeferredItem<TotemOfSprite> TOTEM_OF_SPRITE = registerWithCTab("totem_of_sprite", TotemOfSprite::new);
     public static final DeferredItem<RedemptionAmulet> REDEMPTION_AMULET = registerWithCTab("redemption_amulet", RedemptionAmulet::new);
     public static final DeferredItem<EarthPromise> EARTH_PROMISE = registerWithCTab("earth_promise", EarthPromise::new);
     public static final DeferredItem<BlessStone> BLESS_STONE = registerWithCTab("bless_stone", BlessStone::new);
     public static final DeferredItem<RedemptionRing> REDEMPTION_RING = registerWithCTab("redemption_ring", RedemptionRing::new);
-    public static final DeferredItem<Item> THE_NECKLACE = registerWithCTab("the_necklace", BaseItem::Unknown);
+    public static final DeferredItem<EarthNecklace> EARTH_NECKLACE = ITEMS.register("earth_necklace", EarthNecklace::new);
+    public static final DeferredItem<TwistNecklace> TWIST_NECKLACE = ITEMS.register("twist_necklace", TwistNecklace::new);
+    public static final DeferredItem<PureNecklace> PURE_NECKLACE = ITEMS.register("pure_necklace", PureNecklace::new);
     public static final DeferredItem<Item> THE_REPENTANCE = registerWithCTab("the_repentance", BaseItem::Unknown);
     public static final DeferredItem<Item> DARKEST_SCROLL = registerWithCTab("darkest_scroll", () -> new Item(IItemHelper.properties(16).rarity(Rarity.UNCOMMON)));
     public static final DeferredItem<CosmicScroll> COSMIC_SCROLL = registerWithCTab("cosmic_scroll", CosmicScroll::new);
@@ -191,7 +201,7 @@ public class EnigmaticItems {
     public static final DeferredItem<AvariceScroll> AVARICE_SCROLL = registerWithCTab("avarice_scroll", AvariceScroll::new);
     public static final DeferredItem<CursedXpScroll> CURSED_XP_SCROLL = registerWithCTab("cursed_xp_scroll", CursedXpScroll::new);
     public static final DeferredItem<ThunderScroll> THUNDER_SCROLL = registerWithCTab("thunder_scroll", ThunderScroll::new);
-    public static final DeferredItem<Item> BLESSING_SCROLL = registerWithCTab("blessing_scroll", BaseItem::Unknown);
+    public static final DeferredItem<BlessingScroll> BLESSING_SCROLL = registerWithCTab("blessing_scroll", BlessingScroll::new);
     public static final DeferredItem<AbyssalHeart> ABYSSAL_HEART = registerWithCTab("abyssal_heart", AbyssalHeart::new);
     public static final DeferredItem<TheInfinitum> THE_INFINITUM = registerWithCTab("the_infinitum", TheInfinitum::new);
     public static final DeferredItem<EldritchAmulet> ELDRITCH_AMULET = registerWithCTab("eldritch_amulet", EldritchAmulet::new);
@@ -209,22 +219,21 @@ public class EnigmaticItems {
     public static final DeferredItem<BaseItem> UNKNOWN = ITEMS.register("unknown", BaseItem::Unknown);
 
     static {
+        IItemHelper.UNKNOWN_ITEMS.add(BLAZING_CHESTPLATE);
         IItemHelper.UNKNOWN_ITEMS.add(EXTRA_SCROLL);
         IItemHelper.UNKNOWN_ITEMS.add(BLESS_ITEM);
-        IItemHelper.UNKNOWN_ITEMS.add(SPIRIT_CRYSTAL);
-        IItemHelper.UNKNOWN_ITEMS.add(THE_NECKLACE);
         IItemHelper.UNKNOWN_ITEMS.add(UNKNOWN);
     }
 
     protected static <T extends Item> @NotNull DeferredItem<T> registerWithTab(String id, Supplier<T> reg) {
         DeferredItem<T> register = ITEMS.register(id, reg);
-        TAB_ACCEPT_LIST.add(register);
+        TAB_ACCEPT_LIST.add(register::toStack);
         return register;
     }
 
     protected static <T extends Item> @NotNull DeferredItem<T> registerWithCTab(String id, Supplier<T> reg) {
         DeferredItem<T> register = ITEMS.register(id, reg);
-        CTAB_ACCEPT_LIST.add(register);
+        CTAB_ACCEPT_LIST.add(register::toStack);
         return register;
     }
 }

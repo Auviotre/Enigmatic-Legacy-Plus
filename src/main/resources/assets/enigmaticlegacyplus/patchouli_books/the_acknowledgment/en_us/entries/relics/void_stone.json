@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.void_stone.name",
+  "icon": "enigmaticlegacyplus:void_stone",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/void_stone",
+  "priority": false,
+  "sortnum": 5030,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.void_stone.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:void_stone",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.void_stone.heading.1",
+      "text": "book.enigmaticlegacy.entry.void_stone.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.void_stone.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.void_stone.page.4"
+    }
+  ]
+}

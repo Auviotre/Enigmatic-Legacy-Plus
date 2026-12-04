@@ -1,0 +1,47 @@
+{
+  "name": "book.enigmaticlegacy.entry.enigmatic_amulet.name",
+  "icon": "enigmaticlegacyplus:unwitnessed_amulet",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/enigmatic_amulet",
+  "priority": false,
+  "sortnum": 5000,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:unwitnessed_amulet": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_red": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_aqua": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_violet": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_magenta": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_green": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_black": 1,
+    "enigmaticlegacyplus:enigmatic_amulet_blue": 1
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enigmatic_amulet.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:enigmatic_amulet_red,enigmaticlegacyplus:enigmatic_amulet_aqua,enigmaticlegacyplus:enigmatic_amulet_violet,enigmaticlegacyplus:enigmatic_amulet_magenta,enigmaticlegacyplus:enigmatic_amulet_green,enigmaticlegacyplus:enigmatic_amulet_black,enigmaticlegacyplus:enigmatic_amulet_blue",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.enigmatic_amulet.heading.1",
+      "text": "book.enigmaticlegacy.entry.enigmatic_amulet.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enigmatic_amulet.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enigmatic_amulet.page.4"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enigmatic_amulet.page.5"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

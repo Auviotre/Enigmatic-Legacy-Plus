@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.earth_promise.name",
+  "icon": "enigmaticlegacyplus:earth_promise",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/earth_promise",
+  "priority": false,
+  "sortnum": 4440,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.earth_promise.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:earth_promise",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.earth_promise.page.2"
+    }
+  ]
+}

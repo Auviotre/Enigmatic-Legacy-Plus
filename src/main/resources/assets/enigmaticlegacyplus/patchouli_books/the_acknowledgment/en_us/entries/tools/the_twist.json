@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.the_twist.name",
+  "icon": "enigmaticlegacyplus:the_twist",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/the_twist",
+  "priority": false,
+  "sortnum": 2200,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_twist.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:the_twist",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.the_twist.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_twist.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_twist.page.4"
+    }
+  ]
+}

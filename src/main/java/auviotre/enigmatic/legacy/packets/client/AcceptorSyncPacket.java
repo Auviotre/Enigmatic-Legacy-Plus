@@ -20,23 +20,20 @@ public class AcceptorSyncPacket implements CustomPacketPayload {
         this.entityID = buf.readInt();
         this.size = buf.readInt();
         this.set = new HashSet<>();
-        for (int i = 0; i < this.size; i++) {
+        for (int i = 0; i < this.size; i++)
             this.set.add(buf.readUUID());
-        }
     }
 
     public AcceptorSyncPacket(int entityID, Set<UUID> set) {
         this.entityID = entityID;
-        this.set = set;
-        this.size = set.size();
+        this.set = set == null ? new HashSet<>() : set;
+        this.size = set == null ? 0 : set.size();
     }
 
     public void write(RegistryFriendlyByteBuf buf) {
         buf.writeInt(this.entityID);
         buf.writeInt(this.size);
-        for (UUID uuid : this.set) {
-            buf.writeUUID(uuid);
-        }
+        for (UUID uuid : this.set) buf.writeUUID(uuid);
     }
 
     public Type<? extends CustomPacketPayload> type() {

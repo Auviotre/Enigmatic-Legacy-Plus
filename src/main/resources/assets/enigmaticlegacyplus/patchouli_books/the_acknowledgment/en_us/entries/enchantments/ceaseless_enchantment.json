@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.ceaseless_enchantment.name",
+  "icon": "minecraft:enchanted_book",
+  "category": "enigmaticlegacyplus:enchantments",
+  "advancement": "enigmaticlegacyplus:book/enchantments/generic",
+  "priority": false,
+  "sortnum": 7000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ceaseless_enchantment.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:crossbow[enchantments={levels:{'enigmaticlegacyplus:ceaseless':1}}]",
+      "link_recipe": false,
+      "title": "book.enigmaticlegacy.entry.ceaseless_enchantment.heading.1",
+      "text": "book.enigmaticlegacy.entry.ceaseless_enchantment.page.2"
+    }
+  ]
+}

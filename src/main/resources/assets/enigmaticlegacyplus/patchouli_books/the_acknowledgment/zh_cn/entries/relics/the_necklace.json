@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.the_necklace.name",
+  "icon": "enigmaticlegacyplus:the_necklace",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/the_necklace",
+  "priority": false,
+  "sortnum": 5100,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_necklace.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:the_necklace",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.the_necklace.heading.1",
+      "text": "book.enigmaticlegacy.entry.the_necklace.page.2"
+    }
+  ]
+}

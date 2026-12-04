@@ -1,0 +1,31 @@
+{
+  "name": "book.enigmaticlegacy.entry.bless_stone.name",
+  "icon": "enigmaticlegacyplus:bless_stone",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/bless_stone",
+  "priority": false,
+  "sortnum": 8340,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.bless_stone.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:bless_stone",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.bless_stone.page.2"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:redemption_ring",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.bless_stone.heading",
+      "text": "book.enigmaticlegacy.entry.bless_stone.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.bless_stone.page.4"
+    }
+  ]
+}

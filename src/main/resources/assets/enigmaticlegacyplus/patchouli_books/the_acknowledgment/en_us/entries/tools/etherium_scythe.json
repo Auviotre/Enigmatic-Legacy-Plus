@@ -1,0 +1,30 @@
+{
+  "name": "book.enigmaticlegacy.entry.etherium_scythe.name",
+  "icon": "enigmaticlegacyplus:etherium_scythe",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/tools/etherium_scythe",
+  "priority": false,
+  "sortnum": 2070,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_scythe.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:etherium_scythe",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.etherium_scythe.page.2"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:etherium_scythe[enchantments={levels:{'enigmaticlegacyplus:etheric_resonance':1}}]",
+      "title": "book.enigmaticlegacy.entry.etherium_scythe.heading.1",
+      "text": "book.enigmaticlegacy.entry.etherium_scythe.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_scythe.page.4"
+    }
+  ]
+}

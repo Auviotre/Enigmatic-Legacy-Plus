@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.enchanter_pearl.name",
+  "icon": "enigmaticlegacyplus:enchanter_pearl",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/enchanter_pearl",
+  "priority": false,
+  "sortnum": 4410,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enchanter_pearl.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:enchanter_pearl",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.enchanter_pearl.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enchanter_pearl.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enchanter_pearl.page.4"
+    }
+  ]
+}

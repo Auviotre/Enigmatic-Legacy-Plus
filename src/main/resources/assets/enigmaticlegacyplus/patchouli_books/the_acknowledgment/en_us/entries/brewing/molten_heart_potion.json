@@ -1,0 +1,46 @@
+{
+  "name": "book.enigmaticlegacy.entry.molten_heart_potion.name",
+  "icon": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:book/brewing/molten_heart_potion",
+  "priority": false,
+  "sortnum": 6110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.molten_heart_potion.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'minecraft:fire_resistance'}]",
+      "catalyst": "minecraft:blaze_rod",
+      "output": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "heading": "book.enigmaticlegacy.entry.molten_heart_potion.heading.1",
+      "text": "book.enigmaticlegacy.entry.molten_heart_potion.page.2"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "catalyst": "minecraft:redstone",
+      "output": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:long_molten_heart'}]",
+      "heading": "book.enigmaticlegacy.entry.molten_heart_potion.heading.2",
+      "text": "book.enigmaticlegacy.entry.molten_heart_potion.page.3"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "catalyst": "minecraft:gunpowder",
+      "output": "minecraft:splash_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "heading": "book.enigmaticlegacy.entry.molten_heart_potion.heading.3",
+      "text": "book.enigmaticlegacy.entry.molten_heart_potion.page.4"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:splash_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "catalyst": "minecraft:dragon_breath",
+      "output": "minecraft:lingering_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:molten_heart'}]",
+      "heading": "book.enigmaticlegacy.entry.molten_heart_potion.heading.4",
+      "text": "book.enigmaticlegacy.entry.molten_heart_potion.page.5"
+    }
+  ]
+}

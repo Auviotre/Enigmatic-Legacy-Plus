@@ -9,6 +9,7 @@ import auviotre.enigmatic.legacy.contents.entity.misc.PermanentItemEntity;
 import auviotre.enigmatic.legacy.contents.item.amulets.EldritchAmulet;
 import auviotre.enigmatic.legacy.contents.item.generic.CursedCurioItem;
 import auviotre.enigmatic.legacy.contents.item.legacy.AntiqueBag;
+import auviotre.enigmatic.legacy.contents.item.legacy.TheNecklace;
 import auviotre.enigmatic.legacy.contents.item.misc.SoulCrystal;
 import auviotre.enigmatic.legacy.contents.item.misc.StorageCrystal;
 import auviotre.enigmatic.legacy.contents.item.scrolls.EscapeScroll;
@@ -176,6 +177,11 @@ public class CursedRing extends CursedCurioItem {
             if (enableSpecialDrops.get()) TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedRingBless5");
             if (enableEnderRing.get()) TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedRingBless6");
             if (uniqueLegacy.get()) TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedRingBless7");
+            if (flag.isAdvanced()) {
+                String time = EnigmaticHandler.getSufferingTime(Minecraft.getInstance().player);
+                TooltipHandler.line(list);
+                TooltipHandler.line(list, "tooltip.enigmaticlegacy.curseTime", ChatFormatting.DARK_GRAY, time);
+            }
         } else {
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedRingLore1");
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedRingLore2");
@@ -467,9 +473,13 @@ public class CursedRing extends CursedCurioItem {
                 if (player.isOnFire() && eternalBurning.get())
                     player.setRemainingFireTicks(player.getRemainingFireTicks() + 2);
                 if (!canSleepWithCurse(player) && player.isSleeping()) {
+                    ItemStack curio = EnigmaticHandler.getCurio(player, EnigmaticItems.TWIST_NECKLACE);
+                    boolean check = TheNecklace.Info.get(curio).level() == 3 && player.getRandom().nextFloat() < 0.32F;
                     if (player.getSleepTimer() == 8 && player instanceof ServerPlayer)
                         player.sendSystemMessage(Component.translatable("message.enigmaticlegacy.cursed_sleep").withStyle(ChatFormatting.RED));
-                    else if (player.getSleepTimer() > 95) player.sleepCounter = 95;
+                    else if (player.getSleepTimer() == 40 && TheNecklace.Info.get(curio).level() == 3 && player instanceof ServerPlayer)
+                        player.sendSystemMessage(Component.translatable("message.enigmaticlegacy.cursed_sleep_with_necklace").withStyle(ChatFormatting.RED));
+                    else if (player.getSleepTimer() > 95 && !check) player.sleepCounter = 95;
                 }
             }
 

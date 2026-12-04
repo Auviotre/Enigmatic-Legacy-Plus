@@ -1,0 +1,37 @@
+{
+  "name": "book.enigmaticlegacy.entry.guardian_heart.name",
+  "icon": "enigmaticlegacyplus:guardian_heart",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:main/guardian_heart",
+  "priority": false,
+  "sortnum": 5110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:guardian_heart",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.guardian_heart.heading.1",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.4"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.5"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.guardian_heart.page.6"
+    }
+  ]
+}

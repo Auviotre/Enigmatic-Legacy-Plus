@@ -1,0 +1,23 @@
+{
+  "name": "book.enigmaticlegacy.entry.astral_glass.name",
+  "icon": "enigmaticlegacyplus:astral_glass",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/building_blocks/astral_glass",
+  "priority": false,
+  "sortnum": 8090,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:astral_glass_pane": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_glass.page.1"
+    },
+    {
+      "type": "smelting",
+      "recipe": "enigmaticlegacyplus:astral_glass",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.astral_glass.page.2"
+    }
+  ]
+}

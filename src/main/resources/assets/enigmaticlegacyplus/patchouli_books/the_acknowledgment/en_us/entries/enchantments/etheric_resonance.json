@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.etheric_resonance_enchantment.name",
+  "icon": "minecraft:enchanted_book",
+  "category": "enigmaticlegacyplus:enchantments",
+  "advancement": "enigmaticlegacyplus:book/enchantments/generic",
+  "priority": false,
+  "sortnum": 7050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "tag:enigmaticlegacyplus:enchantable/etheric_resonance",
+      "link_recipe": false,
+      "title": "book.enigmaticlegacy.entry.etheric_resonance_enchantment.heading.1",
+      "text": "book.enigmaticlegacy.entry.etheric_resonance_enchantment.page.2"
+    }
+  ]
+}

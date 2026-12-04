@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.revival_leaf.name",
+  "icon": "enigmaticlegacyplus:revival_leaf",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/revival_leaf",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.revival_leaf.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:revival_leaf",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.revival_leaf.heading.1",
+      "text": "book.enigmaticlegacy.entry.revival_leaf.page.2"
+    }
+  ]
+}

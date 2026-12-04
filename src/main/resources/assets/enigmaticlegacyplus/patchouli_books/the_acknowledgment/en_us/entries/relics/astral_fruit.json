@@ -1,0 +1,32 @@
+{
+  "name": "book.enigmaticlegacy.entry.astral_fruit.name",
+  "icon": "enigmaticlegacyplus:astral_fruit",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/astral_fruit",
+  "priority": false,
+  "sortnum": 5080,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:enchanted_astral_fruit": 1
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_fruit.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:astral_fruit",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.astral_fruit.heading.1",
+      "text": "book.enigmaticlegacy.entry.astral_fruit.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.astral_fruit.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

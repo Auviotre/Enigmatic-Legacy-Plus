@@ -91,9 +91,9 @@ public class AntiqueBag extends BaseItem {
         TooltipHandler.line(list, "tooltip.enigmaticlegacy.antiqueBag4");
     }
 
-    public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         player.startUsingItem(hand);
-        if (!world.isClientSide) player.openMenu(new AntiqueBagContainerMenu.Provider());
+        if (!level.isClientSide) player.openMenu(new AntiqueBagContainerMenu.Provider());
         return InteractionResultHolder.success(player.getItemInHand(hand));
     }
 

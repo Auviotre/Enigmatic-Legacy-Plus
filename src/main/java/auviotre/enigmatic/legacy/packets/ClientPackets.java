@@ -308,6 +308,17 @@ public class ClientPackets {
         }
     }
 
+    public static void handle(PermanentOwnerSyncPacket packet) {
+        Level level = Minecraft.getInstance().level;
+        if (level != null) {
+            Entity entity = level.getEntity(packet.entityID);
+            if (entity instanceof PermanentItemEntity itemEntity) {
+                itemEntity.setOwnerId(packet.owner);
+                itemEntity.setThrowerId(packet.owner);
+            }
+        }
+    }
+
     public static void handle(AcceptorSyncPacket packet) {
         Level level = Minecraft.getInstance().level;
         if (level != null) {

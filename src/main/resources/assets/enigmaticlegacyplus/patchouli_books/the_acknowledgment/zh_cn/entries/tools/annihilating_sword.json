@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.annihilating_sword.name",
+  "icon": "enigmaticlegacyplus:annihilating_sword",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:book/tools/annihilating_sword",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90200,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.annihilating_sword.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:annihilation",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.annihilating_sword.page.2"
+    }
+  ]
+}

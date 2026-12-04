@@ -5,6 +5,9 @@
   "priority": false,
   "advancement": "enigmaticlegacyplus:main/cursed_ring",
   "sortnum": 10,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:soul_crystal": 0
+  },
   "pages": [
     {
       "type": "text",

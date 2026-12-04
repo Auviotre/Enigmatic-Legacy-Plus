@@ -1,5 +1,7 @@
 package auviotre.enigmatic.legacy.contents.entity;
 
+import auviotre.enigmatic.legacy.contents.item.rings.RedemptionRing;
+import auviotre.enigmatic.legacy.contents.item.combat.TotemOfSprite;
 import auviotre.enigmatic.legacy.handlers.EnigmaticHandler;
 import auviotre.enigmatic.legacy.packets.client.IchorSpriteBeamPacket;
 import auviotre.enigmatic.legacy.registries.*;
@@ -16,7 +18,6 @@ import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.Difficulty;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
@@ -48,6 +49,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 import javax.annotation.Nullable;
 import java.util.Optional;
+import java.util.UUID;
 
 public class IchorSprite extends PathfinderMob implements TraceableEntity {
     public static final int BEAM_RANGE = 8;
@@ -77,6 +79,8 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
     private LivingEntity clientSideCachedAttackTarget;
     private int clientAnimationTime;
     private int clientAnimationTime0;
+    @Nullable
+    private LivingEntity cachedOwner;
 
     public IchorSprite(EntityType<? extends PathfinderMob> type, Level level) {
         super(type, level);
@@ -138,9 +142,9 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
                 }
             }
             this.setAttackTimer(Math.min(64, attackTimer + 1));
-            if ((this.getOwner() == null || !this.getOwner().isAlive()) && !this.level().isClientSide) {
-                if (this.level() instanceof ServerLevel level)
-                    level.sendParticles(ParticleTypes.EXPLOSION, this.getX(), this.getY(), this.getZ(), 1, 0, 0, 0, 0);
+            LivingEntity owner = this.getOwner();
+            if (this.level() instanceof ServerLevel level && this.tickCount > 24 && (owner == null || !owner.isAlive())) {
+                level.sendParticles(ParticleTypes.EXPLOSION, this.getX(), this.getY(), this.getZ(), 1, 0, 0, 0, 0);
                 this.discard();
             }
         }
@@ -227,12 +231,23 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
         if (entity instanceof IchorSprite sprite) this.setOwner(sprite.getOwner());
     }
 
-    public LivingEntity getOwner() {
-        return this.getBrain().getMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get()).orElse(null);
+    public @Nullable LivingEntity getOwner() {
+        if (this.cachedOwner != null && !this.cachedOwner.isRemoved()) return this.cachedOwner;
+        if (this.level() instanceof ServerLevel level) {
+            Optional<UUID> memory = this.getBrain().getMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
+            if (memory.isEmpty()) return null;
+            Entity entity = level.getEntity(memory.get());
+            if (entity instanceof LivingEntity livingEntity) {
+                this.cachedOwner = livingEntity;
+                return this.cachedOwner;
+            }
+        }
+        return null;
     }
 
-    public void setOwner(LivingEntity owner) {
-        this.getBrain().setMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get(), owner);
+    public void setOwner(@Nullable LivingEntity owner) {
+        if (owner == null) return;
+        this.getBrain().setMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get(), owner.getUUID());
     }
 
     @Nullable
@@ -284,10 +299,13 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
     }
 
     protected InteractionResult mobInteract(Player player, InteractionHand hand) {
-        ItemStack itemInHand = player.getItemInHand(hand);
-        if (this.getMainHandItem().isEmpty() && this.isEffectiveAi() && this.getBrain().isActive(Activity.IDLE) && itemInHand.isEmpty()) {
-            this.setItemInHand(InteractionHand.MAIN_HAND, itemInHand.copyWithCount(1));
-            itemInHand.consume(1, player);
+        ItemStack stack = player.getItemInHand(hand);
+        if (player != this.getOwner()) return InteractionResult.PASS;
+        boolean flag = !stack.has(EnigmaticComponents.BLESSED) && stack.getOrDefault(EnigmaticComponents.CURSED, false) && !stack.has(EnigmaticComponents.ELDRITCH);
+        if (flag) flag = TotemOfSprite.checkNotEvilItem(player.level(), stack.getItem()) && RedemptionRing.Helper.getLevel(player) > 6;
+        if (!stack.isEmpty() && this.isEffectiveAi() && this.getBrain().isActive(Activity.IDLE) && (flag || stack.is(EnigmaticItems.SACRED_CRYSTAL) || stack.is(EnigmaticItems.ICHOR_DROPLET) && this.getHealth() != this.getMaxHealth())) {
+            this.setItemInHand(InteractionHand.MAIN_HAND, stack.copyWithCount(1));
+            stack.consume(1, player);
             return InteractionResult.sidedSuccess(player.level().isClientSide());
         }
         return super.mobInteract(player, hand);
@@ -307,8 +325,11 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
 
         protected void tick(ServerLevel level, IchorSprite sprite, long gameTime) {
             LivingEntity owner = sprite.getOwner();
-            if (owner != null && !owner.closerThan(sprite, range * 0.6)) {
-                sprite.getBrain().setMemory(MemoryModuleType.WALK_TARGET, new WalkTarget(new EntityTracker(owner, true), 1.0F, range));
+            if (owner != null) {
+                ItemStack stack = owner.getMainHandItem();
+                boolean flag = !stack.has(EnigmaticComponents.BLESSED) && stack.getOrDefault(EnigmaticComponents.CURSED, false) && !stack.has(EnigmaticComponents.ELDRITCH);
+                if (!owner.closerThan(sprite, flag ? range * 0.1 : range * 0.6))
+                    sprite.getBrain().setMemory(MemoryModuleType.WALK_TARGET, new WalkTarget(new EntityTracker(owner, true), 1.0F, range));
             }
         }
     }
@@ -334,13 +355,27 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
             if (owner != null && !sprite.getMainHandItem().isEmpty()) {
                 this.transTimer++;
                 if (this.transTimer > 100) {
-                    ItemStack copy = sprite.getMainHandItem().copy();
-                    copy.set(EnigmaticComponents.BLESSED, true);
-                    BehaviorUtils.throwItem(sprite, copy, sprite.position());
-                    sprite.setItemSlot(EquipmentSlot.MAINHAND, ItemStack.EMPTY);
-                    sprite.swing(InteractionHand.MAIN_HAND);
-                    this.transTimer = 0;
-                    this.doStop(level, sprite, gameTime);
+                    ItemStack stack = sprite.getMainHandItem();
+                    if (stack.is(EnigmaticItems.SACRED_CRYSTAL)) {
+                        BehaviorUtils.throwItem(sprite, EnigmaticItems.TOTEM_OF_SPRITE.toStack(), sprite.position());
+                        level.sendParticles(ParticleTypes.EXPLOSION, sprite.getX(), sprite.getY(), sprite.getZ(), 1, 0, 0, 0, 0);
+                        level.sendParticles(EnigmaticParticles.ICHOR.get(), sprite.getX(), sprite.getY(), sprite.getZ(), 16, 0, 0, 0, 0.1);
+                        sprite.discard();
+                    } else if (stack.is(EnigmaticItems.ICHOR_DROPLET)) {
+                        level.sendParticles(EnigmaticParticles.ICHOR.get(), sprite.getX(), sprite.getY(), sprite.getZ(), 8, 0, 0, 0, 0.1);
+                        sprite.heal(sprite.getMaxHealth() * 0.2F);
+                    } else {
+                        stack.set(EnigmaticComponents.BLESSED, true);
+                        stack.set(EnigmaticComponents.BETRAYED, true);
+                        BehaviorUtils.throwItem(sprite, stack, sprite.position());
+                        if (sprite.getOwner() instanceof Player player) {
+                            player.getCooldowns().addCooldown(EnigmaticItems.TOTEM_OF_SPRITE.get(), 1600);
+                        }
+                        sprite.setItemSlot(EquipmentSlot.MAINHAND, ItemStack.EMPTY);
+                        sprite.swing(InteractionHand.MAIN_HAND);
+                        this.transTimer = 0;
+                        this.doStop(level, sprite, gameTime);
+                    }
                 }
             }
         }
@@ -361,11 +396,13 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
 
         protected void start(ServerLevel level, IchorSprite sprite, long gameTime) {
             LivingEntity owner = sprite.getOwner();
-            if (owner != null && sprite.tickCount % 4 == 0) {
+            if (owner != null && sprite.tickCount % 5 == 0) {
                 float amount = Math.max(0.1F, (owner.getMaxHealth() - owner.getHealth()) * 0.1F);
-                owner.heal(Math.min(amount, Math.max(sprite.getHealth() / 5.0F, 1.0F)));
+                amount = Math.min(amount, Math.max(sprite.getHealth() / 5.0F, 0.5F));
+                if (owner instanceof Player) amount *= 0.5F;
+                owner.heal(amount);
                 if (owner.getRandom().nextBoolean() && sprite.tickCount % 40 == 0) {
-                    owner.addEffect(new MobEffectInstance(EnigmaticEffects.PURE_RESISTANCE, 100));
+                    owner.addEffect(new MobEffectInstance(EnigmaticEffects.PURE_RESISTANCE, 160));
                 }
             }
         }
@@ -376,7 +413,7 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
         private int randomMoveTime = 0;
 
         public BeamAttack() {
-            super(ImmutableMap.of(MemoryModuleType.LOOK_TARGET, MemoryStatus.REGISTERED, MemoryModuleType.ATTACK_TARGET, MemoryStatus.VALUE_PRESENT), 1200);
+            super(ImmutableMap.of(MemoryModuleType.LOOK_TARGET, MemoryStatus.REGISTERED, MemoryModuleType.WALK_TARGET, MemoryStatus.REGISTERED, MemoryModuleType.ATTACK_TARGET, MemoryStatus.VALUE_PRESENT), 1200);
         }
 
         private static @Nullable LivingEntity getAttackTarget(LivingEntity entity) {
@@ -424,10 +461,9 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
                     if (nextTimer > 0 && nextTimer < 64) {
                         sprite.setActiveAttackTarget(target.getId());
                     } else if (nextTimer >= 64) {
-                        float f = 1.0F;
+                        float f = 1.0F + 0.5F * sprite.level().getDifficulty().getId();
                         MobEffectInstance effect = target.getEffect(EnigmaticEffects.ICHOR_CORROSION);
                         if (effect != null) f += (effect.getAmplifier() + 1) * 0.4F;
-                        if (sprite.level().getDifficulty() == Difficulty.HARD) f += 2.0F;
                         if (EnigmaticHandler.isTheCursedOne(target)) f *= 1.6F;
                         PacketDistributor.sendToPlayersNear(level, null, sprite.getX(), sprite.getY(), sprite.getZ(), 16,
                                 new IchorSpriteBeamPacket(sprite.getEyePosition(), target.position().add(0, target.getBbHeight() * 0.5, 0)));
@@ -521,34 +557,33 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
         }
 
         private static Optional<? extends LivingEntity> getOwnerTarget(Mob mob) {
-            Optional<LivingEntity> memory = mob.getBrain().getMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
-            if (memory.isPresent()) {
-                LivingEntity owner = memory.get();
-                LivingEntity hurtByMob = owner.getLastHurtByMob();
-                LivingEntity lastHurtMob = owner.getLastHurtMob();
-                if (hurtByMob != null && hurtByMob != owner) return Optional.of(hurtByMob);
-                if (owner instanceof Mob mobOwner && mobOwner.getTarget() != null)
+            Optional<LivingEntity> owner = BehaviorUtils.getLivingEntityFromUUIDMemory(mob, EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
+            if (owner.isPresent() && mob instanceof IchorSprite sprite && sprite.level() instanceof ServerLevel level) {
+                LivingEntity hurtByMob = owner.get().getLastHurtByMob();
+                LivingEntity lastHurtMob = owner.get().getLastHurtMob();
+                if (hurtByMob != null && hurtByMob != owner.get() && hurtByMob != mob) return Optional.of(hurtByMob);
+                if (owner.get() instanceof Mob mobOwner && mobOwner.getTarget() != null && mobOwner.getTarget() != mob)
                     return Optional.of(mobOwner.getTarget());
-                if (lastHurtMob != owner) return Optional.ofNullable(lastHurtMob);
+                if (lastHurtMob != owner.get() && lastHurtMob != mob) return Optional.ofNullable(lastHurtMob);
             }
             return Optional.empty();
         }
 
         private static Optional<? extends LivingEntity> findNearestValidAttackTarget(Mob mob) {
-            Optional<LivingEntity> owner = mob.getBrain().getMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
+            Optional<LivingEntity> owner = BehaviorUtils.getLivingEntityFromUUIDMemory(mob, EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
             Optional<LivingEntity> optional = BehaviorUtils.getLivingEntityFromUUIDMemory(mob, MemoryModuleType.ANGRY_AT);
-            if (optional.isPresent() && optional.get() != owner.orElse(null) && Sensor.isEntityAttackableIgnoringLineOfSight(mob, optional.get())) {
+            if (optional.isPresent() && optional.get() != owner.orElse(null) && optional.get() != mob && Sensor.isEntityAttackableIgnoringLineOfSight(mob, optional.get())) {
                 return optional;
             } else {
                 Optional<? extends LivingEntity> optional1 = getTargetIfWithinRange(mob);
                 Optional<? extends LivingEntity> entity = optional1.isPresent() ? optional1 : mob.getBrain().getMemory(MemoryModuleType.NEAREST_VISIBLE_NEMESIS);
-                return entity.orElse(null) != owner.orElse(null) ? entity : Optional.empty();
+                return entity.isPresent() && entity.get() != owner.orElse(null) && entity.get() != mob ? entity : Optional.empty();
             }
         }
 
         public static Optional<? extends LivingEntity> getHurtBy(Mob mob) {
-            Optional<LivingEntity> optional = mob.getBrain().getMemory(EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
-            return mob.getBrain().getMemory(MemoryModuleType.HURT_BY).map(DamageSource::getEntity).filter((entity) -> entity instanceof LivingEntity && entity != optional.orElse(null)).map((entity) -> (LivingEntity) entity);
+            Optional<LivingEntity> owner = BehaviorUtils.getLivingEntityFromUUIDMemory(mob, EnigmaticMemories.ICHOR_SPRITE_OWNER.get());
+            return mob.getBrain().getMemory(MemoryModuleType.HURT_BY).map(DamageSource::getEntity).filter((entity) -> entity instanceof LivingEntity && entity != owner.orElse(null)).map((entity) -> (LivingEntity) entity);
         }
 
         private static Optional<? extends LivingEntity> getTargetIfWithinRange(Mob mob) {
@@ -560,7 +595,6 @@ public class IchorSprite extends PathfinderMob implements TraceableEntity {
             brain.setActiveActivityToFirstValid(ImmutableList.of(Activity.FIGHT, Activity.IDLE));
             sprite.setAggressive(brain.hasMemoryValue(MemoryModuleType.ATTACK_TARGET));
         }
-
 
         public static BehaviorControl<Mob> createOutOfReach(float speedModifier) {
             return BehaviorBuilder.create(instance -> instance.group(instance.registered(MemoryModuleType.WALK_TARGET), instance.registered(MemoryModuleType.LOOK_TARGET), instance.present(MemoryModuleType.ATTACK_TARGET), instance.registered(MemoryModuleType.NEAREST_VISIBLE_LIVING_ENTITIES))

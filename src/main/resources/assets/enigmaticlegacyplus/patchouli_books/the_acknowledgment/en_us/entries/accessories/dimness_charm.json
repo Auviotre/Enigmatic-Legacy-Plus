@@ -1,0 +1,25 @@
+{
+  "name": "book.enigmaticlegacy.entry.dimness_charm.name",
+  "icon": "enigmaticlegacyplus:dimness_charm",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/dimness_charm",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90040,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dimness_charm.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:dimness_charm",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.dimness_charm.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dimness_charm.page.3"
+    }
+  ]
+}

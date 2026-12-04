@@ -2,6 +2,7 @@ package auviotre.enigmatic.legacy.contents.item.food;
 
 import auviotre.enigmatic.legacy.EnigmaticLegacy;
 import auviotre.enigmatic.legacy.api.item.IItemHelper;
+import auviotre.enigmatic.legacy.compat.CompatHandler;
 import auviotre.enigmatic.legacy.contents.attachement.EnigmaticData;
 import auviotre.enigmatic.legacy.contents.item.generic.BaseItem;
 import auviotre.enigmatic.legacy.handlers.TooltipHandler;
@@ -72,7 +73,8 @@ public class ForbiddenFruit extends BaseItem {
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
         EnigmaticData data = entity.getData(EnigmaticAttachments.ENIGMATIC_DATA);
         data.setForbiddenCursed(true);
-        if (entity instanceof ServerPlayer serverPlayer) EnigmaticTriggers.ENIGMATIC_TRIGGER.get().trigger(serverPlayer, 9);
+        if (entity instanceof ServerPlayer serverPlayer)
+            EnigmaticTriggers.ENIGMATIC_TRIGGER.get().trigger(serverPlayer, 9);
         return super.finishUsingItem(stack, level, entity);
     }
 
@@ -90,7 +92,7 @@ public class ForbiddenFruit extends BaseItem {
         private static void onEffectApply(MobEffectEvent.@NotNull Applicable event) {
             if (isForbiddenCursed(event.getEntity())) {
                 MobEffectInstance effect = event.getEffectInstance();
-                if (effect != null && (effect.is(MobEffects.HUNGER) || effect.is(MobEffects.CONFUSION))) {
+                if (effect != null && (effect.is(MobEffects.HUNGER) || effect.is(MobEffects.CONFUSION) || effect.is(CompatHandler.NourishEffect))) {
                     event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
                 }
             }
@@ -112,6 +114,7 @@ public class ForbiddenFruit extends BaseItem {
                 foodStats.setFoodLevel(20);
                 foodStats.saturationLevel = 0F;
                 if (player.hasEffect(MobEffects.HUNGER)) player.removeEffect(MobEffects.HUNGER);
+                if (player.hasEffect(CompatHandler.NourishEffect)) player.removeEffect(CompatHandler.NourishEffect);
             }
         }
     }

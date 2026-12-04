@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.starlight.name",
+  "icon": "enigmaticlegacyplus:starlight_ingot",
+  "category": "enigmaticlegacyplus:materials",
+  "advancement": "enigmaticlegacyplus:book/materials/starlight",
+  "priority": false,
+  "sortnum": 1060,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:starlight_particle": 1,
+    "enigmaticlegacyplus:starlight_block": 1
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.starlight.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:starlight_ingot",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.starlight.page.2"
+    }
+  ]
+}

@@ -10,9 +10,12 @@
     - **Potion of Purification**
     - **Starlight Ingot**
     - **Charming Insignia**
+    - **The Necklaces**
+    - **Overgrowth**
     - ...
 - Added new features to **Tome of Void**.
 - Added lots of **Advancements**.
+- Added entries of **The Acknowledgement** for most items.
 - Built-in resource pack of 3D Book Models now available.
 
 **Changes:**
@@ -23,6 +26,7 @@
 - Added special visual effects for certain **Abyssal** items.
 - Completed AI curse boosts for nearly all mobs.
 - Changed mod compatibility from **Thirst Was Taken** to **Thirst Was Reclaimed**.
+- Added entity tag blacklists to prevent the effect of **Ode to Living Beings**.
 - Adjusted the categories of most recipes.
 
 **Fixes:**
@@ -32,8 +36,10 @@
 - Fixed an issue where **Etheric Resonance** was not taking effect in the curio slot.
 - Fixed an issue where the **Spelltuner** failed to provide Water Breathing.
 - Fixed potential lag issues related to **Charm of Scorched Sun**.
+- Fixed an issue related to **Dislocation Ring**.
 - Fixed an issue related to **The Burden of Desolation**.
 - Fixed an issue related to **Annihilation** recipe.
+- Fixed an issue where some loot could not be obtained properly.
 - Fixed some minor issues.
 
 ### Release 1.0.0 [2026/05/10]

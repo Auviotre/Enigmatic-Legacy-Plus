@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.fabulous_scroll.name",
+  "icon": "enigmaticlegacyplus:fabulous_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/fabulous_scroll",
+  "priority": false,
+  "sortnum": 4140,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.fabulous_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:fabulous_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.fabulous_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.fabulous_scroll.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

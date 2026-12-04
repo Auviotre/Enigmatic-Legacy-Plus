@@ -1,0 +1,92 @@
+{
+  "processor": "auviotre.enigmatic.legacy.compat.processors.SpellstoneRecipeProcessor",
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#heading",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "enigmaticlegacyplus:textures/gui/patchouli/spellstone_crafting_overlay.png",
+      "x": 0,
+      "y": 0,
+      "width": 111,
+      "height": 76,
+      "u": 0,
+      "v": 0
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#core",
+      "framed": "false",
+      "x": 30,
+      "y": 30
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input1",
+      "framed": "false",
+      "x": 55,
+      "y": 5
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input2",
+      "framed": "false",
+      "x": 30,
+      "y": 5
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input3",
+      "framed": "false",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input4",
+      "framed": "false",
+      "x": 5,
+      "y": 30
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input5",
+      "framed": "false",
+      "x": 5,
+      "y": 55
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input6",
+      "framed": "false",
+      "x": 30,
+      "y": 55
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#input7",
+      "framed": "false",
+      "x": 55,
+      "y": 55
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#output",
+      "framed": false,
+      "link_recipe": true,
+      "x": 88,
+      "y": 30
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 1,
+      "y": 78,
+      "max_width": 115
+    }
+  ]
+}

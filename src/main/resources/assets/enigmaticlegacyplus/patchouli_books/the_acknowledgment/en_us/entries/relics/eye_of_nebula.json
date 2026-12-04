@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.eye_of_nebula.name",
+  "icon": "enigmaticlegacyplus:eye_of_nebula",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/eye_of_nebula",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.eye_of_nebula.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:eye_of_nebula",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.eye_of_nebula.heading.1",
+      "text": "book.enigmaticlegacy.entry.eye_of_nebula.page.2"
+    }
+  ]
+}

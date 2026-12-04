@@ -32,6 +32,8 @@ import java.io.IOException;
 @OnlyIn(Dist.CLIENT)
 @Mixin(GameRenderer.class)
 public class MixinGameRenderer {
+    @Unique
+    private static final ResourceLocation DARKEN_LOCATION = EnigmaticLegacy.location("shaders/post/darken.json");
     @Shadow
     @Final
     Minecraft minecraft;
@@ -39,9 +41,12 @@ public class MixinGameRenderer {
     @Final
     private Camera mainCamera;
     @Unique
-    private static final ResourceLocation DARKEN_LOCATION = EnigmaticLegacy.location("shaders/post/darken.json");
-    @Unique
     private @Nullable PostChain darkenEffect;
+
+    private static float[] uniform(float r, float g, float b) {
+        float v = r + g + b;
+        return new float[]{r / v, g / v, b / v};
+    }
 
     @Inject(method = "resize", at = @At("RETURN"))
     public void resize(int width, int height, CallbackInfo info) {
@@ -92,10 +97,5 @@ public class MixinGameRenderer {
             this.darkenEffect.setUniform("Saturation", 1.0F - mix * 0.36F);
             this.darkenEffect.process(deltaTracker.getGameTimeDeltaTicks());
         }
-    }
-
-    private static float[] uniform(float r, float g, float b) {
-        float v = r + g + b;
-        return new float[]{r / v, g / v, b / v};
     }
 }

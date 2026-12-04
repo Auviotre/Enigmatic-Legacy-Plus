@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.extradimensional_eye.name",
+  "icon": "enigmaticlegacyplus:extradimensional_eye",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/extradimensional_eye",
+  "priority": false,
+  "sortnum": 8060,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.extradimensional_eye.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:extradimensional_eye",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.extradimensional_eye.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.extradimensional_eye.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.extradimensional_eye.page.4"
+    }
+  ]
+}

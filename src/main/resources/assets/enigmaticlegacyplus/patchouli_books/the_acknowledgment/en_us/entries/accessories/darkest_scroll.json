@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.darkest_scroll.name",
+  "icon": "enigmaticlegacyplus:darkest_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/misc/darkest_scroll",
+  "priority": false,
+  "sortnum": 4300,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.darkest_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:darkest_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.darkest_scroll.page.2"
+    }
+  ]
+}

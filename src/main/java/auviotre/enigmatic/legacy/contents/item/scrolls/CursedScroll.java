@@ -56,7 +56,7 @@ public class CursedScroll extends CursedCurioItem {
         damageBoost = builder.defineInRange("attackDamage", 4, 1, 20);
         miningBoost = builder.defineInRange("miningSpeed", 4, 0, 20);
         regenBoost = builder.defineInRange("regeneration", 4, 1, 20);
-        decayFactor = builder.defineInRange("decayFactor", 0.1, 0.0, 1.0);
+        decayFactor = builder.defineInRange("decayFactor", 0.1, 0.0, 0.9);
         builder.pop(2);
     }
 
@@ -111,7 +111,7 @@ public class CursedScroll extends CursedCurioItem {
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedScroll6");
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedScroll1", ChatFormatting.GOLD, String.format("%.1f%%", damageBoost.get() * curses));
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedScroll2", ChatFormatting.GOLD, String.format("%.1f%%", Math.min(miningBoost.get() * curses, 200)));
-            TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedScroll3", ChatFormatting.GOLD, String.format("%.1f%%", (regenBoost.get() * curses)));
+            TooltipHandler.line(list, "tooltip.enigmaticlegacy.cursedScroll3", ChatFormatting.GOLD, String.format("%.1f%%", regenBoost.get() * curses));
         }
         TooltipHandler.line(list);
         TooltipHandler.cursedOnly(list, stack);

@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.desolation_ring.name",
+  "icon": "enigmaticlegacyplus:desolation_ring",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/desolation_ring",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90030,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.desolation_ring.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:desolation_ring",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.desolation_ring.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.desolation_ring.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

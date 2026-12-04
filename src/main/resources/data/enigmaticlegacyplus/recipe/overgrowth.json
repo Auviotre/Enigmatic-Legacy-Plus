@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "equipment",
+    "key": {
+        "B": {
+            "item": "minecraft:bow"
+        },
+        "C": {
+            "item": "minecraft:cherry_leaves"
+        },
+        "E": {
+            "item": "minecraft:emerald"
+        },
+        "L": {
+            "tag": "minecraft:leaves"
+        },
+        "V": {
+            "item": "minecraft:vine"
+        },
+        "X": {
+            "item": "enigmaticlegacyplus:revival_leaf"
+        }
+    },
+    "pattern": [
+        "LCE",
+        "XBV",
+        "LCE"
+    ],
+    "result": {
+        "count": 1,
+        "id": "enigmaticlegacyplus:overgrowth"
+    }
+}

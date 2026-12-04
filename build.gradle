@@ -129,11 +129,14 @@ dependencies {
     implementation "curse.maven:sophisticated-backpacks-422301:8084526"
     implementation "curse.maven:sophisticated-core-618298:8084486"
 
+    implementation "curse.maven:farmers-delight-398521:8765184"
+
     implementation "curse.maven:placebo-283644:6926281"
     implementation "curse.maven:apothic-attributes-898963:6751650"
     implementation "curse.maven:apothic-enchanting-1063926:6926290"
 
 //    implementation "curse.maven:mob-battle-mod-268746:8065542"
+    implementation "curse.maven:lootr-361276:8968561"
 
     implementation "curse.maven:mystical-agriculture-246640:8344249"
     implementation "curse.maven:cucumber-272335:8035802"

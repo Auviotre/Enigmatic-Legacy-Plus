@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.enchantment_transposer.name",
+  "icon": "enigmaticlegacyplus:enchantment_transposer",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/enchantment_transposer",
+  "priority": false,
+  "sortnum": 8030,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.enchantment_transposer.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:enchantment_transposer",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.enchantment_transposer.page.2"
+    }
+  ]
+}

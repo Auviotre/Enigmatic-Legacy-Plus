@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ethereal_lantern.name",
+  "icon": "enigmaticlegacyplus:ethereal_lantern",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/decorations/ethereal_lantern",
+  "priority": false,
+  "sortnum": 8095,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ethereal_lantern.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ethereal_lantern",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ethereal_lantern.page.2"
+    }
+  ]
+}

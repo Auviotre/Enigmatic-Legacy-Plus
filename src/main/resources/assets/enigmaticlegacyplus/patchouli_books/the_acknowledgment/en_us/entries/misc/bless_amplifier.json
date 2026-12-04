@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.bless_amplifier.name",
+  "icon": "enigmaticlegacyplus:bless_amplifier",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/bless_amplifier",
+  "priority": false,
+  "sortnum": 8310,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.bless_amplifier.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:bless_amplifier",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.bless_amplifier.page.2"
+    }
+  ]
+}

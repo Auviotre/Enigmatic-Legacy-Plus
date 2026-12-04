@@ -1,0 +1,54 @@
+{
+  "name": "book.enigmaticlegacy.entry.haste_potion.name",
+  "icon": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:book/brewing/haste_potion",
+  "priority": false,
+  "sortnum": 6100,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'minecraft:awkward'}]",
+      "catalyst": "minecraft:quartz",
+      "output": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "heading": "book.enigmaticlegacy.entry.haste_potion.heading.1",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.2"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "catalyst": "minecraft:redstone",
+      "output": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:long_haste'}]",
+      "heading": "book.enigmaticlegacy.entry.haste_potion.heading.2",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.3"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "catalyst": "minecraft:glowstone_dust",
+      "output": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:strong_haste'}]",
+      "heading": "book.enigmaticlegacy.entry.haste_potion.heading.3",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.4"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "catalyst": "minecraft:gunpowder",
+      "output": "minecraft:splash_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "heading": "book.enigmaticlegacy.entry.haste_potion.heading.4",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.5"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing_static",
+      "input": "minecraft:splash_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "catalyst": "minecraft:dragon_breath",
+      "output": "minecraft:lingering_potion[minecraft:potion_contents={potion:'enigmaticlegacyplus:haste'}]",
+      "heading": "book.enigmaticlegacy.entry.haste_potion.heading.5",
+      "text": "book.enigmaticlegacy.entry.haste_potion.page.6"
+    }
+  ]
+}

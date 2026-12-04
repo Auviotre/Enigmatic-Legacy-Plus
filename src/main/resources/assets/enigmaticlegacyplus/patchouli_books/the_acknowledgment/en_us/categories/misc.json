@@ -1,0 +1,7 @@
+{
+  "name": "book.enigmaticlegacy.category.misc.name",
+  "description": "book.enigmaticlegacy.category.misc.desc",
+  "icon": "enigmaticlegacyplus:extradimensional_eye",
+  "sortnum": 80,
+  "secret": false
+}

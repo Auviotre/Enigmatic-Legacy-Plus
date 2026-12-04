@@ -1,6 +1,6 @@
 package auviotre.enigmatic.legacy.contents.entity.projectile;
 
-import auviotre.enigmatic.legacy.contents.item.tools.IchorSpear;
+import auviotre.enigmatic.legacy.contents.item.combat.IchorSpear;
 import auviotre.enigmatic.legacy.registries.EnigmaticEffects;
 import auviotre.enigmatic.legacy.registries.EnigmaticEntities;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;

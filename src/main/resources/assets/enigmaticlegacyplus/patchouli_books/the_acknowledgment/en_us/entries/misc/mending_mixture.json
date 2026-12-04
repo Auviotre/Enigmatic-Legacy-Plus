@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.mending_mixture.name",
+  "icon": "enigmaticlegacyplus:mending_mixture",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/mending_mixture",
+  "priority": false,
+  "sortnum": 8040,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.mending_mixture.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:mending_mixture",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.mending_mixture.page.2"
+    }
+  ]
+}

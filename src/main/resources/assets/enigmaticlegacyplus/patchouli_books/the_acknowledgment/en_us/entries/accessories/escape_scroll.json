@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.escape_scroll.name",
+  "icon": "enigmaticlegacyplus:escape_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/escape_scroll",
+  "priority": false,
+  "sortnum": 4120,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.escape_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:escape_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.escape_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.escape_scroll.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

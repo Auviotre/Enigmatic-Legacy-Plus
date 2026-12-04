@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.cosmic_cake.name",
+  "icon": "enigmaticlegacyplus:cosmic_cake",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/food/cosmic_cake",
+  "priority": false,
+  "sortnum": 8110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cosmic_cake.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:cosmic_cake",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.cosmic_cake.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cosmic_cake.page.3"
+    }
+  ]
+}

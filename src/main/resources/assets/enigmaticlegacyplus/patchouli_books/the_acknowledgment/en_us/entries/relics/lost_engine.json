@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.lost_engine.name",
+  "icon": "enigmaticlegacyplus:lost_engine",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/lost_engine",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.lost_engine.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:lost_engine",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.lost_engine.heading.1",
+      "text": "book.enigmaticlegacy.entry.lost_engine.page.2"
+    }
+  ]
+}

@@ -51,6 +51,7 @@ public class PermanentItemRenderer extends EntityRenderer<PermanentItemEntity> {
             if (entity.acceptors == null) return;
             if (!entity.acceptors.contains(player.getUUID())) return;
         }
+        if (stack.getItem() instanceof IPermanentCrystal && !player.getUUID().equals(entity.getOwnerId())) return;
 
         poseStack.pushPose();
 

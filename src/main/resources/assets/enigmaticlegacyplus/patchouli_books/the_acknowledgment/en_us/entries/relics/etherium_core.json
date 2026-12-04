@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.etherium_core.name",
+  "icon": "enigmaticlegacyplus:etherium_core",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/etherium_core",
+  "priority": false,
+  "sortnum": 5220,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_core.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:spellstone_crafting",
+      "recipe": "enigmaticlegacyplus:etherium_core",
+      "heading": " ",
+      "text": "book.enigmaticlegacy.entry.etherium_core.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_core.page.3"
+    }
+  ]
+}

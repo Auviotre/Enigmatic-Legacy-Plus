@@ -26,6 +26,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.event.AnvilUpdateEvent;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
@@ -78,7 +79,7 @@ public class LoreInscriber extends BaseItem {
 
         static ItemStack setLoreString(ItemStack stack, String string, int index) {
             if (!stack.has(DataComponents.LORE)) return stack;
-            List<Component> list = Objects.requireNonNull(stack.get(DataComponents.LORE)).lines();
+            List<Component> list = new ArrayList<>(Objects.requireNonNull(stack.get(DataComponents.LORE)).lines());
             if (list.size() - 1 >= index) list.set(index, Component.literal(string));
             else list.add(Component.literal(string));
             stack.set(DataComponents.LORE, new ItemLore(list));
@@ -87,7 +88,7 @@ public class LoreInscriber extends BaseItem {
 
         static ItemStack removeLoreString(ItemStack stack, int index) {
             if (!stack.has(DataComponents.LORE)) return stack;
-            List<Component> list = Objects.requireNonNull(stack.get(DataComponents.LORE)).lines();
+            List<Component> list = new ArrayList<>(Objects.requireNonNull(stack.get(DataComponents.LORE)).lines());
             if (!list.isEmpty()) {
                 if (index == -1) list.removeLast();
                 else if (list.size() - 1 >= index) list.remove(index);

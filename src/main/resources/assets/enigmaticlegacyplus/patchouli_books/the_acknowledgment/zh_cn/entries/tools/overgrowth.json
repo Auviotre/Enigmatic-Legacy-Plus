@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.overgrowth.name",
+  "icon": "enigmaticlegacyplus:overgrowth",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/overgrowth",
+  "priority": false,
+  "sortnum": 2040,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.overgrowth.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:overgrowth",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.overgrowth.page.2"
+    }
+  ]
+}

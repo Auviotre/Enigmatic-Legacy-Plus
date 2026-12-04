@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.ichor_bottle.name",
+  "icon": "enigmaticlegacyplus:ichor_bottle",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/ichor_bottle",
+  "priority": false,
+  "sortnum": 5090,
+  "extra_recipe_mappings": {
+    "enigmaticlegacyplus:enchanted_ichor_bottle": 1
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichor_bottle.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:ichor_bottle",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.ichor_bottle.heading.1",
+      "text": "book.enigmaticlegacy.entry.ichor_bottle.page.2"
+    }
+  ]
+}

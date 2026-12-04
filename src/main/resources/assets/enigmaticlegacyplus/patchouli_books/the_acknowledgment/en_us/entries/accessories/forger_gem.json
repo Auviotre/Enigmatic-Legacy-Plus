@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.forger_gem.name",
+  "icon": "enigmaticlegacyplus:forger_gem",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/forger_gem",
+  "priority": false,
+  "sortnum": 4220,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.forger_gem.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:forger_gem",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.forger_gem.page.2"
+    }
+  ]
+}

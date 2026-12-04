@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.sharpshooter_enchantment.name",
+  "icon": "minecraft:enchanted_book",
+  "category": "enigmaticlegacyplus:enchantments",
+  "advancement": "enigmaticlegacyplus:book/enchantments/generic",
+  "priority": false,
+  "sortnum": 7000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:crossbow[enchantments={levels:{'enigmaticlegacyplus:sharpshooter':5}}]",
+      "link_recipe": false,
+      "title": "book.enigmaticlegacy.entry.sharpshooter_enchantment.heading.1",
+      "text": "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.2"
+    }
+  ]
+}

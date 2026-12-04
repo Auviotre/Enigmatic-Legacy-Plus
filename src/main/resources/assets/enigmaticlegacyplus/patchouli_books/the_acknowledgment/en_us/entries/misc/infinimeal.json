@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.infinimeal.name",
+  "icon": "enigmaticlegacyplus:infinimeal",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/infinimeal",
+  "priority": false,
+  "sortnum": 8050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infinimeal.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:infinimeal",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.infinimeal.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infinimeal.page.3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.illusion_lantern.name",
+  "icon": "enigmaticlegacyplus:illusion_lantern",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/illusion_lantern",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.illusion_lantern.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:illusion_lantern",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.illusion_lantern.heading.1",
+      "text": "book.enigmaticlegacy.entry.illusion_lantern.page.2"
+    }
+  ]
+}

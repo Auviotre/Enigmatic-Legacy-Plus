@@ -1,6 +1,6 @@
 package auviotre.enigmatic.legacy.client.renderer;
 
-import auviotre.enigmatic.legacy.contents.item.books.TheAcknowledgment;
+import auviotre.enigmatic.legacy.api.item.IEnigmaticBook;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.client.Minecraft;
@@ -32,10 +32,10 @@ public class AcknowledgmentNameRenderer {
         LocalPlayer player = Minecraft.getInstance().player;
         if (player != null) {
             ItemStack stack = player.getOffhandItem();
-            if (stack.isEmpty() || !(stack.getItem() instanceof TheAcknowledgment)) {
+            if (stack.isEmpty() || !(stack.getItem() instanceof IEnigmaticBook)) {
                 stack = player.getMainHandItem();
             }
-            if (!stack.isEmpty() && stack.getItem() instanceof TheAcknowledgment) {
+            if (!stack.isEmpty() && stack.getItem() instanceof IEnigmaticBook) {
                 customName = stack.getItem().getName(stack);
             }
         }

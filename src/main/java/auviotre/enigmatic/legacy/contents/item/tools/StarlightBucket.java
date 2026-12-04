@@ -5,6 +5,7 @@ import auviotre.enigmatic.legacy.api.item.IItemHelper;
 import auviotre.enigmatic.legacy.handlers.TooltipHandler;
 import auviotre.enigmatic.legacy.registries.EnigmaticComponents;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
+import auviotre.enigmatic.legacy.registries.EnigmaticSounds;
 import net.minecraft.ChatFormatting;
 import net.minecraft.advancements.CriteriaTriggers;
 import net.minecraft.core.BlockPos;
@@ -13,7 +14,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -130,7 +130,7 @@ public class StarlightBucket extends Item {
             return super.overrideOtherStackedOnMe(stack, other, slot, action, player, access);
         if (other.is(Tags.Items.BUCKETS) && !other.is(EnigmaticItems.STARLIGHT_BUCKET)) {
             stack.set(EnigmaticComponents.CONTENT, IItemHelper.getLocation(other.getItem()).toString());
-            player.playSound(SoundEvents.EXPERIENCE_ORB_PICKUP, 1.0F, 0.8F + 0.4F * player.getRandom().nextFloat() * 0.2F);
+            player.playSound(EnigmaticSounds.GENERIC.get(), 1.0F, 0.8F + 0.4F * player.getRandom().nextFloat() * 0.2F);
             return true;
         }
         return false;

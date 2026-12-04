@@ -1,0 +1,32 @@
+{
+  "name": "book.enigmaticlegacy.entry.cursed_stone.name",
+  "icon": "enigmaticlegacyplus:cursed_stone",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/cursed_stone",
+  "priority": false,
+  "sortnum": 8220,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_stone.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:cursed_stone",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.cursed_stone.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_stone.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_stone.page.4"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_stone.page.5"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.spelltuner.name",
+  "icon": "enigmaticlegacyplus:spelltuner",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/spelltuner",
+  "priority": false,
+  "sortnum": 4000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spelltuner.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:spelltuner",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.spelltuner.page.2"
+    }
+  ]
+}

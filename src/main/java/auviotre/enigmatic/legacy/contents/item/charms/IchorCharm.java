@@ -54,10 +54,11 @@ public class IchorCharm extends BaseCurioItem {
                     for (MobEffectInstance effect : effects) {
                         if (effect.getEffect().value().getCategory() == MobEffectCategory.HARMFUL) {
                             amplifier = Math.max(amplifier, effect.getAmplifier());
-                            duration =  Math.max(duration, effect.getDuration() / 2);
+                            duration = Math.max(duration, effect.getDuration() / 2);
                         }
                     }
-                    if (amplifier > -1) event.getEntity().addEffect(new MobEffectInstance(EnigmaticEffects.ICHOR_CORROSION,  duration, amplifier));
+                    if (amplifier > -1)
+                        event.getEntity().addEffect(new MobEffectInstance(EnigmaticEffects.ICHOR_CORROSION, duration, amplifier));
                 }
             }
         }

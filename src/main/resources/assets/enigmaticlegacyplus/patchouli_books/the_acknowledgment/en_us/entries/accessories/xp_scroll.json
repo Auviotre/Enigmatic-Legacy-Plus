@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.xp_scroll.name",
+  "icon": "enigmaticlegacyplus:xp_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/xp_scroll",
+  "priority": false,
+  "sortnum": 4110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.xp_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:xp_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.xp_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.xp_scroll.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.xp_scroll.page.4"
+    }
+  ]
+}

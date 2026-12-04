@@ -75,6 +75,7 @@ public class EnigmaticSetupHandler {
         builder.addRecipe(Ingredient.of(EnigmaticItems.RECALL_POTION), Ingredient.of(Items.FERMENTED_SPIDER_EYE), EnigmaticItems.WORMHOLE_POTION.toStack());
         builder.addStartMix(Items.QUARTZ, EnigmaticPotions.HASTE);
         builder.addMix(Potions.FIRE_RESISTANCE, Items.BLAZE_ROD, EnigmaticPotions.MOLTEN_HEART);
+        builder.addMix(EnigmaticPotions.MOLTEN_HEART, Items.REDSTONE, EnigmaticPotions.LONG_MOLTEN_HEART);
         builder.addMix(Potions.LONG_FIRE_RESISTANCE, Items.BLAZE_ROD, EnigmaticPotions.LONG_MOLTEN_HEART);
         builder.addMix(EnigmaticPotions.HASTE, Items.REDSTONE, EnigmaticPotions.LONG_HASTE);
         builder.addMix(EnigmaticPotions.HASTE, Items.GLOWSTONE_DUST, EnigmaticPotions.STRONG_HASTE);

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ichoroot.name",
+  "icon": "enigmaticlegacyplus:ichoroot",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/food/ichoroot",
+  "priority": false,
+  "sortnum": 8080,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichoroot.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ichoroot",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ichoroot.page.2"
+    }
+  ]
+}

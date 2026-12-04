@@ -1,0 +1,25 @@
+{
+  "name": "book.enigmaticlegacy.entry.eternal_binding_curse.name",
+  "icon": "minecraft:enchanted_book",
+  "category": "enigmaticlegacyplus:enchantments",
+  "advancement": "enigmaticlegacyplus:book/enchantments/generic",
+  "priority": false,
+  "sortnum": 7100,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.eternal_binding_curse.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:unwitnessed_amulet[enchantments={levels:{'enigmaticlegacyplus:eternal_binding_curse':1}}]",
+      "link_recipe": false,
+      "title": "book.enigmaticlegacy.entry.eternal_binding_curse.heading.1",
+      "text": "book.enigmaticlegacy.entry.eternal_binding_curse.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.eternal_binding_curse.page.3"
+    }
+  ]
+}

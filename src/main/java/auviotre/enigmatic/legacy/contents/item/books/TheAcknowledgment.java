@@ -2,6 +2,7 @@ package auviotre.enigmatic.legacy.contents.item.books;
 
 import auviotre.enigmatic.legacy.EnigmaticLegacy;
 import auviotre.enigmatic.legacy.api.item.IBagContent;
+import auviotre.enigmatic.legacy.api.item.IEnigmaticBook;
 import auviotre.enigmatic.legacy.api.item.IItemHelper;
 import auviotre.enigmatic.legacy.handlers.TooltipHandler;
 import net.minecraft.ChatFormatting;
@@ -27,7 +28,7 @@ import vazkii.patchouli.common.item.PatchouliDataComponents;
 import javax.annotation.Nonnull;
 import java.util.List;
 
-public class TheAcknowledgment extends Item implements IBagContent {
+public class TheAcknowledgment extends Item implements IBagContent, IEnigmaticBook {
     private static final ResourceLocation BOOK_ID = EnigmaticLegacy.location("the_acknowledgment");
 
     protected TheAcknowledgment(@NotNull Properties properties, float attackDamage, float attackSpeed) {

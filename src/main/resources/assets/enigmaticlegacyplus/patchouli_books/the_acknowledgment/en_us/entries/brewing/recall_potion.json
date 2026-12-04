@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.recall_potion.name",
+  "icon": "enigmaticlegacyplus:recall_potion",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:main/recall_potion",
+  "priority": false,
+  "sortnum": 6010,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.recall_potion.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing",
+      "result": "enigmaticlegacyplus:recall_potion",
+      "index": 0,
+      "heading": "book.enigmaticlegacy.entry.recall_potion.heading.1",
+      "text": "book.enigmaticlegacy.entry.recall_potion.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.recall_potion.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

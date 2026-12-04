@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.sacred_chalice.name",
+  "icon": "enigmaticlegacyplus:sacred_chalice",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/sacred_chalice",
+  "priority": false,
+  "sortnum": 8320,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.sacred_chalice.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:sacred_chalice",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.sacred_chalice.page.2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ichor_spear.name",
+  "icon": "enigmaticlegacyplus:ichor_spear",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/ichor_spear",
+  "priority": false,
+  "sortnum": 2030,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichor_spear.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ichor_spear",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ichor_spear.page.2"
+    }
+  ]
+}

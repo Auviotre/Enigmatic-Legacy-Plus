@@ -3,6 +3,7 @@ package auviotre.enigmatic.legacy.client.renderer.model;
 import auviotre.enigmatic.legacy.EnigmaticLegacy;
 import auviotre.enigmatic.legacy.contents.entity.IchorSprite;
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
 import net.minecraft.client.model.ArmedModel;
 import net.minecraft.client.model.HierarchicalModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
@@ -84,20 +85,11 @@ public class IchorSpriteModel extends HierarchicalModel<IchorSprite> implements 
     }
 
     public void translateToHand(HumanoidArm side, PoseStack poseStack) {
-        boolean flag = side == HumanoidArm.RIGHT;
-        ModelPart modelpart = flag ? this.rightArm : this.leftArm;
         this.root.translateAndRotate(poseStack);
         this.body.translateAndRotate(poseStack);
-        modelpart.translateAndRotate(poseStack);
-        poseStack.scale(0.55F, 0.55F, 0.55F);
-        this.offsetStackPosition(poseStack, flag);
-    }
-
-    private void offsetStackPosition(PoseStack poseStack, boolean rightSide) {
-        if (rightSide) {
-            poseStack.translate(0.046875, -0.15625, 0.078125);
-        } else {
-            poseStack.translate(-0.046875, -0.15625, 0.078125);
-        }
+        poseStack.translate(0.0F, 0.0625F, 0.1875F);
+        poseStack.mulPose(Axis.XP.rotation(this.rightArm.xRot));
+        poseStack.scale(0.7F, 0.7F, 0.7F);
+        poseStack.translate(0.0625F, 0.0F, 0.0F);
     }
 }

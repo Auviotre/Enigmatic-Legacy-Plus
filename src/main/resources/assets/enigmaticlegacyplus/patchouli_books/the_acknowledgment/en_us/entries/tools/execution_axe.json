@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.execution_axe.name",
+  "icon": "enigmaticlegacyplus:execution_axe",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/execution_axe",
+  "priority": false,
+  "sortnum": 2020,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.execution_axe.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:execution_axe",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.execution_axe.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.execution_axe.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.execution_axe.page.4"
+    }
+  ]
+}

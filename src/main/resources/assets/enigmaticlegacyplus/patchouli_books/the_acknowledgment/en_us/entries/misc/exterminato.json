@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.exterminato.name",
+  "icon": "enigmaticlegacyplus:exterminato",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/food/exterminato",
+  "priority": false,
+  "sortnum": 8070,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.exterminato.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:exterminato",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.exterminato.page.2"
+    }
+  ]
+}

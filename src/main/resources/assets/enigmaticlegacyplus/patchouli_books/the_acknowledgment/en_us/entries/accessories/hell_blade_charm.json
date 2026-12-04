@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.hell_blade_charm.name",
+  "icon": "enigmaticlegacyplus:hell_blade_charm",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:book/accessories/hell_blade_charm",
+  "priority": false,
+  "sortnum": 4240,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.hell_blade_charm.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:hell_blade_charm",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.hell_blade_charm.title",
+      "text": "book.enigmaticlegacy.entry.hell_blade_charm.page.2"
+    }
+  ]
+}

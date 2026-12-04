@@ -1,0 +1,32 @@
+{
+  "name": "book.enigmaticlegacy.entry.spellcore.name",
+  "icon": "enigmaticlegacyplus:spellcore",
+  "category": "enigmaticlegacyplus:materials",
+  "advancement": "enigmaticlegacyplus:book/materials/spellcore",
+  "priority": false,
+  "sortnum": 1000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellcore.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:spellstone_debris",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.spellcore.heading.1",
+      "text": "book.enigmaticlegacy.entry.spellcore.page.2"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:spellcore",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.spellcore.heading.2",
+      "text": "book.enigmaticlegacy.entry.spellcore.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.spellcore.page.4"
+    }
+  ]
+}

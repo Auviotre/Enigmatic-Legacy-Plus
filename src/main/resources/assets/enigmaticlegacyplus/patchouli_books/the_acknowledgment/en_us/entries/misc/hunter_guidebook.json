@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.hunter_guidebook.name",
+  "icon": "enigmaticlegacyplus:hunter_guidebook",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/hunter_guidebook",
+  "priority": false,
+  "sortnum": 8010,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.hunter_guidebook.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:hunter_guidebook",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.hunter_guidebook.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.hunter_guidebook.page.3"
+    }
+  ]
+}

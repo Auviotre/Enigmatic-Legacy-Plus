@@ -1,0 +1,27 @@
+{
+    "type": "enigmaticlegacyplus:cursed_shaped",
+    "category": "equipment",
+    "key": {
+        "F": {
+            "item": "minecraft:feather"
+        },
+        "P": {
+            "item": "enigmaticlegacyplus:pure_heart"
+        },
+        "S": {
+            "item": "enigmaticlegacyplus:sacred_crystal"
+        },
+        "X": {
+            "item": "minecraft:totem_of_undying"
+        }
+    },
+    "pattern": [
+        "FSF",
+        "PXP",
+        " S "
+    ],
+    "result": {
+        "count": 1,
+        "id": "enigmaticlegacyplus:totem_of_sprite"
+    }
+}

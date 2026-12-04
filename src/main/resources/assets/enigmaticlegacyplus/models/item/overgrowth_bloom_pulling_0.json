@@ -1,0 +1,6 @@
+{
+  "parent": "enigmaticlegacyplus:item/longbow",
+  "textures": {
+    "layer0": "enigmaticlegacyplus:item/overgrowth_bloom_pulling_0"
+  }
+}

@@ -15,6 +15,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
@@ -85,7 +86,9 @@ public class VoidStone extends BaseItem {
         TempStorage storage = stack.get(EnigmaticComponents.TEMPORARY_STORAGE);
         if (storage != null) {
             TooltipHandler.line(list);
-            TooltipHandler.line(list, "tooltip.enigmaticlegacy.voidStoneStorage", ChatFormatting.GOLD, storage.stack().getDisplayName());
+            MutableComponent display = storage.stack().getDisplayName().copy();
+            display.append(Component.literal("×" + storage.stack().getCount()));
+            TooltipHandler.line(list, "tooltip.enigmaticlegacy.voidStoneStorage", ChatFormatting.GOLD, display);
             TooltipHandler.line(list, "tooltip.enigmaticlegacy.voidStoneAlt");
         }
         TooltipHandler.line(list);
@@ -119,7 +122,8 @@ public class VoidStone extends BaseItem {
         if (notAllowed || action == ClickAction.PRIMARY || !slot.mayPlace(stack) || !slot.mayPickup(player) || other.isEmpty())
             return super.overrideOtherStackedOnMe(stack, other, slot, action, player, access);
         addBlackList(stack, other);
-        stack.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.of(other));
+        int shrink = Math.min(other.getMaxStackSize(), other.getCount());
+        stack.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.of(other.copyWithCount(shrink)));
         other.setCount(0);
         if (player.level().isClientSide) {
             player.playSound(EnigmaticSounds.VOID_STONE_DEVOUR.get(), 0.25F, 0.7F + player.getRandom().nextFloat() * 0.25F);
@@ -131,8 +135,10 @@ public class VoidStone extends BaseItem {
         boolean notAllowed = blacklist.get().contains(IItemHelper.getLocation(slot.getItem().getItem()).toString());
         if (notAllowed || action == ClickAction.PRIMARY || !slot.mayPlace(stack) || !slot.mayPickup(player) || !slot.hasItem())
             return super.overrideStackedOnOther(stack, slot, action, player);
-        addBlackList(stack, slot.getItem());
-        stack.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.of(slot.getItem()));
+        ItemStack slotItem = slot.getItem();
+        addBlackList(stack, slotItem);
+        int shrink = Math.min(slotItem.getMaxStackSize(), slotItem.getCount());
+        stack.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.of(slotItem.copyWithCount(shrink)));
         slot.set(ItemStack.EMPTY);
         if (player.level().isClientSide) {
             player.playSound(EnigmaticSounds.VOID_STONE_DEVOUR.get(), 0.25F, 0.7F + player.getRandom().nextFloat() * 0.25F);
@@ -155,6 +161,10 @@ public class VoidStone extends BaseItem {
         public static @NotNull TempStorage of(ItemStack stack) {
             return new TempStorage(stack.copy());
         }
+
+        public static @NotNull TempStorage limitedCopy(ItemStack stack) {
+            return new TempStorage(stack.copyWithCount(Math.min(stack.getMaxStackSize(), stack.getCount())));
+        }
     }
 
     @Mod(value = EnigmaticLegacy.MODID)
@@ -169,7 +179,7 @@ public class VoidStone extends BaseItem {
                 if (!stone.getOrDefault(EnigmaticComponents.BOOLEAN, false)) return;
                 List<String> list = stone.getOrDefault(EnigmaticComponents.BLACKLIST, List.of());
                 if (list.contains(IItemHelper.getLocation(itemEntity.getItem().getItem()).toString())) {
-                    stone.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.of(itemEntity.getItem()));
+                    stone.set(EnigmaticComponents.TEMPORARY_STORAGE, TempStorage.limitedCopy(itemEntity.getItem()));
                     itemEntity.discard();
                     event.setCanPickup(TriState.FALSE);
                 }

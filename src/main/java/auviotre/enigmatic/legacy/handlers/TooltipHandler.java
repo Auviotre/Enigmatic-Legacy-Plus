@@ -60,7 +60,8 @@ public interface TooltipHandler {
             Player player = Minecraft.getInstance().player;
             ChatFormatting color = player != null && EnigmaticHandler.isTheWorthyOne(player) ? ChatFormatting.GOLD : ChatFormatting.DARK_RED;
             double threshold = AbyssalHeart.abyssThreshold.get();
-            if (!EnigmaticHandler.getCurio(player, EnigmaticItems.DIMNESS_CHARM).isEmpty() || stack.is(EnigmaticItems.DIMNESS_CHARM)) threshold = Math.clamp(2 * threshold - 1, 0, 0.999);
+            if (!EnigmaticHandler.getCurio(player, EnigmaticItems.DIMNESS_CHARM).isEmpty() || stack.is(EnigmaticItems.DIMNESS_CHARM))
+                threshold = Math.clamp(2 * threshold - 1, 0, 0.999);
             Component percent = Component.literal(String.format("%.01f%%", 100 * threshold)).withStyle(ChatFormatting.GOLD);
             list.add(Component.translatable("tooltip.enigmaticlegacy.worthyOnesOnly1"));
             list.add(Component.translatable("tooltip.enigmaticlegacy.worthyOnesOnly2", percent));

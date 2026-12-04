@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.void_pearl.name",
+  "icon": "enigmaticlegacyplus:void_pearl",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/void_pearl",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.void_pearl.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:void_pearl",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.void_pearl.heading.1",
+      "text": "book.enigmaticlegacy.entry.void_pearl.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.void_pearl.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

@@ -24,6 +24,12 @@ public class LoreInscriberMenu extends AbstractContainerMenu {
     private final ResultContainer result = new ResultContainer();
     private final ContainerLevelAccess access;
     private String unParsedInputField;
+    private final Container loreSlot = new SimpleContainer(1) {
+        public void setChanged() {
+            super.setChanged();
+            LoreInscriberMenu.this.slotsChanged(this);
+        }
+    };
 
     public LoreInscriberMenu(int syncID, Inventory inventory, FriendlyByteBuf buf) {
         this(syncID, inventory, ContainerLevelAccess.create(inventory.player.level(), inventory.player.blockPosition()));
@@ -112,12 +118,7 @@ public class LoreInscriberMenu extends AbstractContainerMenu {
             this.broadcastChanges();
             return !output.isEmpty();
         }
-    }    private final Container loreSlot = new SimpleContainer(1) {
-        public void setChanged() {
-            super.setChanged();
-            LoreInscriberMenu.this.slotsChanged(this);
-        }
-    };
+    }
 
     public boolean setItemName(String name) {
         this.unParsedInputField = name;
@@ -190,8 +191,4 @@ public class LoreInscriberMenu extends AbstractContainerMenu {
             return this.name;
         }
     }
-
-
-
-
 }

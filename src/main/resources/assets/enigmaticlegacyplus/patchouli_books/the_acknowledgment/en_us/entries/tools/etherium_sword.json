@@ -1,0 +1,30 @@
+{
+  "name": "book.enigmaticlegacy.entry.etherium_sword.name",
+  "icon": "enigmaticlegacyplus:etherium_sword",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/etherium_sword",
+  "priority": false,
+  "sortnum": 2050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_sword.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:etherium_sword",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.etherium_sword.page.2"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:etherium_sword[enchantments={levels:{'enigmaticlegacyplus:etheric_resonance':1}}]",
+      "title": "book.enigmaticlegacy.entry.etherium_sword.heading.1",
+      "text": "book.enigmaticlegacy.entry.etherium_sword.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_sword.page.4"
+    }
+  ]
+}

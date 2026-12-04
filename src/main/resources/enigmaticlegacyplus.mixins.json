@@ -5,6 +5,7 @@
   "mixins": [
     "MixinAnvilMenu",
     "MixinBeaconBlockEntity",
+    "MixinCommonHooks",
     "MixinEnchantmentMenu",
     "MixinEnderEyeItem",
     "MixinEntity",

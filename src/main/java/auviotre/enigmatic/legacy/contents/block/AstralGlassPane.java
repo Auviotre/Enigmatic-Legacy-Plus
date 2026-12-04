@@ -80,7 +80,7 @@ public class AstralGlassPane extends IronBarsBlock {
     }
 
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
-        if (state.getValue(COLORFUL)) return ItemInteractionResult.CONSUME;
+        if (state.getValue(COLORFUL)) return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         if (stack.is(EnigmaticItems.ASTRAL_DUST)) {
             stack.consume(1, player);
             level.playSound(null, pos, EnigmaticSounds.ASTRAL_GLASS_CHANGE.get(), SoundSource.BLOCKS, 0.25F, 1.8F + 0.2F * level.getRandom().nextFloat());

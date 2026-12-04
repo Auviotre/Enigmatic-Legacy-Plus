@@ -1,0 +1,25 @@
+{
+  "name": "book.enigmaticlegacy.entry.chaos_elytra.name",
+  "icon": "enigmaticlegacyplus:chaos_elytra",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/chaos_elytra",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90060,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.chaos_elytra.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:chaos_elytra",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.chaos_elytra.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.chaos_elytra.page.3"
+    }
+  ]
+}

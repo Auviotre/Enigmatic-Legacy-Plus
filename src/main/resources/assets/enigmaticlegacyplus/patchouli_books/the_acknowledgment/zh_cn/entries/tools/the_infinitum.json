@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.the_infinitum.name",
+  "icon": "enigmaticlegacyplus:the_infinitum",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/the_infinitum",
+  "secret": true,
+  "priority": false,
+  "sortnum": 90010,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_infinitum.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:the_infinitum",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.the_infinitum.page.2"
+    }
+  ]
+}

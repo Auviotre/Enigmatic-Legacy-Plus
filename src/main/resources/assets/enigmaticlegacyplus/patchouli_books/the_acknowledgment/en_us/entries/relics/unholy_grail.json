@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.unholy_grail.name",
+  "icon": "enigmaticlegacyplus:unholy_grail",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/unholy_grail",
+  "priority": false,
+  "sortnum": 5020,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.unholy_grail.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:unholy_grail",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.unholy_grail.heading.1",
+      "text": "book.enigmaticlegacy.entry.unholy_grail.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.unholy_grail.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

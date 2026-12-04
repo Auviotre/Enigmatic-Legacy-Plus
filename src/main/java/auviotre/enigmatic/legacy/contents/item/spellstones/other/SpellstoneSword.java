@@ -432,7 +432,7 @@ public class SpellstoneSword extends Item {
                         if (user instanceof Player player) player.getCooldowns().addCooldown(this, 12);
                         user.swing(hand);
                         stack.set(INT, getMaxEnergy(stack));
-                        level.playSound(null, user.blockPosition(), SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.PLAYERS, 0.6F, 0.8F);
+                        level.playSound(null, user.blockPosition(), EnigmaticSounds.GENERIC.get(), SoundSource.PLAYERS, 0.6F, 0.8F);
                     }
                 default:
                     if (itemInHand.getItem() instanceof SpellstoneItem spellstone) {
@@ -590,7 +590,7 @@ public class SpellstoneSword extends Item {
             if (isResonatingWith(stack, EnigmaticItems.EYE_OF_NEBULA) && player.isCrouching()) {
                 if (stack.get(EnigmaticComponents.DIMENSIONAL_POS) == null) {
                     Level level = context.getLevel();
-                    level.playSound(player, pos, SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.PLAYERS, 0.6F, 1.2F);
+                    level.playSound(player, pos, EnigmaticSounds.GENERIC.get(), SoundSource.PLAYERS, 0.6F, 1.2F);
                     stack.set(EnigmaticComponents.DIMENSIONAL_POS, GlobalPos.of(level.dimension(), pos.above()));
                     return InteractionResult.SUCCESS;
                 }

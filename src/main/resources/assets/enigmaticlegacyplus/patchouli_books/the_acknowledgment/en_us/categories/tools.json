@@ -1,0 +1,7 @@
+{
+  "name": "book.enigmaticlegacy.category.tools.name",
+  "description": "book.enigmaticlegacy.category.tools.desc",
+  "icon": "enigmaticlegacyplus:etherium_hammer",
+  "sortnum": 20,
+  "secret": false
+}

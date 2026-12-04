@@ -1,0 +1,30 @@
+{
+  "name": "book.enigmaticlegacy.entry.etherium_hammer.name",
+  "icon": "enigmaticlegacyplus:etherium_hammer",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/tools/etherium_hammer",
+  "priority": false,
+  "sortnum": 2060,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_hammer.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:etherium_hammer",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.etherium_hammer.page.2"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:etherium_hammer[enchantments={levels:{'enigmaticlegacyplus:etheric_resonance':1}}]",
+      "title": "book.enigmaticlegacy.entry.etherium_hammer.heading.1",
+      "text": "book.enigmaticlegacy.entry.etherium_hammer.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.etherium_hammer.page.4"
+    }
+  ]
+}

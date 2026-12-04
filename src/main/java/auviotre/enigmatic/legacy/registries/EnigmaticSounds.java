@@ -10,6 +10,7 @@ public class EnigmaticSounds {
     public static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(Registries.SOUND_EVENT, EnigmaticLegacy.MODID);
 
     // Misc
+    public static final DeferredHolder<SoundEvent, SoundEvent> GENERIC = register("misc.generic");
     public static final DeferredHolder<SoundEvent, SoundEvent> CHARGED_ON = register("misc.charge_on");
     public static final DeferredHolder<SoundEvent, SoundEvent> CHARGED_OFF = register("misc.charge_off");
     public static final DeferredHolder<SoundEvent, SoundEvent> ACCELERATE = register("misc.accelerate");

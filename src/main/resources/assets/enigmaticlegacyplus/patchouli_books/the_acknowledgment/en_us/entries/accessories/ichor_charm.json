@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.ichor_charm.name",
+  "icon": "enigmaticlegacyplus:ichor_charm",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/ichor_charm",
+  "priority": false,
+  "sortnum": 4250,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichor_charm.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:ichor_charm",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.ichor_charm.page.2"
+    }
+  ]
+}

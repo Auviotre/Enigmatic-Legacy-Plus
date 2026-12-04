@@ -19,6 +19,7 @@ public interface EnigmaticTags {
         TagKey<Item> SPELLSTONES = register(CuriosApi.MODID, "spellstone");
         TagKey<Item> AMULETS = register(CuriosApi.MODID, "amulet");
         TagKey<Item> ENIGMATIC_AMULETS = register("enigmatic_amulets");
+        TagKey<Item> ENIGMATIC_NECKLACES = register("enigmatic_necklaces");
         TagKey<Item> THE_CUBE_MATERIAL = register("materials_of_the_cube");
         TagKey<Item> ARMOR_CHECK_EXCLUSION = register("armor_check_exclusions");
         TagKey<Item> BYPASS_FOURTH_CURSE = register("bypass_fourth_curse");
@@ -66,6 +67,7 @@ public interface EnigmaticTags {
         TagKey<EntityType<?>> EXTRA_GOLEM = register("extra_golem");
         TagKey<EntityType<?>> END_DWELLERS = register("end_dwellers");
         TagKey<EntityType<?>> GUARDIAN_HEART_EXCLUDED = register("guardian_heart_excluded");
+        TagKey<EntityType<?>> LIVING_ODE_EXCLUDED = register("living_ode_excluded");
 
         private static TagKey<EntityType<?>> register(String name) {
             return TagKey.create(Registries.ENTITY_TYPE, EnigmaticLegacy.location(name));

@@ -1,0 +1,32 @@
+{
+  "name": "book.enigmaticlegacy.entry.avarice_scroll.name",
+  "icon": "enigmaticlegacyplus:avarice_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/avarice_scroll",
+  "priority": false,
+  "sortnum": 4330,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.avarice_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:avarice_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.avarice_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.avarice_scroll.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.avarice_scroll.page.4"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.avarice_scroll.page.5"
+    }
+  ]
+}

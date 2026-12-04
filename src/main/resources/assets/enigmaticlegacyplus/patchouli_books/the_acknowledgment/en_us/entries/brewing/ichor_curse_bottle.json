@@ -1,0 +1,29 @@
+{
+  "name": "book.enigmaticlegacy.entry.ichor_curse_bottle.name",
+  "icon": "enigmaticlegacyplus:ichor_curse_bottle",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:book/brewing/ichor_curse_bottle",
+  "priority": false,
+  "sortnum": 6050,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichor_curse_bottle.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing",
+      "result": "enigmaticlegacyplus:ichor_curse_bottle",
+      "index": 0,
+      "heading": "book.enigmaticlegacy.entry.ichor_curse_bottle.heading.1",
+      "text": "book.enigmaticlegacy.entry.ichor_curse_bottle.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.ichor_curse_bottle.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

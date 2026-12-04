@@ -68,7 +68,7 @@ public class AbyssalHeart extends BaseCursedItem implements ITaintable, ISharabl
 
     public static int getModifier(Level level, AbyssalHeartBearer bearer) {
         Set<UUID> attackers = bearer.getAllAttackers();
-        if (attackers ==  null || attackers.isEmpty()) return 0;
+        if (attackers == null || attackers.isEmpty()) return 0;
         int count = 0;
         for (UUID uuid : attackers) {
             Player player = level.getPlayerByUUID(uuid);

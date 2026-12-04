@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.cursed_scroll.name",
+  "icon": "enigmaticlegacyplus:cursed_scroll",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/cursed_scroll",
+  "priority": false,
+  "sortnum": 4320,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_scroll.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:cursed_scroll",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.cursed_scroll.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_scroll.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.cursed_scroll.page.4"
+    }
+  ]
+}

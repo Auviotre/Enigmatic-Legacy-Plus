@@ -44,10 +44,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ScorchedCharm extends CursedCurioItem {
+    public static final List<LivingEntity> EQUIP_LIST = new ArrayList<>();
     public static ModConfigSpec.IntValue lavaHealAmount;
     public static ModConfigSpec.IntValue lifestealModifier;
     public static ModConfigSpec.IntValue resistanceProbability;
-    public static final List<LivingEntity> EQUIP_LIST = new ArrayList<>();
 
     public ScorchedCharm() {
         super(IItemHelper.singleProperties().fireResistant().rarity(Rarity.RARE), true);

@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.the_bless.name",
+  "icon": "enigmaticlegacyplus:the_bless",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/the_bless",
+  "priority": false,
+  "sortnum": 2210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_bless.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:the_bless",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.the_bless.page.2"
+    }
+  ]
+}

@@ -17,8 +17,8 @@ import net.neoforged.neoforge.common.Tags;
 
 import java.util.concurrent.CompletableFuture;
 
-import static auviotre.enigmatic.legacy.registries.EnigmaticItems.*;
 import static auviotre.enigmatic.legacy.registries.EnigmaticBlocks.*;
+import static auviotre.enigmatic.legacy.registries.EnigmaticItems.*;
 
 public class ELRecipeProvider extends RecipeProviderWithHelper {
 
@@ -182,6 +182,11 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .unlockedBy("has_item", has(STARLIGHT_PARTICLE))
                 .save(output);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, LORE_FRAGMENT)
+                .pattern("SPS").pattern(" P ")
+                .define('P', Items.PAPER).define('S', Items.STICK)
+                .unlockedBy("has_item", has(Items.PAPER))
+                .save(output);
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, BLANK_SCROLL)
                 .pattern("SP ").pattern(" P ").pattern(" PS")
                 .define('P', Items.PAPER).define('S', Items.STICK)
@@ -316,6 +321,13 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('N', Items.NAME_TAG)
                 .unlockedBy("has_item", has(Items.NAME_TAG))
                 .save(output);
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, OVERGROWTH)
+                .pattern("LCE").pattern("XBV").pattern("LCE")
+                .define('L', ItemTags.LEAVES).define('C', Blocks.CHERRY_LEAVES)
+                .define('E', Items.EMERALD).define('X', REVIVAL_LEAF)
+                .define('B', Items.BOW).define('V', Blocks.VINE)
+                .unlockedBy("has_item", has(REVIVAL_LEAF))
+                .save(output);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, EXECUTION_AXE)
                 .pattern("AVN").pattern("PXP").pattern(" R ")
@@ -323,7 +335,7 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('P', INFERNAL_CINDER).define('R', Items.BLAZE_ROD).define('V', Items.WITHER_SKELETON_SKULL)
                 .unlockedBy("has_item", has(Items.WITHER_SKELETON_SKULL))
                 .save(output);
-        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, ICHOROOT)
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, ICHOROOT, 6)
                 .pattern("AXA").pattern("AGA").pattern("AXA")
                 .define('X', ICHOR_DROPLET)
                 .define('G', Items.GHAST_TEAR).define('A', Items.BEETROOT)
@@ -347,7 +359,7 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('B', Items.MAGMA_CREAM).define('S', Items.NETHERITE_SCRAP)
                 .unlockedBy("has_item", has(INFERNAL_CINDER))
                 .save(output);
-        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EXTERMINATO)
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EXTERMINATO, 4)
                 .pattern("BXB").pattern("XAX").pattern("BXB")
                 .define('X', Items.BAKED_POTATO).define('A', INFERNAL_CINDER)
                 .define('B', Items.BLAZE_POWDER)
@@ -477,6 +489,13 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('B', Items.DRAGON_BREATH).define('V', COSMIC_HEART)
                 .unlockedBy("has_item", has(COSMIC_HEART))
                 .save(output);
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, COSMIC_SCROLL)
+                .pattern("DAD").pattern("IXI").pattern("DCD")
+                .define('D', ASTRAL_DUST).define('A', Items.ENCHANTED_GOLDEN_APPLE)
+                .define('X', DARKEST_SCROLL).define('I', STARLIGHT_INGOT)
+                .define('C', COSMIC_HEART)
+                .unlockedBy("has_scroll", has(COSMIC_SCROLL))
+                .save(output);
 
         CursedShapedRecipe.Builder.shaped(RecipeCategory.MISC, TWISTED_HEART)
                 .pattern(" T ").pattern("BXB").pattern("RER")
@@ -570,6 +589,12 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('X', BLAZING_CORE).define('Q', SACRED_CRYSTAL)
                 .unlockedBy("has_item", has(SACRED_CRYSTAL))
                 .save(output);
+        CursedShapedRecipe.Builder.shaped(RecipeCategory.COMBAT, TOTEM_OF_SPRITE)
+                .pattern("FSF").pattern("PXP").pattern(" S ")
+                .define('F', Items.FEATHER).define('X', Items.TOTEM_OF_UNDYING)
+                .define('S', SACRED_CRYSTAL).define('P', PURE_HEART)
+                .unlockedBy("has_item", has(SACRED_CRYSTAL))
+                .save(output);
         CursedShapedRecipe.Builder.shaped(RecipeCategory.COMBAT, REDEMPTION_AMULET)
                 .pattern("CDC").pattern("AXA").pattern("PNP")
                 .define('D', Items.GLOWSTONE_DUST).define('A', Items.GOLDEN_APPLE)
@@ -577,7 +602,7 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('X', EnigmaticTags.Items.ENIGMATIC_AMULETS).define('N', Items.NETHER_STAR)
                 .unlockedBy("has_item", has(SACRED_CRYSTAL))
                 .save(output);
-        CursedShapedRecipe.Builder.shaped(RecipeCategory.MISC, EARTH_PROMISE)
+        CursedShapedRecipe.Builder.shaped(RecipeCategory.COMBAT, EARTH_PROMISE)
                 .pattern("PGP").pattern("QXQ").pattern("EAE")
                 .define('A', MINING_CHARM).define('E', Items.ENCHANTED_GOLDEN_APPLE)
                 .define('G', Items.GOLDEN_APPLE).define('P', PURE_HEART)
@@ -596,6 +621,14 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('B', Items.INK_SAC).define('Y', Items.FEATHER)
                 .define('I', ICHOR_DROPLET).define('S', OCEAN_STONE)
                 .define('E', Items.LAPIS_LAZULI).define('P', SACRED_CRYSTAL)
+                .define('X', DARKEST_SCROLL)
+                .unlockedBy("has_item", has(SACRED_CRYSTAL))
+                .save(output);
+        CursedShapedRecipe.Builder.shaped(RecipeCategory.COMBAT, BLESSING_SCROLL)
+                .pattern("IPI").pattern("BXY").pattern("ECE")
+                .define('B', Items.INK_SAC).define('Y', Items.FEATHER)
+                .define('I', ICHOR_DROPLET).define('P', PURE_HEART)
+                .define('E', Items.GOLD_INGOT).define('C', SACRED_CRYSTAL)
                 .define('X', DARKEST_SCROLL)
                 .unlockedBy("has_item", has(SACRED_CRYSTAL))
                 .save(output);
@@ -711,7 +744,6 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .define('I', EVIL_INGOT).define('A', ABYSSAL_HEART)
                 .unlockedBy("has_item", has(ABYSSAL_HEART))
                 .save(output);
-
 
         SpellstoneTableRecipe.Builder.spell(GOLEM_HEART, 6)
                 .requires(Blocks.OBSIDIAN)
@@ -832,14 +864,6 @@ public class ELRecipeProvider extends RecipeProviderWithHelper {
                 .requires(ETHERIUM_BLOCK)
                 .requires(ENDER_ROD)
                 .unlockedBy("has_item", has(SPELLCORE))
-                .save(output);
-
-        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, COSMIC_SCROLL)
-                .pattern("DAD").pattern("IXI").pattern("DCD")
-                .define('D', ASTRAL_DUST).define('A', Items.ENCHANTED_GOLDEN_APPLE)
-                .define('X', DARKEST_SCROLL).define('I', STARLIGHT_INGOT)
-                .define('C', COSMIC_HEART)
-                .unlockedBy("has_scroll", has(COSMIC_SCROLL))
                 .save(output);
 
         ShapelessNoRemainRecipe.Builder.shapeless(RecipeCategory.MISC, FORBIDDEN_JUICE)

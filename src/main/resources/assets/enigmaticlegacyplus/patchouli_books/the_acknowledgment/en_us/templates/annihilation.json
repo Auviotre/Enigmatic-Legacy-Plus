@@ -1,0 +1,84 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#heading",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "enigmaticlegacyplus:textures/gui/patchouli/annihilation.png",
+      "x": 7,
+      "y": 2,
+      "width": 100,
+      "height": 62,
+      "u": 0,
+      "v": 0
+    },
+    {
+      "type": "patchouli:item",
+      "item": "tag:enigmaticlegacyplus:abyssal_items",
+      "framed": "false",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "type": "patchouli:item",
+      "item": "tag:enigmaticlegacyplus:abyssal_items",
+      "framed": "false",
+      "x": 50,
+      "y": 7
+    },
+    {
+      "type": "patchouli:item",
+      "item": "tag:enigmaticlegacyplus:abyssal_items",
+      "framed": "false",
+      "x": 12,
+      "y": 45
+    },
+    {
+      "type": "patchouli:item",
+      "item": "tag:enigmaticlegacyplus:abyssal_items",
+      "framed": "false",
+      "x": 50,
+      "y": 45
+    },
+    {
+      "type": "patchouli:item",
+      "item": "enigmaticlegacyplus:abyssal_heart",
+      "framed": "false",
+      "x": 31,
+      "y": 26
+    },
+    {
+      "type": "patchouli:item",
+      "item": "enigmaticlegacyplus:evil_ingot",
+      "framed": false,
+      "x": 31,
+      "y": 7
+    },
+    {
+      "type": "patchouli:item",
+      "item": "enigmaticlegacyplus:twisted_heart",
+      "framed": false,
+      "x": 31,
+      "y": 45
+    },
+    {
+      "type": "patchouli:item",
+      "item": "enigmaticlegacyplus:annihilating_sword",
+      "framed": false,
+      "link_recipe": true,
+      "x": 88,
+      "y": 26
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "x": 1,
+      "y": 69,
+      "max_width": 115
+    }
+  ]
+}

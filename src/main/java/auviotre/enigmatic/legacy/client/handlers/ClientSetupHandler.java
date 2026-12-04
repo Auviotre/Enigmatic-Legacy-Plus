@@ -15,6 +15,7 @@ import auviotre.enigmatic.legacy.client.renderer.model.IchorSpriteModel;
 import auviotre.enigmatic.legacy.client.renderer.model.SpellstoneModel;
 import auviotre.enigmatic.legacy.client.screen.AntiqueBagScreen;
 import auviotre.enigmatic.legacy.client.screen.LoreInscriberScreen;
+import auviotre.enigmatic.legacy.client.screen.NecklaceScreen;
 import auviotre.enigmatic.legacy.client.screen.SpellstoneTableScreen;
 import auviotre.enigmatic.legacy.client.screen.button.EnderChestInventoryButton;
 import auviotre.enigmatic.legacy.client.screen.button.MagnetRingInventoryButton;
@@ -23,8 +24,8 @@ import auviotre.enigmatic.legacy.contents.item.generic.BaseItem;
 import auviotre.enigmatic.legacy.contents.item.spellstones.IllusionLantern;
 import auviotre.enigmatic.legacy.contents.item.spellstones.other.SpellstoneSword;
 import auviotre.enigmatic.legacy.contents.item.spellstones.other.Spelltuner;
-import auviotre.enigmatic.legacy.contents.item.tools.AnnihilatingSword;
-import auviotre.enigmatic.legacy.contents.item.tools.TotemOfMalice;
+import auviotre.enigmatic.legacy.contents.item.combat.AnnihilatingSword;
+import auviotre.enigmatic.legacy.contents.item.combat.TotemOfMalice;
 import auviotre.enigmatic.legacy.registries.*;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
@@ -83,6 +84,7 @@ public class ClientSetupHandler {
         event.register(EnigmaticMenus.ANTIQUE_BAG_MENU.get(), AntiqueBagScreen::new);
         event.register(EnigmaticMenus.LORE_INSCRIBER_MENU.get(), LoreInscriberScreen::new);
         event.register(EnigmaticMenus.SPELLSTONE_TABLE_MENU.get(), SpellstoneTableScreen::new);
+        event.register(EnigmaticMenus.NECKLACE_MENU.get(), NecklaceScreen::new);
     }
 
     @SubscribeEvent
@@ -102,6 +104,7 @@ public class ClientSetupHandler {
     private static void registerEntityRenderers(EntityRenderersEvent.@NotNull RegisterRenderers event) {
         event.registerEntityRenderer(EnigmaticEntities.PERMANENT_ITEM_ENTITY.get(), PermanentItemRenderer::new);
         event.registerEntityRenderer(EnigmaticEntities.COBWEB_BALL.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(EnigmaticEntities.OVERGROWTH_ARROW.get(), OvergrowthArrowRender::new);
         event.registerEntityRenderer(EnigmaticEntities.DRAGON_BREATH_ARROW.get(), DragonBreathArrowRender::new);
         event.registerEntityRenderer(EnigmaticEntities.THROWN_ICHOR_SPEAR.get(), ThrownIchorSpearRenderer::new);
         event.registerEntityRenderer(EnigmaticEntities.ICHOR_SPRITE.get(), IchorSpriteRenderer::new);

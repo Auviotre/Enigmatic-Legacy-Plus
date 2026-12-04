@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.redemption_amulet.name",
+  "icon": "enigmaticlegacyplus:redemption_amulet",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:recipes/combat/redemption_amulet",
+  "priority": false,
+  "sortnum": 5410,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.redemption_amulet.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:redemption_amulet",
+      "heading": " ",
+      "text": "book.enigmaticlegacy.entry.redemption_amulet.page.2"
+    }
+  ]
+}

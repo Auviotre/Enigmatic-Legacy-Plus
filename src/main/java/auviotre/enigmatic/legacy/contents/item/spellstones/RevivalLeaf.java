@@ -9,6 +9,7 @@ import auviotre.enigmatic.legacy.handlers.EnigmaticHandler;
 import auviotre.enigmatic.legacy.handlers.TooltipHandler;
 import auviotre.enigmatic.legacy.registries.EnigmaticEffects;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
+import auviotre.enigmatic.legacy.registries.EnigmaticSounds;
 import auviotre.enigmatic.legacy.registries.EnigmaticTags;
 import com.google.common.collect.HashMultimap;
 import com.google.common.collect.Multimap;
@@ -21,7 +22,6 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.util.RandomSource;
@@ -177,7 +177,7 @@ public class RevivalLeaf extends SpellstoneItem {
         }
         if (paybackReceived) {
             BlockPos pos = player.blockPosition();
-            level.playSound(null, pos, SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.PLAYERS, 1.0F, (float) (0.8 + Math.random() * 0.2));
+            level.playSound(null, pos, EnigmaticSounds.GENERIC.get(), SoundSource.PLAYERS, 1.0F, (float) (0.8 + Math.random() * 0.2));
             List<LivingEntity> genericMobs = player.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(16));
             for (LivingEntity mob : genericMobs) {
                 if (mob instanceof Targeting targeting && targeting.getTarget() == player) {

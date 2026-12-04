@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.evil_dagger.name",
+  "icon": "enigmaticlegacyplus:evil_dagger",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/comba/evil_dagger",
+  "priority": false,
+  "sortnum": 2120,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.evil_dagger.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:evil_dagger",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.evil_dagger.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.evil_dagger.page.3"
+    }
+  ]
+}

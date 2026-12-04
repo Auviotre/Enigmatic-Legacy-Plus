@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.animal_guidebook.name",
+  "icon": "enigmaticlegacyplus:animal_guidebook",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/animal_guidebook",
+  "priority": false,
+  "sortnum": 8000,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.animal_guidebook.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:animal_guidebook",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.animal_guidebook.page.2"
+    }
+  ]
+}

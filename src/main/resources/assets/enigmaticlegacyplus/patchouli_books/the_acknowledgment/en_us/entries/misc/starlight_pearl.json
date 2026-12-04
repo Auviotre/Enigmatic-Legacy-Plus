@@ -1,0 +1,24 @@
+{
+  "name": "book.enigmaticlegacy.entry.starlight_pearl.name",
+  "icon": "enigmaticlegacyplus:starlight_pearl",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/misc/starlight_pearl",
+  "priority": false,
+  "sortnum": 8120,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.starlight_pearl.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:starlight_pearl",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.starlight_pearl.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.starlight_pearl.page.3"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+    "type": "enigmaticlegacyplus:cursed_shaped",
+    "category": "equipment",
+    "key": {
+        "B": {
+            "item": "minecraft:ink_sac"
+        },
+        "C": {
+            "item": "enigmaticlegacyplus:sacred_crystal"
+        },
+        "E": {
+            "item": "minecraft:gold_ingot"
+        },
+        "I": {
+            "item": "enigmaticlegacyplus:ichor_droplet"
+        },
+        "P": {
+            "item": "enigmaticlegacyplus:pure_heart"
+        },
+        "X": {
+            "item": "enigmaticlegacyplus:darkest_scroll"
+        },
+        "Y": {
+            "item": "minecraft:feather"
+        }
+    },
+    "pattern": [
+        "IPI",
+        "BXY",
+        "ECE"
+    ],
+    "result": {
+        "count": 1,
+        "id": "enigmaticlegacyplus:blessing_scroll"
+    }
+}

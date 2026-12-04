@@ -59,7 +59,7 @@ public class AnnihilatingRecipe extends CustomRecipe {
     }
 
     public boolean canCraftInDimensions(int w, int h) {
-        return w == 3 &&  h == 3;
+        return w == 3 && h == 3;
     }
 
     public RecipeSerializer<?> getSerializer() {

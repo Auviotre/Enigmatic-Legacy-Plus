@@ -1,0 +1,7 @@
+{
+  "animation": {
+    "frames": [{"index": 0, "time": 80}, 0, 1, 0],
+    "interpolate": true,
+    "frametime": 10
+  }
+}

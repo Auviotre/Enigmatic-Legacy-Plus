@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.berserk_emblem.name",
+  "icon": "enigmaticlegacyplus:berserk_emblem",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/combat/berserk_emblem",
+  "priority": false,
+  "sortnum": 4400,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.berserk_emblem.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:berserk_emblem",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.berserk_emblem.page.2"
+    }
+  ]
+}

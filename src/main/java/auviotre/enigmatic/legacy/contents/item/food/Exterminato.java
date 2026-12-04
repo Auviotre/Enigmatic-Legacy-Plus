@@ -9,7 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
 public class Exterminato extends BaseItem {
-    public static final FoodProperties PROPERTIES = new FoodProperties.Builder().nutrition(7).saturationModifier(0.7F).alwaysEdible().build();
+    public static final FoodProperties PROPERTIES = new FoodProperties.Builder().nutrition(7).saturationModifier(0.4F).alwaysEdible().build();
 
     public Exterminato() {
         super(IItemHelper.properties().food(PROPERTIES));

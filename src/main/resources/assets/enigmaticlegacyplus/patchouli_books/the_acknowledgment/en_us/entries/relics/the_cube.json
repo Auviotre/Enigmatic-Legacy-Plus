@@ -1,0 +1,32 @@
+{
+  "name": "book.enigmaticlegacy.entry.the_cube.name",
+  "icon": "enigmaticlegacyplus:the_cube",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/the_cube",
+  "secret": true,
+  "priority": false,
+  "sortnum": 5250,
+  "extra_recipe_mappings": {
+    "enigmaticlegacy:the_cube": 1
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_cube.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:spellstone_crafting",
+      "recipe": "enigmaticlegacyplus:the_cube",
+      "heading": " ",
+      "text": "book.enigmaticlegacy.entry.the_cube.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.the_cube.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

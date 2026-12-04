@@ -4,7 +4,7 @@ import auviotre.enigmatic.legacy.EnigmaticLegacy;
 import auviotre.enigmatic.legacy.api.entity.SpearAttackMob;
 import auviotre.enigmatic.legacy.contents.entity.behavior.SpearAttack;
 import auviotre.enigmatic.legacy.contents.entity.projectile.ThrownIchorSpear;
-import auviotre.enigmatic.legacy.contents.item.tools.IchorSpear;
+import auviotre.enigmatic.legacy.contents.item.combat.IchorSpear;
 import auviotre.enigmatic.legacy.registries.EnigmaticEntities;
 import auviotre.enigmatic.legacy.registries.EnigmaticItems;
 import com.google.common.collect.ImmutableList;

@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.majestic_elytra.name",
+  "icon": "enigmaticlegacyplus:majestic_elytra",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/majestic_elytra",
+  "priority": false,
+  "sortnum": 4270,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.majestic_elytra.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:majestic_elytra",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.majestic_elytra.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.majestic_elytra.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}

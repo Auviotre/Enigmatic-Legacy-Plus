@@ -1,7 +1,7 @@
 package auviotre.enigmatic.legacy.contents.entity.behavior;
 
 import auviotre.enigmatic.legacy.api.entity.SpearAttackMob;
-import auviotre.enigmatic.legacy.contents.item.tools.IchorSpear;
+import auviotre.enigmatic.legacy.contents.item.combat.IchorSpear;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.LivingEntity;

@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.forgotten_ice.name",
+  "icon": "enigmaticlegacyplus:forgotten_ice",
+  "category": "enigmaticlegacyplus:relics",
+  "advancement": "enigmaticlegacyplus:book/relics/forgotten_ice",
+  "priority": false,
+  "sortnum": 5210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.forgotten_ice.page.1"
+    },
+    {
+      "type": "spotlight",
+      "item": "enigmaticlegacyplus:forgotten_ice",
+      "link_recipe": true,
+      "title": "book.enigmaticlegacy.entry.forgotten_ice.heading.1",
+      "text": "book.enigmaticlegacy.entry.forgotten_ice.page.2"
+    }
+  ]
+}

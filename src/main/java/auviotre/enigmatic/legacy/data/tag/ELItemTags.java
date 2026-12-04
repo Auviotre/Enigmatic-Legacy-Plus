@@ -35,11 +35,11 @@ public class ELItemTags extends ItemTagsProvider {
         this.tag(ItemTags.LECTERN_BOOKS).add(THE_ACKNOWLEDGMENT.get(), THE_TWIST.get(), THE_BLESS.get(), THE_INFINITUM.get());
         this.tag(ItemTags.VANISHING_ENCHANTABLE).addTag(EnigmaticTags.Items.ETERNAL_BINDING_ENCHANTABLE)
                 .add(THE_ACKNOWLEDGMENT.get(), THE_TWIST.get(), THE_BLESS.get(), THE_INFINITUM.get(), SPELLSTONE_SWORD.get(), INFERNAL_CINDER.get(), INFERNAL_SHIELD.get(), ANNIHILATING_SWORD.get());
-        this.tag(ItemTags.DURABILITY_ENCHANTABLE).add(SPELLSTONE_SWORD.get(), INFERNAL_CINDER.get(), INFERNAL_SHIELD.get(), ETHERIUM_HAMMER.get(), DRAGON_BREATH_BOW.get(), MAJESTIC_ELYTRA.get(), CHAOS_ELYTRA.get(), ANNIHILATING_SWORD.get());
+        this.tag(ItemTags.DURABILITY_ENCHANTABLE).add(SPELLSTONE_SWORD.get(), INFERNAL_CINDER.get(), INFERNAL_SHIELD.get(), ETHERIUM_HAMMER.get(), OVERGROWTH.get(), DRAGON_BREATH_BOW.get(), MAJESTIC_ELYTRA.get(), CHAOS_ELYTRA.get(), ANNIHILATING_SWORD.get());
         this.tag(ItemTags.EQUIPPABLE_ENCHANTABLE).add(MAJESTIC_ELYTRA.get(), CHAOS_ELYTRA.get());
         this.tag(ItemTags.SWORDS).add(EXECUTION_AXE.get(), ENDER_SLAYER.get(), ETHERIUM_SWORD.get(), SPELLSTONE_SWORD.get(), ANNIHILATING_SWORD.get());
         this.tag(ItemTags.HOES).add(ETHERIUM_SCYTHE.get());
-        this.tag(ItemTags.BOW_ENCHANTABLE).add(DRAGON_BREATH_BOW.get());
+        this.tag(ItemTags.BOW_ENCHANTABLE).add(OVERGROWTH.get(), DRAGON_BREATH_BOW.get());
         this.tag(ItemTags.SWORD_ENCHANTABLE).add(THE_INFINITUM.get());
         this.tag(ItemTags.MINING_ENCHANTABLE).add(ETHERIUM_HAMMER.get());
         this.tag(ItemTags.MINING_LOOT_ENCHANTABLE).add(ETHERIUM_HAMMER.get());
@@ -57,7 +57,7 @@ public class ELItemTags extends ItemTagsProvider {
         this.tag(Tags.Items.NUGGETS).add(ETHERIUM_NUGGET.get(), STARLIGHT_PARTICLE.get());
         this.tag(Tags.Items.TOOLS_SHIELD).add(INFERNAL_SHIELD.get());
         this.tag(Tags.Items.RODS).add(ENDER_ROD.get());
-        this.tag(Tags.Items.TOOLS_BOW).add(DRAGON_BREATH_BOW.get());
+        this.tag(Tags.Items.TOOLS_BOW).add(OVERGROWTH.get(), DRAGON_BREATH_BOW.get());
         this.tag(Tags.Items.MINING_TOOL_TOOLS).add(ETHERIUM_HAMMER.get());
         this.tag(Tags.Items.ENCHANTABLES).addTag(EnigmaticTags.Items.ETERNAL_BINDING_ENCHANTABLE);
         this.tag(Tags.Items.FERTILIZERS).add(INFINIMEAL.get());
@@ -108,6 +108,9 @@ public class ELItemTags extends ItemTagsProvider {
                 ENIGMATIC_AMULET_BLACK.get(),
                 ENIGMATIC_AMULET_BLUE.get()
         );
+        this.tag(EnigmaticTags.Items.ENIGMATIC_NECKLACES).add(
+                THE_NECKLACE.get(), EARTH_NECKLACE.get(), TWIST_NECKLACE.get(), PURE_NECKLACE.get()
+        );
 
         this.tag(EnigmaticTags.Items.ETHERIC_RESONANCE_ENCHANTABLE).add(
                 ETHERIUM_HELMET.get(), ETHERIUM_CHESTPLATE.get(),
@@ -133,7 +136,7 @@ public class ELItemTags extends ItemTagsProvider {
                 IRON_RING.get(), GOLDEN_RING.get(), MINER_RING.get(), MAGNET_RING.get(), DISLOCATION_RING.get(), INFERNAL_RING.get(),
                 QUARTZ_RING.get(), ENDER_RING.get(), STARLIGHT_RING.get(), EARTH_PROMISE.get(), CURSED_RING.get(), REDEMPTION_RING.get(), DESOLATION_RING.get()
         );
-        this.tag(CuriosTags.CHARM).add(
+        this.tag(CuriosTags.CHARM).addTag(EnigmaticTags.Items.ENIGMATIC_NECKLACES).add(
                 MINING_CHARM.get(), MONSTER_CHARM.get(), INSIGNIA.get(),
                 FORGER_GEM.get(), ICHOR_CHARM.get(), HELL_BLADE_CHARM.get(),
                 ETHEREAL_FORGING_CHARM.get(), BERSERK_EMBLEM.get(),

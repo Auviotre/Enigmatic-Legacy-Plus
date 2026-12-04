@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.twisted_mirror.name",
+  "icon": "enigmaticlegacyplus:twisted_mirror",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/tools/twisted_mirror",
+  "priority": false,
+  "sortnum": 8200,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.twisted_mirror.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:twisted_mirror",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.twisted_mirror.page.2"
+    }
+  ]
+}

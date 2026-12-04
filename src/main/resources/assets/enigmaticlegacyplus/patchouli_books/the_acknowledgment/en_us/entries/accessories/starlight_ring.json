@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.starlight_ring.name",
+  "icon": "enigmaticlegacyplus:starlight_ring",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/tools/starlight_ring",
+  "priority": false,
+  "sortnum": 4090,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.starlight_ring.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:starlight_ring",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.starlight_ring.page.2"
+    }
+  ]
+}

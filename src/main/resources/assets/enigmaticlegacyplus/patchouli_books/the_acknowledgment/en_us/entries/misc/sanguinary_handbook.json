@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.sanguinary_handbook.name",
+  "icon": "enigmaticlegacyplus:sanguinary_handbook",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/combat/sanguinary_handbook",
+  "priority": false,
+  "sortnum": 8210,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.sanguinary_handbook.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:sanguinary_handbook",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.sanguinary_handbook.page.2"
+    }
+  ]
+}

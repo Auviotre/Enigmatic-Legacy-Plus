@@ -25,6 +25,7 @@ public class EnigmaticData implements INBTSerializable<CompoundTag> {
     private int witherKills = 0;
     private float etherealShield = 0;
     private long etheriumShieldTick = 0;
+    private int necklaceTick = 0;
     private int reviveCooldown = 0;
     private int annihilatingTick = 0;
     private int[] annihilationSweepData = new int[3];
@@ -174,6 +175,14 @@ public class EnigmaticData implements INBTSerializable<CompoundTag> {
         ++this.timeWithCurses;
     }
 
+    public int getNecklaceTick() {
+        return this.necklaceTick;
+    }
+
+    public void setNecklaceTick(int tick) {
+        this.necklaceTick = tick;
+    }
+
     public int getReviveCooldown() {
         return this.reviveCooldown;
     }
@@ -218,6 +227,7 @@ public class EnigmaticData implements INBTSerializable<CompoundTag> {
         tag.putLong("EtheriumShieldTick", this.etheriumShieldTick);
         tag.putLong("timeWithCurses", this.timeWithCurses);
         tag.putLong("timeWithoutCurses", this.timeWithoutCurses);
+        tag.putInt("necklaceTick", this.necklaceTick);
         tag.putInt("reviveCooldown", this.reviveCooldown);
         tag.putInt("annihilatingTick", this.annihilatingTick);
         tag.putIntArray("annihilationSweepData", this.annihilationSweepData);
@@ -241,6 +251,7 @@ public class EnigmaticData implements INBTSerializable<CompoundTag> {
         this.etheriumShieldTick = tag.getLong("EtheriumShieldTick");
         this.timeWithCurses = tag.getLong("timeWithCurses");
         this.timeWithoutCurses = tag.getLong("timeWithoutCurses");
+        this.necklaceTick = tag.getInt("necklaceTick");
         this.reviveCooldown = tag.getInt("reviveCooldown");
         this.annihilatingTick = tag.getInt("annihilatingTick");
         this.annihilationSweepData = tag.getIntArray("annihilationSweepData");

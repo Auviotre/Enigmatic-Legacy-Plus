@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.totem_of_sprite.name",
+  "icon": "enigmaticlegacyplus:totem_of_sprite",
+  "category": "enigmaticlegacyplus:misc",
+  "advancement": "enigmaticlegacyplus:recipes/combat/totem_of_sprite",
+  "priority": false,
+  "sortnum": 8330,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.totem_of_sprite.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:totem_of_sprite",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.totem_of_sprite.page.2"
+    }
+  ]
+}

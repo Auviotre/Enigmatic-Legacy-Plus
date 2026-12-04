@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.dragon_breath_bow.name",
+  "icon": "enigmaticlegacyplus:dragon_breath_bow",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/dragon_breath_bow",
+  "priority": false,
+  "sortnum": 2080,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dragon_breath_bow.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:dragon_breath_bow",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.dragon_breath_bow.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dragon_breath_bow.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.dragon_breath_bow.page.4"
+    }
+  ]
+}

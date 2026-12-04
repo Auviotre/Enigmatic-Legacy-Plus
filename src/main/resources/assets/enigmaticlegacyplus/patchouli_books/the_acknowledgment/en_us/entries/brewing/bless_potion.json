@@ -1,0 +1,21 @@
+{
+  "name": "book.enigmaticlegacy.entry.bless_potion.name",
+  "icon": "enigmaticlegacyplus:bless_potion",
+  "category": "enigmaticlegacyplus:brewing",
+  "advancement": "enigmaticlegacyplus:book/brewing/bless_potion",
+  "priority": false,
+  "sortnum": 6040,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.bless_potion.page.1"
+    },
+    {
+      "type": "enigmaticlegacyplus:brewing",
+      "result": "enigmaticlegacyplus:bless_potion",
+      "index": 0,
+      "heading": "book.enigmaticlegacy.entry.bless_potion.heading.1",
+      "text": "book.enigmaticlegacy.entry.bless_potion.page.2"
+    }
+  ]
+}

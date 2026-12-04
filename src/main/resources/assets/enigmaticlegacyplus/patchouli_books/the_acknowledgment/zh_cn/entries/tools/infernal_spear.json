@@ -1,0 +1,20 @@
+{
+  "name": "book.enigmaticlegacy.entry.infernal_spear.name",
+  "icon": "enigmaticlegacyplus:infernal_spear",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/infernal_spear",
+  "priority": false,
+  "sortnum": 2010,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infernal_spear.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:infernal_spear",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.infernal_spear.page.2"
+    }
+  ]
+}

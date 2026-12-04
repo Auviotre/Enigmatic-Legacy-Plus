@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.infernal_shield.name",
+  "icon": "enigmaticlegacyplus:infernal_shield",
+  "category": "enigmaticlegacyplus:tools",
+  "advancement": "enigmaticlegacyplus:recipes/combat/infernal_shield",
+  "priority": false,
+  "sortnum": 2100,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infernal_shield.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:infernal_shield",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.infernal_shield.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infernal_shield.page.3"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.infernal_shield.page.4"
+    }
+  ]
+}

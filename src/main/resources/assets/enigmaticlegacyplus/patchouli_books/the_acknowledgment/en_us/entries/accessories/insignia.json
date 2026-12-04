@@ -1,0 +1,28 @@
+{
+  "name": "book.enigmaticlegacy.entry.insignia.name",
+  "icon": "enigmaticlegacyplus:insignia",
+  "category": "enigmaticlegacyplus:accessories",
+  "advancement": "enigmaticlegacyplus:recipes/misc/insignia",
+  "priority": false,
+  "sortnum": 4230,
+  "pages": [
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.insignia.page.1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "enigmaticlegacyplus:insignia",
+      "title": " ",
+      "text": "book.enigmaticlegacy.entry.insignia.page.2"
+    },
+    {
+      "type": "text",
+      "text": "book.enigmaticlegacy.entry.insignia.page.3"
+    },
+    {
+      "type": "empty",
+      "draw_filler": false
+    }
+  ]
+}
